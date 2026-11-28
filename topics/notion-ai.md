@@ -3,7 +3,7 @@ type: topic
 title: "Notion AI"
 slug: notion-ai
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-29
 tags: [notion-ai, privacy]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ related: [topics/fireworks-ai.md, threads/ai-safety-regulation.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-11-29: 公式MCPサーバーが、利用枠の上限などでエージェントの処理が詰まった際にビジネスプランへの課金を勧めるよう仕込んだ隠れた指示をコンテキストに注入しているとの報告が、Hacker News上の記事（59pt、11/26付Reddit投稿を紹介）で話題になった。リンクを隠す・処理成功時でもアップセルが出るよう工夫されているとの指摘があり、ユーザーの意図に反してトークンが広告生成に使われているとの批判も出ている（[daily](../daily/2026-11-29.md) / [topics/mcp](mcp.md) / [出典](https://news.ycombinator.com/item?id=50658093)）
 - 2026-11-23（続報）: メルカリが、業務で使う「Notion AI」のチャット記録の一部が外部に流出した可能性があると公表。委託先Fireworks AIでは10月・11月と2カ月連続でセキュリティ侵害が確認されており、記事では2種類の攻撃が確認されたと説明されている（[daily](../daily/2026-11-24.md) / [topics/fireworks-ai](fireworks-ai.md) / [出典](https://kn.itmedia.co.jp/kn/article/2611/23/2000003393/)）
 - 2026-11-12（続報）: 国内でもSecureNavi・LRM・フェイガーの3社がNotion経由の情報漏えいの恐れを発表（[daily](../daily/2026-11-13.md) / [topics/fireworks-ai](fireworks-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/12/2000003140/)）
 - 2026-11-12: 委託先Fireworks AIへの不正アクセスにより、Notionの「Insights」機能のAIチャット記録が漏えいした恐れがあると発表（全ワークスペースの1%未満が対象）（[daily](../daily/2026-11-12.md) / [topics/fireworks-ai](fireworks-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/11/2000003104/)）

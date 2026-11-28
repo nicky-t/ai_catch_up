@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -23,6 +23,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-11-29: Sakana AIのCEO David Ha氏が、自社基盤モデル「Sawara」開発の狙いをTechCrunchのインタビューで説明。長期的には物理AI・製造業・産業向けだが、短期的には安全保障用途の能力も必要とし、海外モデルへのアクセスが制限される場合に備え機密用途には国産の選択肢が必要と述べた。オープンウェイトモデルにも開発元の偏りがあり日本・日本政治に関する質問を拒否する可能性があるとも指摘。小型版は2027年初頭に学習・公開予定（[daily](../daily/2026-11-29.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)）
 - 2026-11-27: アマダと日立製作所が、AIエージェントと「フィジカルAI」を組み合わせた協創の概念実証（PoC）を2026年8月〜10月に実施。急な受注変更への生産計画調整と、工作機械の不具合の原因特定・対処方法の提示という2業務で機能を確認した。アマダは11月、AI・ロボティクスを活用する拠点「MIRAI factory」を開設（[daily](../daily/2026-11-28.md) / [出典](https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html)）
 - 2026-11-27: 電通デジタル・電通総研・イグニション・ポイントの3社が、Google「Gemini Enterprise」を使いこなし業務課題解決まで担える人材「FDE/FDM」を育成するプログラムを開始（10月14日発表）。対象は電通グループ約3,000人で、ツールの使い方だけでなく仮説構築からクライアント業務への組み込みまでを習得させる（[daily](../daily/2026-11-28.md) / [topics/google](../topics/google.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html)）
 - 2026-11-27: アビタスの調査（内部監査・内部統制担当者158人、10/22〜11/4実施）で、今後3年以内に重要と考えるリスクに「AI・生成AI」を挙げた回答が56.3%に達した一方、AIリスクの内部監査を「すでに実施」した割合はわずか5.7%（1年以内予定を合わせても13.3%）。「認識」と「対応」のギャップが数字で示された（[daily](../daily/2026-11-28.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html)）

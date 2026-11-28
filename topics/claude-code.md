@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-11-27
+updated: 2026-11-29
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-11-29: バージョン2.1.332を公開。MCPサーバー側が提供するSkillsをベータで追加し、`/`メニューに「サーバー名:スキル名」の形式で表示されるようになった。スキル・コマンド読み込み時のインラインシェルコマンドを拒否できる新フックイベント`PreSkillShellCommand`も追加され、公開直後にZennで複数の実測検証記事が投稿された（[daily](../daily/2026-11-29.md) / [topics/mcp](mcp.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-11-27（今日の現場ネタ）: Claudeで作るスライドが毎回似た無難なデザインになる問題を避けるため、デザインを選べる「frontend-slides」「guizang-ppt-skill」（HTML出力）と、デザイン仕様書・ロックファイルで崩れを防ぐ「ppt-master」（.pptx出力）の3 Skillを比較した記事がQiitaで490いいね（[daily](../daily/2026-11-27.md) / [出典](https://qiita.com/nuco_d/items/b279477cbcdbe5921abd)）
 - 2026-11-26: Obsidian公式が「コネクタ」機能の一部として、ChatGPT・Claude・Google Antigravity・Grok Bot・Museなど主要AIエージェントからVault（保管庫）を操作するための公式スキル集をGitHubで公開。操作対象はローカルのVaultのみ（[daily](../daily/2026-11-27.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/)）
 - 2026-11-26（続報）: `claude mcp get`も値を`[REDACTED]`にせず平文で表示すると確認（`claude mcp list`は値を表示しない）。Codex CLIも`get`単体では隠すが`--json`を付けると平文になる（Claude Code 2.1.330／Codex CLI 0.171.0で検証）（[daily](../daily/2026-11-26.md) / [topics/mcp](mcp.md) / [出典](https://qiita.com/supportapp3/items/d8d15ba02b2937aa293f)）
