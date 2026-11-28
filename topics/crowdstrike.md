@@ -3,8 +3,8 @@ type: topic
 title: "CrowdStrike（クラウドストライク）"
 slug: crowdstrike
 created: 2026-11-25
-updated: 2026-11-25
-tags: [agent, safety]
+updated: 2026-11-29
+tags: [crowdstrike, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
 related: [threads/ai-safety-regulation.md]
