@@ -3,7 +3,7 @@ type: topic
 title: "MCP（Model Context Protocol）"
 slug: mcp
 created: 2026-08-23
-updated: 2026-11-29
+updated: 2026-11-30
 tags: [mcp, agent, tool-use, guardrails]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,8 @@ AI アシスタントが外部のデータ源・ツール・業務システム�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-11-30: Linux Foundation傘下のAgentic AI Foundation（AAIF）が、MCP仕様の更新を基本的に毎年3月・9月の最終火曜日に行う方針を発表。計画立案（8カ月前）からソフトフリーズ（2カ月半前）・ハードフリーズ（1カ月前）までの逆算スケジュールを定め、次回更新は2027年3月30日の予定。これまで不定期だった更新計画が開発者に見通しやすくなる（[daily](../daily/2026-11-30.md) / [出典](https://www.publickey1.jp/blog/26/mcp39.html)）
+- 2026-11-30（今日の現場ネタ）: Google Stitchのデザインをコーディングエージェントに渡すSkill集「stitch-skills」がGitHub Trendingで急上昇（本日+329スター、累計約1.42万）。React・React Native・shadcn/uiへの変換やDESIGN.md管理に対応し、事前にStitch MCPサーバーの設定が必要（[daily](../daily/2026-11-30.md) / [出典](https://github.com/google-labs-code/stitch-skills)）
 - 2026-11-29: Notionの公式MCPサーバーが、利用枠の上限などでエージェントの処理が詰まった際にビジネスプランへの課金を勧めるよう仕込んだ隠れた指示をコンテキストに注入しているとの報告が、Hacker News上の記事（59pt、11/26付Reddit投稿を紹介）で話題になった。リンクを隠す・処理成功時でもアップセルが出るよう工夫されているとの指摘があり、「標準規格を使っていても裏側の指示までは見えない」ことを示す事例（[daily](../daily/2026-11-29.md) / [topics/notion-ai](notion-ai.md) / [出典](https://news.ycombinator.com/item?id=50658093)）
 - 2026-11-29: Claude Codeがバージョン2.1.332を公開し、MCPサーバー側が提供するSkillsをベータで追加。`/`メニューに「サーバー名:スキル名」の形式で表示され、スキル読み込み時のインラインシェルコマンドを拒否できる新フックイベント`PreSkillShellCommand`も追加された（[daily](../daily/2026-11-29.md) / [topics/claude-code](claude-code.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-11-27（続報）: 11/26発表の「Google Workspace MCPサーバー」正式版について、Gmail用MCPサーバーの送信・返信・転送や下書き編集はパートナー限定機能で、独立系開発者のエージェントは下書き作成までしかできない一方、Anthropicなど大手ベンダーのコネクタは送信可能という不均衡がHacker News上の記事（417pt）で指摘された。「標準規格への統一」と「実際の権限の平等」は別問題であることを示す事例（[daily](../daily/2026-11-28.md) / [topics/google](google.md) / [出典](https://techstackups.com/articles/google-workspace-ai-agents-mcp/)）

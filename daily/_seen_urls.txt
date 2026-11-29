@@ -923,3 +923,10 @@ https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlaw
 https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 https://news.ycombinator.com/item?id=50658093
 https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+https://xinyadu.github.io/blog/claude-code-sabotage.html
+https://techtarget.itmedia.co.jp/tt/article/2611/30/2000003519/
+https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html
+https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html
+https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+https://www.publickey1.jp/blog/26/mcp39.html
+https://github.com/google-labs-code/stitch-skills
