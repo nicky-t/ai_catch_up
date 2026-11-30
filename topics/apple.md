@@ -3,7 +3,7 @@ type: topic
 title: "Apple（アップル）"
 slug: apple
 created: 2026-10-03
-updated: 2026-11-29
+updated: 2026-12-01
 tags: [apple, agent, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -30,6 +30,7 @@ iPhone・Mac などを作る米テック大手。自社チップ上で動くオ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-01: Siriの回答を最新の報道で補うため、AP・BBC・CNN・ワシントン・ポストなど21のグローバル媒体と4つの地方紙との提携を発表。契約条件は非公開だが収益分配プールから対価が支払われるとされ、回答には出典リンクが付く。OpenAI・Google・Meta・Microsoft・Amazon等も同様の媒体提携を結んでおり、Anthropicも11月にAP通信と初の提携を結んだと報じられている（[daily](../daily/2026-12-01.md) / [出典](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/)）
 - 2026-11-29: OpenAIが、企業秘密窃取を理由にAppleから起こされていた訴訟に反訴で応じたと判明（Bloomberg報道）。自社のハードウェア市場参入準備中にAppleが取引先へOpenAIとの取引を控えるよう不当に圧力をかけたと主張し、Appleが自社の企業秘密を盗んだとも訴えている。Appleは反訴を「本質から目をそらす試み」と批判し、OpenAIは既にApple機密情報の使用停止を命じられていると反論（FT報道）。2024年のChatGPT・Siri統合提携から関係が悪化した形（[daily](../daily/2026-11-29.md) / [topics/openai](openai.md) / [出典](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)）
 - 2026-11-19（報道）: Bloombergが、社内の求人票からAppleが「コンピュータを操作できるAIエージェント」を開発中である可能性を報じた。Webブラウジング・複数アプリの操作・コマンド実行・コードの記述とデバッグなどを自律的にこなす設計とされ、早ければ来年末の提供開始も検討しているというが「まだ初期段階」。Apple自身は計画を確認していない。同社は同時期、第三者のAIエージェントがmacOSの「Full Disk Access」権限を得にくくする規制強化も進めている（[daily](../daily/2026-11-21.md) / [出典](https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/)）
 - 2026-11-06: Bloomberg報道によると、社内エンジニアリング部門が1日に使えるAI利用予算の上限を10月に300ドルから200ドルへ引き下げ、今後一部では100ドルまで下げる見通し。エンジニア以外の部門では1日25ドルという低い上限も検討中という。2026年前半の「tokenmaxxing」ブームからの転換を示す事例（[daily](../daily/2026-11-06.md) / [threads/ai-productivity-employment](../threads/ai-productivity-employment.md) / [出典](https://techcrunch.com/2026/11/04/apple-is-reportedly-cutting-budgets-for-its-internal-ai-usage/)）

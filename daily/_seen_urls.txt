@@ -589,6 +589,15 @@ https://techcrunch.com/2026/10/22/openai-makes-its-jev-competitor-widely-availab
 https://www.itmedia.co.jp/aiplus/article/2610/22/2000002487/
 https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 https://www.itmedia.co.jp/news/article/2610/22/2000002498/
+https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/
+https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
+https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/
+https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html
+https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
+https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html
 https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/
 https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/
 https://github.com/luongnv89/claude-howto

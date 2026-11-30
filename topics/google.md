@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-11-28
+updated: 2026-12-01
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,8 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-01: 検索・マップ・フライトなど複数サービスの履歴をAI学習に使う既存方針について、検索履歴の記録自体とAI学習への利用を分離すると発表。従来は検索履歴の記録を止めない限りAI学習利用を避けられない「全か無か」の設計で、電子フロンティア財団などから批判を受けていた。新設定では「検索サービスでの今後の利用実績をAIモデル学習に使わない」という単独の設定が追加され、数カ月かけて世界展開される（[daily](../daily/2026-12-01.md) / [出典](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)）
+- 2026-12-01: エージェント型コーディング環境「Antigravity」の責任者Varun Mohan氏が、直近数週間で追加したGemini 4 Neon・Hydrogen・Carbonと新機能「Orchestrator」「/swarm」「Remote Agents」を説明。Orchestratorはタスク内で計画・検証向けのCarbonと高速実行向けのHydrogenを動的に切り替え、Terminal-Bench 4.0でCarbon単体に近い成功率を19%速く・利用量24%少なく達成。社内では10万人超のGoogle社員がAntigravity・Gemini 4を日常的に使っているという（[daily](../daily/2026-12-01.md) / [topics/agent-harness](agent-harness.md) / [出典](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)）
 - 2026-11-27（続報）: 11/26発表の「Google Workspace MCPサーバー」正式版について、Gmail用MCPサーバーは検索・閲覧・下書き作成はできるが送信・返信・転送や下書き編集はパートナー限定機能で、独立系開発者のエージェントは下書き作成までに留まる一方Anthropicなど大手ベンダーのコネクタは送信可能という不均衡が指摘された（HN 417pt）（[daily](../daily/2026-11-28.md) / [topics/mcp](mcp.md) / [出典](https://techstackups.com/articles/google-workspace-ai-agents-mcp/)）
 - 2026-11-27: Googleが、AIコーディングエージェント向け「Google Cloud Developer plugin」の開発で得た評価（eval）設計の教訓を公開。最終回答だけの採点ではツール呼び出しの実態を確認できず誤判定が起きた例、サブエージェントへの指示が途中で失われても検出できない問題、認証を模擬したテストでは実環境の承認エラーを見逃した例、モデル・ツール更新で挙動が変わる問題を報告した（[daily](../daily/2026-11-28.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html)）
 - 2026-11-26: 「Google Workspace MCPサーバー」「Google Workspace CLI」を正式版（GA）として公開。Gmail・Drive・Docs・Sheets・Slides・Calendar・Chat・Tasksの8サービスに対応、送信・共有操作は人の確認を必須とする設計。REST API利用エージェントは2027年2月までにMCPへの移行が必要（[daily](../daily/2026-11-26.md) / [topics/mcp](mcp.md) / [出典](https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html)）

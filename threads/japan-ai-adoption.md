@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-11-29
+updated: 2026-12-01
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -16,6 +16,7 @@ related: [topics/openai.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
+- 国産AIスタートアップSakana AIが防衛・インテリジェンス専業の子会社「Sakana Defense」を設立（12/1）。製薬大手の参天製薬はMicrosoft Copilot導入1年で社内に約4,000のAIエージェントを生んだ「現場主導」の体制を公表（12/1）
 - 「認識」と「対応」のギャップを示す調査が相次いだ：アビタス調査で内部監査担当者の56.3%がAIを3年以内の重要リスクと認識する一方、実際のAIリスク監査実施はわずか5.7%（11/27・28報道）。taiziiiの調査では部門内シャドーAI利用を管理職の69.4%が把握・推測していると回答（11/26）
 - 製造業・広告業での具体的な導入が拡充：電通グループがGemini Enterpriseを使いこなす人材「FDE/FDM」3,000人の育成を開始（11/27）、アマダ・日立のAIエージェント×フィジカルAIのPoC（11/27）
 - Sakana AIのCEOが、国産基盤モデル「Sawara」の狙いは安全保障だけでなく製造業強化にあると説明。海外オープンウェイトモデルにも「作り手の偏り」があるとし、機密用途には国産の選択肢が必要と主張（11/29）
@@ -24,6 +25,8 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-01: Sakana AIが防衛・インテリジェンス（情報収集・分析）専業の子会社「Sakana Defense」を2026年11月27日付で設立し、11月30日に発表。共同創業者・社長の伊藤錬氏が社長兼代表取締役、同社防衛部門責任者の佐藤元紀氏がCOOに就任。防衛装備庁からの研究委託（3月）・防衛省との試行契約（7月）に続き、防衛を自社事業の柱の一つに位置づける狙い（[daily](../daily/2026-12-01.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/)）
+- 2026-12-01: 参天製薬が2025年11月ごろからMicrosoft Copilotを全世界の社員に展開し、導入1年で社内に約4,000のAIエージェントが作られたと公表。95%超は業務部門の社員が作った宣言型（ローコード）エージェントで、約180人の「アンバサダー」が各事業部に配置され知見を横展開する体制。深いシステム連携が必要な一部（約10件）はIT部門がコードで構築し、使われないエージェントは退役させる運用ルールも設けた（[daily](../daily/2026-12-01.md) / [topics/microsoft](../topics/microsoft.md) / [出典](https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html)）
 - 2026-11-29: Sakana AIのCEO David Ha氏が、自社基盤モデル「Sawara」開発の狙いをTechCrunchのインタビューで説明。長期的には物理AI・製造業・産業向けだが、短期的には安全保障用途の能力も必要とし、海外モデルへのアクセスが制限される場合に備え機密用途には国産の選択肢が必要と述べた。オープンウェイトモデルにも開発元の偏りがあり日本・日本政治に関する質問を拒否する可能性があるとも指摘。小型版は2027年初頭に学習・公開予定（[daily](../daily/2026-11-29.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)）
 - 2026-11-27: アマダと日立製作所が、AIエージェントと「フィジカルAI」を組み合わせた協創の概念実証（PoC）を2026年8月〜10月に実施。急な受注変更への生産計画調整と、工作機械の不具合の原因特定・対処方法の提示という2業務で機能を確認した。アマダは11月、AI・ロボティクスを活用する拠点「MIRAI factory」を開設（[daily](../daily/2026-11-28.md) / [出典](https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html)）
 - 2026-11-27: 電通デジタル・電通総研・イグニション・ポイントの3社が、Google「Gemini Enterprise」を使いこなし業務課題解決まで担える人材「FDE/FDM」を育成するプログラムを開始（10月14日発表）。対象は電通グループ約3,000人で、ツールの使い方だけでなく仮説構築からクライアント業務への組み込みまでを習得させる（[daily](../daily/2026-11-28.md) / [topics/google](../topics/google.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html)）
