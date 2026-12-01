@@ -3,7 +3,7 @@ type: topic
 title: "xAI（エックスエーアイ）"
 slug: xai
 created: 2026-09-23
-updated: 2026-11-22
+updated: 2026-12-02
 tags: [xai, grok]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-02: 8月にCursorの開発企業を買収した米SpaceX Super Intelligence（旧SpaceXAI、社名変更）が、両社製品の開発チーム統合に伴い「Grok」ブランドへの統一を図り、Cursorを「Grok Build」へ改称した（11月30日発表）。デスクトップアプリの刷新・エージェント並行管理機能の強化など複数の新機能を同時公開（[daily](../daily/2026-12-02.md) / [topics/cursor](cursor.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/)）
 - 2026-11-22（週次整理・要追記対応）: 決済企業Shift4 Paymentsが、xAIのオンサイト技術支援を経て顧客感情分析用途でGrokを日常利用する複数百万ドル規模の契約を結んだとBloombergが報道（2026年3月20日付、要約報道による確認）。コーディング用途ではAnthropicのClaudeを継続利用しており、部分的な切り替えにとどまる（[出典](https://www.paymentsdive.com/news/shift4-taps-xai-for-customer-service/813580/)、取得日2026-11-22）
 - 2026-11-03: ハロウィーン週末、一部のGrok Bot利用者が夜間未使用にもかかわらず週次利用上限に達する事象が発生。イーロン・マスク氏はXで不具合ではなく意図的な変更と認め「Grok Botを提供するコストは収益に対して持続不可能なほど高かった」と説明した。新しい上限の数値やコストの金額は非公表（[daily](../daily/2026-11-03.md) / [出典](https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/)）
 - 2026-11-02: メンフィス郊外Colossusデータセンターの大気汚染許可取得を怠ったとして南部環境法センター（SELC、NAACP代理）が起こした訴訟で、デブラ・M・ブラウン判事がxAIの却下申立てを退け訴訟継続を認めた。原告は少なくとも35基の燃焼タービン等を無許可で設置・運用したと主張（「タービンは移動式で規制対象外」というxAIの主張は退けられた）（[daily](../daily/2026-11-02.md) / [出典](https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/)）

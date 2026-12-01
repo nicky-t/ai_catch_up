@@ -3,7 +3,7 @@ type: topic
 title: "NVIDIA（エヌビディア）"
 slug: nvidia
 created: 2026-08-28
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [nvidia, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -30,6 +30,7 @@ AIモデルの学習・推論に使われるGPU（画像処理用半導体）を
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-02: フアンCEOが、下院外交委員会・中国特別委員会との非公開聴取を前に5ページの議会証言書を提出。対中AIチップ販売を一定の制限付きで継続することが米国のAI覇権維持の最善策だと主張し、全ての販売を許すべきではないとも認めた。輸出管理法・国家安全保障法は順守したと説明し、中国情報機関との接点が疑われる人物アリス・フアン氏に機密情報を提供したとは思わないと述べた（[daily](../daily/2026-12-02.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)）
 - 2026-12-01: 最高コンプライアンス責任者・最高セキュリティ責任者の新設と、海外の「ネオクラウド」顧客全社へのGPU稼働監視ソフト「Fleet Intelligence」の利用義務化を発表。背景には、復帰したジェンスン・フアンCEOが中国情報機関と接点があったとされる人物と交際していた問題や、輸出禁止対象のBlackwell GPUが中国企業に関連するデータセンターで見つかったとされる報道がある。Fleet IntelligenceはNVIDIAへ直接データを送らず密輸チップを単独で特定する機能はないが、規制当局の検証を容易にする狙い。フアン氏は来週、下院の対中委員会と上院銀行委員会で証言する予定（[daily](../daily/2026-12-01.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)）
 - 2026-11-26: 製造パートナーのDell・Super Microに、マレーシア・シンガポール・タイ・インドネシア向けサーバー出荷の一時停止を通知（WSJ報道）。背景は、これらの国のデータセンターを中国企業が遠隔利用してNVIDIA製チップにアクセスする「抜け穴」を米商務省が11月初めに規制強化で塞いだこと。シンクタンクInstitute for Progressは、こうした遠隔利用データセンターが中国のAI計算能力の約24%を担うと推定（[daily](../daily/2026-11-27.md) / [出典](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)）
 - 2026-11-25: S&P Global Ratingsが、ジェンスン・フアンCEOの解任・復帰をめぐる企業統治懸念（経営陣の監督の弱さ・key man risk）を理由に、格付け（現在AA）をAA-へ引き下げる可能性を検討と発表。審査は90日以内に終える見込みで投資適格は維持される見通しだが、NVIDIAが保証する新興AIクラウド事業者の債務コストにも波及しうる（[daily](../daily/2026-11-27.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/)）

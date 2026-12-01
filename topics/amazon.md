@@ -3,7 +3,7 @@ type: topic
 title: "Amazon（アマゾン）"
 slug: amazon
 created: 2026-09-12
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [amazon]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,8 @@ EC・クラウド（AWS）・広告事業を持つ米国のテクノロジー企
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-02: re:Invent 2026で、AIエージェントによる挙動推定と証明言語Leanでの形式検証を組み合わせたデバッグ手法「Project C2」を発表。コード・仕様・顧客の期待から本来の動作をエージェントが推定しLeanで記述、境界付きモデル検査で実コードとの一致を検証する。過去1カ月でAmazon Aurora・DynamoDB・EC2のバグを発見・修正し、22のOSSから競合状態など約800件のバグを発見した。現在は特定顧客向けの限定提供（[daily](../daily/2026-12-02.md) / [topics/agent-harness](agent-harness.md) / [出典](https://www.publickey1.jp/blog/26/awsproject_c2ailean.html)）
+- 2026-12-02: re:Invent 2026で、自社開発初のオープンウェイトモデル「Ergo」（1.1兆パラメータ、長時間タスク向け）を発表。企業が自社インフラにダウンロードして実行でき、プロンプトやデータを外部のモデル提供企業に渡さずに済む「米国製」の選択肢として位置づける。Amazon Bedrock・Trainium3上では通常400トークン/秒超、ターボモードでは2,200トークン/秒超を実現。開発期間は約半年でモデルとチップを一体設計する方針を採った（[daily](../daily/2026-12-02.md) / [出典](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)）
 - 2026-12-01: 既存のエージェント型ワークスペース「AWS Quick」にドキュメント・表計算・プレゼン作成のAIネイティブアプリ「Quick Docs」「Quick Sheets」「Quick Slides」を追加すると発表。AIエージェント「Quick」が専用カーソルを持ちファイルを編集・コメント・修正提案を行い、社員個人の過去の会話・案件の文脈を踏まえた編集もできるとする。Quick Docsは12月にプレビュー開始、Quick Sheets・Slidesは2027年1月予定。AWS Quick全体の価格は1ユーザー月額20ドルから。OpenAI（Space・Pages）・Anthropic（Docs・Slides）に続きオフィス文書市場に参入（[daily](../daily/2026-12-01.md) / [出典](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)）
 - 2026-11-26: 約2カ月ブロックしていたMetaのAIエージェント「Muse」によるAmazon上での購入について、直接連携を認める方向で交渉中と報道（Fortune）。検索結果の表示方法と広告の扱いが論点で、合意には両社CEOの承認が必要（[daily](../daily/2026-11-26.md) / [topics/muse](muse.md) / [出典](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/)）
 - 2026-11-23: イスラエルのAI最適化企業Decartの技術「Decart Optimization Stack」・創業チームを、Bloomberg報道によると約75億ドルで取得。同スタックはNVIDIA・Amazon・Google製ハードウェア上でAIモデルを高速化するソフトウェアで、Amazonは自社AIチップ「Trainium」の外販準備を進めており、Decartの技術で自社チップの性能を引き上げる狙いとみられる（[daily](../daily/2026-11-24.md) / [topics/nvidia](nvidia.md) / [出典](https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/)）

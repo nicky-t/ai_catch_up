@@ -939,3 +939,12 @@ https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html
 https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
 https://www.publickey1.jp/blog/26/mcp39.html
 https://github.com/google-labs-code/stitch-skills
+https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/
+https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html
+https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/
+https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/
+https://github.com/jingyaogong/minimind
