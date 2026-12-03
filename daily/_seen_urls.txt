@@ -958,3 +958,15 @@ https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agen
 https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/
 https://github.com/elementalsouls/Claude-BugHunter
 https://github.com/mvanhorn/last30days-skill
+https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
+https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
+https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/
+https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
+https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+https://openai.com/index/joint-statement-post-quantum-cryptography
+https://openai.com/index/how-we-measure-alignment
+https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html
+https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html
+https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
+https://github.com/firecrawl/firecrawl

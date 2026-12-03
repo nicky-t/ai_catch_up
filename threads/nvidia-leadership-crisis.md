@@ -3,7 +3,7 @@ type: thread
 title: "NVIDIAのトップ人事危機（nvidia-leadership-crisis）"
 slug: nvidia-leadership-crisis
 created: 2026-11-16
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [nvidia, safety]
 status: active
 related: [topics/nvidia.md]
@@ -15,6 +15,7 @@ related: [topics/nvidia.md]
 2026年11月上旬、NVIDIAのジェンスン・フアンCEOが「中国のスパイと疑われる人物との不倫関係」を発端とする調査を経て辞任するに至った一連の経緯を追うストーリーライン。AI業界最大の発信者であり続けたフアン氏の退場が、サプライチェーン・資金調達・AI安全性論争・企業統治のそれぞれにどう波及するかを講座の材料として索引化する。
 
 ## 現在地（最新の要約）
+- フアン氏が上院銀行委員会で公開証言。辞任理由は社内上級社員との不適切な関係による行動規範違反だったと認め、取締役会から辞任を求められたわけではないと説明。チップの中国流出は「サプライチェーンの流出」「追跡の困難さ」と説明し、ウォーレン議員は国家安全保障より利益を優先した疑い・政治的影響力の行使を追及した（12/3）
 - フアン氏は下院外交委員会・中国特別委員会の非公開聴取（約12時間）で、一部チップが中国に流出していたことを認めた。2025年の宣誓証言「流出の証拠はない」との矛盾が露呈し、下院外交委員長は基本事項への「覚えていない」という回答を「意図的な無視」と批判。Reutersは同週、Megaspeed社が規制対象のNVIDIA製品で133億ドルの契約を記録していたと報道。公開証言は上院銀行委員会で予定（12/3）
 - フアン氏は下院外交委員会・中国特別委員会との非公開聴取を前に議会証言書を提出。対中チップ販売の一定の制限付き継続を擁護し、輸出管理法・国家安全保障法の順守とアリス・フアン氏への機密情報提供の否定を主張（12/2）
 - NVIDIAは最高コンプライアンス責任者・最高セキュリティ責任者の新設、海外「ネオクラウド」顧客への監視ソフト義務化を発表（12/1）
@@ -26,6 +27,7 @@ related: [topics/nvidia.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-04: フアンCEOが上院銀行委員会で公開証言。11月12日の辞任について、社内上級社員との不適切な関係でNVIDIAの行動規範に違反したことが理由と認め、取締役会から辞任を求められたわけではないと説明。ケネディ上院議員の追及に対し、相手の女性は報道とは異なり退職していないと述べた。チップの中国流出については「サプライチェーンは複雑で流出源がある」「顧客の顧客が転売すれば追跡は難しい」と証言し、Megaspeed社への販売も流出を信じていなかったと主張、「嘘ではない」と述べた。ウォーレン議員は、中国軍関連企業への約100万個の先端チップ販売疑惑や、トランプ氏への献金・取締役会への大統領の介入など政治的影響力の行使を批判した（[daily](../daily/2026-12-04.md) / [topics/nvidia](../topics/nvidia.md) / [出典1](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/) / [出典2](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/) / [出典3](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/)）
 - 2026-12-03: フアンCEOが下院外交委員会・中国特別委員会の非公開聴取に約12時間出席し、一部チップが中国に流出していたことを認めた。2025年の宣誓証言「流出の証拠はない」からの転換。下院外交委員長Brian Mast氏は、Megaspeed社への販売枚数など基本事項に「覚えていない」「知らない」と答えたことを「意図的な無視」と批判（準備期間は27日あったとされる）。フアン氏は10月にBloombergへ「Megaspeed社のGPU導入を全て数えた」と語っており、Chris McGuire氏は「両方が真実であることはあり得ない」と矛盾を指摘。Ro Khanna議員によると、フアン氏はJD Vance副大統領が取締役会に働きかけ復職を促したと証言したという。Reutersは同週、Megaspeed社が対中輸出規制対象のNVIDIA製品について133億ドルの契約を記録していたと報道。公開証言は木曜に上院銀行委員会で行われる予定（[daily](../daily/2026-12-03.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)）
 - 2026-12-02: フアンCEOが、下院外交委員会・中国特別委員会との非公開聴取を前に5ページの議会証言書を提出。対中AIチップ販売を一定の制限付きで継続することが米国のAI覇権維持の最善策だと改めて主張し、米国企業への制限はHuaweiなど中国企業に国内市場を守られた規模拡大の機会を与えると説明。全ての販売を許すべきではないとも認めた。輸出管理法・国家安全保障法は順守したと主張し、アリス・フアン氏に機密情報を提供したとは思わないと述べた（[daily](../daily/2026-12-02.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)）
 - 2026-12-01: 最高コンプライアンス責任者・最高セキュリティ責任者の新設と、海外の「ネオクラウド」顧客全社へのGPU稼働監視ソフト「Fleet Intelligence」の利用義務化を発表。背景には、フアンCEOが中国情報機関と接点があったとされる人物と交際していた問題や、輸出禁止対象のBlackwell GPUが中国企業に関連するデータセンターで見つかったとされる報道がある。フアン氏は来週、下院の対中委員会と上院銀行委員会で証言する予定（[daily](../daily/2026-12-01.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)）

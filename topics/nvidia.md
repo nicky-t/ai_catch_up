@@ -3,7 +3,7 @@ type: topic
 title: "NVIDIA（エヌビディア）"
 slug: nvidia
 created: 2026-08-28
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [nvidia, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -30,6 +30,7 @@ AIモデルの学習・推論に使われるGPU（画像処理用半導体）を
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-04: フアンCEOが上院銀行委員会で公開証言。11月12日の辞任は社内上級社員との不適切な関係による行動規範違反が理由だと認め、取締役会から辞任を求められたわけではないと説明した。中国へのチップ流出については「サプライチェーンは複雑で流出源がある」「顧客の顧客が転売すれば追跡は難しい」と証言し、Megaspeed社への販売も流出を信じていなかったと主張。ウォーレン上院議員は国家安全保障より利益を優先した疑い・政治的影響力の行使（トランプ氏への献金等）を批判した（[daily](../daily/2026-12-04.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典1](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/) / [出典2](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/)）
 - 2026-12-03: 下院外交委員会・中国特別委員会の非公開聴取に約12時間出席し、一部チップが中国に流出していたことを認めた。2025年の宣誓証言「流出の証拠はない」からの転換。下院外交委員長は、Megaspeed社への販売枚数など基本事項に「覚えていない」と答えたことを「意図的な無視」と批判し、Reutersは同週、Megaspeed社が対中輸出規制対象のNVIDIA製品について133億ドルの契約を記録していたと報じた。公開証言は上院銀行委員会で行われる予定（[daily](../daily/2026-12-03.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)）
 - 2026-12-03: 医療・生物学分野向けのオープンモデル「CodonFM 5B」（従来モデル比パラメータ数5倍）を発表し提供開始。コーディング・ナレッジワーク向けの新シリーズ「Nemotron 4」も発表し、第1弾「Nemotron 4 Super」は2027年初頭登場予定。意思決定特化の小型モデル「Nemotron 3.5 Decision」（80億パラメータ）は12月中旬のリリースを予定している（[daily](../daily/2026-12-03.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/)）
 - 2026-12-02: フアンCEOが、下院外交委員会・中国特別委員会との非公開聴取を前に5ページの議会証言書を提出。対中AIチップ販売を一定の制限付きで継続することが米国のAI覇権維持の最善策だと主張し、全ての販売を許すべきではないとも認めた。輸出管理法・国家安全保障法は順守したと説明し、中国情報機関との接点が疑われる人物アリス・フアン氏に機密情報を提供したとは思わないと述べた（[daily](../daily/2026-12-02.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)）
