@@ -3,7 +3,7 @@ type: topic
 title: "Cloudflare（クラウドフレア）"
 slug: cloudflare
 created: 2026-10-04
-updated: 2026-11-16
+updated: 2026-12-05
 tags: [cloudflare, agent, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ Webサイトの高速化・保護（CDN・セキュリティ）を主力とす�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-05: 全製品・社内インフラの耐量子暗号（PQC）への完全移行を、従来計画より2年早い2027年末までに完了すると発表。前日の米NSA・CISA・ONCD共同声明と、同日のOpenAI・Anthropic・Google等8社の共同声明（12/4既報）を理由に挙げる。2026年末に主要システム・2027年Q1にPQC証明書「MTC」発行体制・Q2にPQC対応・2027年末に全体完了という段取りで、現在ブラウザからの接続の73%がPQCで保護されているという（[daily](../daily/2026-12-05.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/)）
 - 2026-11-16: AIエージェント専用の軽量ヘッドレスブラウザ「Kitesurf」（2026年8月発表）をApache 2.0でオープンソース公開。タブ・拡張機能など人間向け機能を省き、Chromiumを使わずRust（WebAssembly）で実装。Cloudflare Workers上またはローカルのWranglerで動作し、Chrome DevTools Protocolに対応。CPU・メモリ消費はChromium比で約3〜7倍効率的という（[daily](../daily/2026-11-16.md) / [出典](https://www.publickey1.jp/blog/26/cloudflareaikitesurf.html)）
 - 2026-10-24（今日の現場ネタ）: 公式Skill「security-audit-skill」がGitHub Trendingで急上昇（本日+2,706スター）。偵察→脆弱性探索→検証→構造化出力→レポート作成の6段階でコーディングエージェントをセキュリティ監査役に変える設計（[daily](../daily/2026-10-24.md)）
 - 2026-10-06: AIエージェント向けにCloudflare Containersを刷新。起動時間の中央値を4.049秒から648ミリ秒に短縮し、ファイルシステムのスナップショット機能を新たに追加。Debian Trixie SlimやNode.js 24 LTSなどのベースイメージを提供し、実行時にコンテナイメージとインスタンスサイズを指定できるようになった（[daily](../daily/2026-10-06.md)）

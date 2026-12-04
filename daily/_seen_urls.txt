@@ -970,3 +970,12 @@ https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html
 https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html
 https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
 https://github.com/firecrawl/firecrawl
+https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/
+https://www.itmedia.co.jp/news/article/2612/04/2000003713/
+https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/
+https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/
+https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/
+https://www.itmedia.co.jp/news/article/2612/04/2000003675/
+https://github.com/mattpocock/skills

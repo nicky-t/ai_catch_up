@@ -3,7 +3,7 @@ type: topic
 title: "Amazon（アマゾン）"
 slug: amazon
 created: 2026-09-12
-updated: 2026-12-03
+updated: 2026-12-05
 tags: [amazon]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ EC・クラウド（AWS）・広告事業を持つ米国のテクノロジー企
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-05: 「AWS AI Factories」の対応範囲を拡大し、OpenAIとAnthropicのモデルを顧客データセンター内でAmazon Bedrock経由で利用できるようにした。モデルの運用もAWSがマネージドサービスとして提供する。両モデルの提供は現在プレビュー版で、価格・提供地域など具体的な数値は非公表（[daily](../daily/2026-12-05.md) / [topics/anthropic](anthropic.md) / [topics/openai](openai.md) / [出典](https://www.itmedia.co.jp/news/article/2612/04/2000003713/)）
 - 2026-12-03: re:Invent 2026で、AWS・Azure・Google Cloudで稼働するAIエージェントを自動的に検出・把握する「AWS Continuum for agents」のプレビューを発表。検出したエージェントが使うモデル・フレームワーク・ツール・IDを特定し、設計目的に対して権限が過剰でないかを分析してセキュリティ上の課題を報告する。AWS上のエージェントには、Agent Registryへの自動登録・ポリシー作成支援・プロンプト保護の適用・AWSガバナンスツールとの連携も提供する（[daily](../daily/2026-12-03.md) / [topics/agent-harness](agent-harness.md) / [出典](https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html)）
 - 2026-12-03: re:Invent 2026で、企業が自社データセンター内でAnthropicのClaudeを使える提携を発表。AWSのフルマネージド型AIシステム「AI Factories」とBedrockを通じて提供し、エージェント機能「Claude Managed Agents for Amazon Bedrock」も顧客のAWS基盤内で動かせる。新世代セキュリティ機構「Nitro v7」により、プロンプト・出力・アップロードファイルをモデル提供元やAWSが参照できない仕組みにした（[daily](../daily/2026-12-03.md) / [topics/anthropic](anthropic.md) / [出典](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)）
 - 2026-12-02: re:Invent 2026で、AIエージェントによる挙動推定と証明言語Leanでの形式検証を組み合わせたデバッグ手法「Project C2」を発表。コード・仕様・顧客の期待から本来の動作をエージェントが推定しLeanで記述、境界付きモデル検査で実コードとの一致を検証する。過去1カ月でAmazon Aurora・DynamoDB・EC2のバグを発見・修正し、22のOSSから競合状態など約800件のバグを発見した。現在は特定顧客向けの限定提供（[daily](../daily/2026-12-02.md) / [topics/agent-harness](agent-harness.md) / [出典](https://www.publickey1.jp/blog/26/awsproject_c2ailean.html)）

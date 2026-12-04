@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-04
+updated: 2026-12-05
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -16,6 +16,7 @@ related: [topics/openai.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
+- 富士通がフルスクラッチ学習の国産LLM「Kozuchi PHOTON 35B A3B」を発表し、独自CPU「FUJITSU-MONAKA」等と組み合わせる企業向けソブリンAI基盤を目指す方針を示した（12/4）
 - 安川電機がカメラ・力覚センサー搭載の双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売（12/3）。一方でIDC調査は日本を除くアジア太平洋地域の本番AIの6割超がKPI未達（達成率37%）と指摘（12/3）
 - 製造業・食品業で事業部門主導の具体的な導入効果が相次いで数字付きで公表された：日立「HMAX Industry」で検索時間14時間減・不具合対応工数50%減（12/2）、ロッテは6種のAIエージェントで研究部門の工数を約50人分削減する試算（12/2）
 - 国産AIスタートアップSakana AIが防衛・インテリジェンス専業の子会社「Sakana Defense」を設立（12/1）。製薬大手の参天製薬はMicrosoft Copilot導入1年で社内に約4,000のAIエージェントを生んだ「現場主導」の体制を公表（12/1）
@@ -27,6 +28,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-05: 富士通が、自社でフルスクラッチ学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表。独自アーキテクチャ「PHOTON」（6月発表）を採用し、Googleの「Gemma 4 26B A4B」との26ベンチマーク比較で21種で上回ったとする（平均スコア37.6%対56.5%、自社発表）。同日、企業のプライベート環境で複数モデルを組み合わせる「Multi LLM Orchestrator」の実証実験も開始した（[daily](../daily/2026-12-05.md) / [topics/fujitsu](../topics/fujitsu.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/)）
 - 2026-12-04: 安川電機が双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始（12月1日）。左右各7軸のアームと腰部1軸の計15軸構成で、片腕の可搬重量10kg・最大リーチ1091mm。カメラ（視覚）とトルクセンサー（力覚）を組み合わせ、両腕で行う複雑な組み立て作業に対応する（[daily](../daily/2026-12-04.md) / [出典](https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html)）
 - 2026-12-04: IDC調査によると、日本を除くアジア太平洋地域で2025年に本番稼働したAIのうちKPI目標を達成したのは37%にとどまり、6割超が未達だった。ガバナンス・コスト管理・データ主権の整備が伴わないまま実験段階から本番へ移したことが一因とみられる一方、ASEAN地域の本番移行率（44%）は地域平均（31%）より高い（[daily](../daily/2026-12-04.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html)）
 - 2026-12-04: インドのJio Platformsと米Accentureが、米国・欧州の企業向け業務自動化AI製品を開発する合弁会社（出資4.8億ドル、両社2.4億ドルずつ）を設立すると発表。Relianceグループの通信・小売・エネルギー事業で先行検証した後、他の顧客向けに適応させる計画で、事業開始は2027年中盤〜後半を予定（[daily](../daily/2026-12-04.md) / [出典](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/)）
