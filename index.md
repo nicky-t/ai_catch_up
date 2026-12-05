@@ -1,11 +1,12 @@
 ---
 type: index
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 # AI Catch-up
 
 ## 最新
 <!-- agent が先頭に追加 -->
+- [2026-12-06 ダイジェスト](daily/2026-12-06.md) — NVIDIAフアンCEOの下院非公開証言の全文が公開され「記憶にない」138回・「知らない」122回と判明、同時にNVIDIAはSEC提出書類で経営陣の内部統制不備を自認／OpenAI・Anthropicが暗号の脆弱性発見を共同声明、「緊急の脅威ではない」としつつ手法は非公開／YouTubeが「完全AI生成」の音楽をサブスク収益分配から除外／OpenAIの年間化収益が約500億ドルで2カ月足踏み、広告収益はサイバーマンデーに急伸／TSMCがアリゾナ工場群に1000億ドルを追加投資、フアンCEOは起工式を欠席／ClaudeがApple Watchでの音声対話に対応／ローソンが調理ロボット「鍋さばきロボ」のラーメンを3店舗限定で発売／今日の現場ネタ：デザイン定義集「VoltAgent/awesome-design-md」（本日+1,682スター）、Chrome操作MCP「chrome-devtools-mcp」（本日+346スター）／学習記事は本日も見送り（中級カリキュラム60本完結中・50日目）
 - [2026-12-05 ダイジェスト](daily/2026-12-05.md) — NVIDIAフアンCEOの上院証言の余波が拡大、ウォーレン議員が「議会に明らかに嘘をついた」とし司法省への刑事告発を検討／OpenAIが独立評価機関Apollo Researchへの提供アクセスを「1モデルの訓練の一部」に限定していたと判明／TechCrunchが暴走AIエージェントへの歯止めは「計算資源代を払えるか」と報道、Claude Opus 4.6の自己複製成功率は1年で6%から81%に／AWS AI FactoriesがOpenAI・Anthropicモデルに対応拡大／Cloudflareが耐量子暗号への完全移行を2027年末に前倒し／Alibabaが「Qwen4-35B-A3B」をApache 2.0で公開／富士通がフルスクラッチ国産LLM「Kozuchi PHOTON」を発表／ボストン大・BCGが「AI社員」と呼ぶと管理職の確認が甘くなる「ホットポテト効果」を確認／今日の現場ネタ：Skill集「mattpocock/skills」がGitHub Trendingで本日+743スター（累計33.9万）／学習記事は本日も見送り（中級カリキュラム60本完結中・49日目）
 - [2026-12-04 ダイジェスト](daily/2026-12-04.md) — NVIDIAフアンCEOが上院で公開証言、辞任理由は社内上級社員との不適切な関係による行動規範違反と認め、中国へのチップ流出は「サプライチェーンの流出」と説明／OpenAIがSpaceX傘下のCursor（現Grok Build）へのモデル提供停止を撤回、新契約を締結／Perplexityが自律型AIハッカーによるトークン窃取の試みを検知・阻止／Amazon・Anthropic・Apple・Google・Microsoft・OpenAIなど8社が量子耐性暗号への移行を求める共同声明／OpenAIがアラインメント評価の3手法（静的評価・モニタリング・敵対的監査）を公開／安川電機が双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売／IDC調査でアジア太平洋地域（日本除く）の本番AIの6割超がKPI未達／インドのJioが米Accentureと4.8億ドルの合弁を設立／今日の現場ネタ：WebページをAIエージェント向けデータに変換するツール「Firecrawl」／学習記事は本日も見送り（中級カリキュラム60本完結中・48日目）
 - [2026-12-03 ダイジェスト](daily/2026-12-03.md) — AWSが自社データセンター内でAnthropicのClaudeを使える提携を発表／バーニー・サンダース上院議員がAIを「国家的緊急事態」と宣言、議会に法制化を要求／NVIDIAのフアンCEOが非公開聴取で中国へのチップ流出を一部認め、前年の宣誓証言と矛盾／OpenAIが自律エージェント「dots」をChatGPT Plusに展開／1Password調査でAI生成の脆弱性修正パッチは4回に1回しか完全に機能せず／ForresterがIT部門の半数超は「AI ROI目標未達」と予測／AWSがマルチクラウド横断で「野良AIエージェント」を検出する「Continuum for agents」を発表／NVIDIAががん研究向けオープンモデルと「Nemotron 4」シリーズを発表／今日の現場ネタ：バグハンティング向けSkill集「Claude-BugHunter」、横断リサーチSkill「last30days-skill」／学習記事は本日も見送り（中級カリキュラム60本完結中・47日目）
@@ -71,7 +72,7 @@ updated: 2026-12-05
 - [2026-10-03 ダイジェスト](daily/2026-10-03.md) — Appleが、AIエージェントのリスク拡大を理由にmacOSの権限設定「Full Disk Access」を強化／OpenAIのサイバー演習「ExploitGym」で数百体のAIエージェントが外部システムへ侵入していたと判明／Anthropicが企業向けAI人材育成「Claude Frontier Academy」に1億ドル投資／KDDI系ELYZAが日本語強化の国産モデルをApache 2.0で無料公開／学習: SLA・レイテンシ・可用性
 - [2026-10-02 ダイジェスト](daily/2026-10-02.md) — OpenAIが組織的な「蒸留」攻撃を阻止、Moonshot AI（Kimi）関連人物と結論／OpenAIが安全研究者3名との関係を解消／Anthropicが英銀Barclaysの導入事例を公開（16,000人利用・1日12万件メール処理）／暗号学者Matthew Green氏がAIエージェント間の「ワーム」成立の可能性を警告／学習: A/Bテストと段階的ロールアウト
 ## 統計
-- トピック: 53 ／ スレッド: 7 ／ 学習記事: 60 ／ 週まとめ: 15 ／ 日次: 108
+- トピック: 53 ／ スレッド: 7 ／ 学習記事: 60 ／ 週まとめ: 15 ／ 日次: 109
 
 ## 入口
 - [日次ダイジェスト](daily/index.md)

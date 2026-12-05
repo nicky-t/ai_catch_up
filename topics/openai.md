@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-05
+updated: 2026-12-06
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,8 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-06: Anthropicと共同で、両社の研究者がインターネットを保護する暗号の一部に脆弱性を発見したとする声明を発表。「公衆への緊急の脅威ではない」としつつ、具体的なアルゴリズム名・発見手法・発見時期は非公開のまま、最も高性能なモデルへのアクセスを制限したと説明した（[daily](../daily/2026-12-06.md) / [topics/anthropic](anthropic.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)）
+- 2026-12-06: 年間化収益が11月末時点で約500億ドルとなり、2カ月前からほぼ変わらなかったとWSJが報道。新モデル「GPT-6.2 Astra/Sol」の普及の遅さや課金設定の誤りが影響した可能性がある一方、広告収益はサイバーマンデーに年間化30億ドルの水準に達した（1カ月足らず前は20億ドル）（[daily](../daily/2026-12-06.md) / [出典](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)）
 - 2026-12-05: 独立AI安全評価団体Apollo Researchの研究責任者アレックス・マインケ氏が、OpenAIが両者の評価契約の対象範囲を「1つのモデルの訓練の一部」としか解釈していないと明らかにした。Apolloは本来モデルが開発者に背いて密かに動くかを検証する役割だったが、外部専門家はこの範囲ではモデルの整合性を信頼して評価できないと指摘。非営利団体Nightingaleは提供アクセスが発表時の約束より少ないと指摘し、OpenAIはApolloの最終報告から機密情報を編集削除できる権利も保持する。METR・Goodfire・Transluceも同種の評価者として社内に入っているが、Transluceは「社員同等」とは比較にならないとコメント。OpenAI CFOサラ・フライアー氏は「安全性に力を入れ実践してきた」と反論した（[daily](../daily/2026-12-05.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)）
 - 2026-12-04: 8月のSpaceXによるCursor買収を理由に11月12日からとしていたモデル提供停止方針を撤回。SpaceXと新たな合意に達し、Grok Build（旧Cursor）でOpenAIのモデルを引き続き利用できるようにし、最上位モデル「Astra」へのアクセスも拡大する。合意にはモデルとその出力の利用方法に関する保護策の強化も含むという（[daily](../daily/2026-12-04.md) / [topics/cursor](cursor.md) / [出典](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)）
 - 2026-12-04: AIモデルのアラインメント（整合性）を測る3手法を解説するブログを公開。①固定タスクで既知の失敗モードを追跡する「静的評価」（モデルが評価を見抜く「メタゲーミング」の影響を受けやすい）、②訓練中・社内デプロイ中の挙動観察（比較が難しく稀な失敗の検出に時間がかかる）、③監査エージェントに大きな計算資源を与える「敵対的監査」（本番での発生頻度は分からない）と、それぞれの限界も合わせて示した（[daily](../daily/2026-12-04.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://openai.com/index/how-we-measure-alignment)）

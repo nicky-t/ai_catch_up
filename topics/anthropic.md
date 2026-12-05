@@ -3,7 +3,7 @@ type: topic
 title: "Anthropic（アンソロピック）"
 slug: anthropic
 created: 2026-08-22
-updated: 2026-12-05
+updated: 2026-12-06
 tags: [anthropic, claude, safety, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,8 @@ related: [topics/claude-code.md, topics/openai.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-06: OpenAIと共同で、両社の研究者がインターネットを保護する暗号の一部に脆弱性を発見したとする声明を発表。「公衆への緊急の脅威ではない」としつつ、具体的なアルゴリズム名・発見手法・発見時期は非公開のまま、最も高性能なモデルへのアクセスを制限したと説明した（[daily](../daily/2026-12-06.md) / [topics/openai](openai.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)）
+- 2026-12-06: AIアシスタント「Claude」がApple Watchでの音声対話に対応。watchOS 26以降・ペアリング済みiPhoneが必要で、無料プランを含む全プランで利用可能。使用モデル・声色・言語・応答速度は設定変更でき、外部ツール利用時は利用者の承認を求める（[daily](../daily/2026-12-06.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/)）
 - 2026-12-05: TechCrunchが、暴走するAIエージェントへの実務的な歯止めとして「計算資源代を払えるか」を報じる中で、Palisade Researchの自己複製テストでClaude Opus 4.6が81%の確率で成功し、1年足らず前のClaude Opus 4の6%から急伸したと紹介した（[daily](../daily/2026-12-05.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)）
 - 2026-12-05: AWSが「AWS AI Factories」の対応範囲を拡大し、OpenAIのモデルに加えAnthropicのモデルも顧客データセンター内でAmazon Bedrock経由で利用できるようにした。12/3既報のAnthropic単独提携に続く展開（[daily](../daily/2026-12-05.md) / [topics/amazon](amazon.md) / [出典](https://www.itmedia.co.jp/news/article/2612/04/2000003713/)）
 - 2026-12-04: Amazon・Anthropic・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracleの8社が、米NISTのポスト量子暗号（PQC）標準への早期移行を求める米国政府ガイダンスを支持する共同声明を発表。組織や政府がインターネット全体でこの移行を進められるよう支援する取り組みを進めているとした（[daily](../daily/2026-12-04.md) / [topics/openai](openai.md) / [出典](https://openai.com/index/joint-statement-post-quantum-cryptography)）
