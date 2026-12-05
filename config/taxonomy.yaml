@@ -32,6 +32,7 @@ categories:
     - cloudflare
     - replit
     - crowdstrike
+    - tsmc
     - japan-company   # 国内企業全般
   tool:
     - claude-code
@@ -86,6 +87,8 @@ importance_levels:
   medium: "注目。文脈として知っておくべき"
   low:    "参考。記録として残す"
 
+# 2026-12-06（2026-W49）: 採用済みの提案
+# - tsmc（2026-12-06提案、category: company）: 半導体製造のTSMCがアリゾナ工場への1000億ドル追加投資（累計265億ドル超）で登場。10/14（Microsoft新AIチップの製造委託先）・11/11・11/19（AnthropicのIPO私募出資者）・12/06（自己投資）と約2カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（nvidia/amd等）と同様の粒度で採用
 # 2026-11-29（2026-W48）: 採用済みの提案
 # - crowdstrike（2026-11-25提案、category: company）: 同業Zscalerを約439億ドルで買収しAIエージェント向けセキュリティ（Falcon Guardian）を強化。08-28・10-10・10-20・10-22・11-25と約3カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（cloudflare/nvidia等）と同様の粒度で採用
 # 2026-10-18（2026-W42）: 採用済みの提案
@@ -95,11 +98,7 @@ importance_levels:
 # - amd（2026-09-30提案、category: company）: Fei-Fei Li氏のWorld Labsを82億ドルで買収しNvidia対抗のAIチップ戦略を進めるなど、AI文脈での言及が今後も見込まれるため採用
 # 2026-09-27（2026-W39）: 採用済みの提案
 # - grok（2026-09-23提案、category: model）: 既存のmodelカテゴリ（gpt/claude/gemini/llama等）が企業タグと別に用意されている慣例に合わせ採用。company:xaiタグと併用する
-_proposed_tags:
-  - tag: tsmc
-    category: company
-    proposed: 2026-12-06
-    reason: 半導体製造のTSMCがアリゾナ工場への1000億ドル追加投資（累計265億ドル超）で登場。NVIDIAのチップ供給・AI計算基盤の文脈で今後も繰り返し言及される可能性が高く、既存のcompanyカテゴリ（nvidia/amd等）と同様の粒度で提案
+_proposed_tags: []
 # 2026-09-13（2026-W37）: 却下・取り下げ済みの提案（理由は weekly/2026-W37.md 参照）
 # - japanese-llm（2026-08-19提案、category: model）: W34〜W37の4週連続で新規登場・展開なしのため取り下げ
 # - privacy-processing（2026-08-20提案、category: technique）: 提案者も様子見と明言、W34〜W37の4週連続で新展開なしのため取り下げ

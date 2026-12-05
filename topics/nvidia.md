@@ -7,7 +7,7 @@ updated: 2026-12-06
 tags: [nvidia, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
-related: [topics/hugging-face.md, topics/anthropic.md, topics/jalapeno.md, threads/nvidia-leadership-crisis.md]
+related: [topics/hugging-face.md, topics/anthropic.md, topics/jalapeno.md, topics/tsmc.md, threads/nvidia-leadership-crisis.md]
 ---
 
 # NVIDIA（エヌビディア）
