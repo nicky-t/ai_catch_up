@@ -989,3 +989,10 @@ https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/
 https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/
 https://github.com/VoltAgent/awesome-design-md
 https://github.com/ChromeDevTools/chrome-devtools-mcp
+https://www.itmedia.co.jp/news/article/2612/06/2000003754/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html
+https://qiita.com/supportapp3/items/e000b1cb42c84a5a17ff
+https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+https://github.com/RinDig/icm-architect

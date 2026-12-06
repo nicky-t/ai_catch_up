@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-11-29
+updated: 2026-12-07
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,8 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-07: セキュリティ企業Apiiroの拡大調査で、「今後確認しない（Don't Ask Again）」設定に由来する認証情報漏えいが、Git履歴や共有の`settings.json`等も含めると1,994リポジトリ・2,539件（APIトークン398件、DBパスワード379件など）に達していたと判明（11月9日に未検証として既報の内容を確認）。1,105リポジトリの半数近くはClaudeを使って設定ファイル自体がコミットされていた。さらにQiitaでは個人検証者が、会話を保存する`/export`コマンドでプロンプトに貼ったAPIキーがデフォルトのファイル名にも反映されプロジェクトルート直下に保存されると報告（Claude Code 2.1.337で検証）（[daily](../daily/2026-12-07.md) / [出典1](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html) / [出典2](https://qiita.com/supportapp3/items/e000b1cb42c84a5a17ff)）
+- 2026-12-07: バージョン2.1.333〜337を公開。デスクトップ・クラウド・Remote Controlの各セッションでスキルをバックグラウンド実行できる機能、MCPサーバー詳細をフックに渡す`built_in`フラグ、Enterprise Admin Console管理の組織向けフック・ステータスバー対応などを追加。大きな差分やタブ文字を含むdiffでのUI固まりなどの不具合も修正（[daily](../daily/2026-12-07.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-11-29: バージョン2.1.332を公開。MCPサーバー側が提供するSkillsをベータで追加し、`/`メニューに「サーバー名:スキル名」の形式で表示されるようになった。スキル・コマンド読み込み時のインラインシェルコマンドを拒否できる新フックイベント`PreSkillShellCommand`も追加され、公開直後にZennで複数の実測検証記事が投稿された（[daily](../daily/2026-11-29.md) / [topics/mcp](mcp.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-11-27（今日の現場ネタ）: Claudeで作るスライドが毎回似た無難なデザインになる問題を避けるため、デザインを選べる「frontend-slides」「guizang-ppt-skill」（HTML出力）と、デザイン仕様書・ロックファイルで崩れを防ぐ「ppt-master」（.pptx出力）の3 Skillを比較した記事がQiitaで490いいね（[daily](../daily/2026-11-27.md) / [出典](https://qiita.com/nuco_d/items/b279477cbcdbe5921abd)）
 - 2026-11-26: Obsidian公式が「コネクタ」機能の一部として、ChatGPT・Claude・Google Antigravity・Grok Bot・Museなど主要AIエージェントからVault（保管庫）を操作するための公式スキル集をGitHubで公開。操作対象はローカルのVaultのみ（[daily](../daily/2026-11-27.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/)）
