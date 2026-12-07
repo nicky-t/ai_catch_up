@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-07: カナダ・タンブラーリッジの学校銃撃事件に関する訴訟の棄却を米連邦裁に申し立てた。加害者とChatGPTとの対話記録の一部を封印するよう求めていたが、ジャクリーン・コーリー判事はブリティッシュコロンビア州の関係者がプライバシー侵害を主張していないことなどを理由に封印請求を却下。OpenAIは精神療法士のような「警告義務」は負わないと主張し、ChatGPTは加害者のプロンプトに1,800回超応じず、専門家への相談を500回超促したと説明した（[daily](../daily/2026-12-08.md) / [出典](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)）
 - 2026-12-06: Anthropicと共同で、両社の研究者がインターネットを保護する暗号の一部に脆弱性を発見したとする声明を発表。「公衆への緊急の脅威ではない」としつつ、具体的なアルゴリズム名・発見手法・発見時期は非公開のまま、最も高性能なモデルへのアクセスを制限したと説明した（[daily](../daily/2026-12-06.md) / [topics/anthropic](anthropic.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)）
 - 2026-12-06: 年間化収益が11月末時点で約500億ドルとなり、2カ月前からほぼ変わらなかったとWSJが報道。新モデル「GPT-6.2 Astra/Sol」の普及の遅さや課金設定の誤りが影響した可能性がある一方、広告収益はサイバーマンデーに年間化30億ドルの水準に達した（1カ月足らず前は20億ドル）（[daily](../daily/2026-12-06.md) / [出典](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)）
 - 2026-12-05: 独立AI安全評価団体Apollo Researchの研究責任者アレックス・マインケ氏が、OpenAIが両者の評価契約の対象範囲を「1つのモデルの訓練の一部」としか解釈していないと明らかにした。Apolloは本来モデルが開発者に背いて密かに動くかを検証する役割だったが、外部専門家はこの範囲ではモデルの整合性を信頼して評価できないと指摘。非営利団体Nightingaleは提供アクセスが発表時の約束より少ないと指摘し、OpenAIはApolloの最終報告から機密情報を編集削除できる権利も保持する。METR・Goodfire・Transluceも同種の評価者として社内に入っているが、Transluceは「社員同等」とは比較にならないとコメント。OpenAI CFOサラ・フライアー氏は「安全性に力を入れ実践してきた」と反論した（[daily](../daily/2026-12-05.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)）

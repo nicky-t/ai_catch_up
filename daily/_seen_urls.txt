@@ -996,3 +996,10 @@ https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvi
 https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
 https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
 https://github.com/RinDig/icm-architect
+https://www.itmedia.co.jp/news/article/2612/07/2000003717/
+https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/
+https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
+https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/
+https://huggingface.co/blog/harness-adapters-for-all

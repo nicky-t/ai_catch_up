@@ -3,7 +3,7 @@ type: topic
 title: "エージェントハーネス（agent harness）"
 slug: agent-harness
 created: 2026-09-01
-updated: 2026-12-02
+updated: 2026-12-08
 tags: [agent, tool-use, prompt-engineering]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ AIエージェントに仕事を任せる際の「周りの仕組み」——ツ
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-07: Hugging Faceが、ハーネス別LoRAアダプターの対象を6種に拡大。「Inkling 2 Mini」をPiハーネス向けに適応させた場合、Terminal-Bench 2.1での成功率が56.2%から70.8%に向上し、出力トークン量も削減された（[daily](../daily/2026-12-08.md) / [topics/hugging-face](hugging-face.md) / [出典](https://huggingface.co/blog/harness-adapters-for-all)）
 - 2026-12-02: AWSが、AIエージェントによる挙動推定と証明言語Leanでの形式検証を組み合わせたデバッグ手法「Project C2」を発表。コード・仕様・顧客の期待から本来の動作をエージェントが推定しLeanで記述、境界付きモデル検査で実コードとの一致を検証し、不一致があれば修正を繰り返す。過去1カ月でAmazon Aurora・DynamoDB・EC2のバグを発見・修正した（[daily](../daily/2026-12-02.md) / [topics/amazon](amazon.md) / [出典](https://www.publickey1.jp/blog/26/awsproject_c2ailean.html)）
 - 2026-11-20: Hugging Faceが、ハーネス（実行環境）ごとに強化学習で学習したLoRAアダプターを組み込む手法を公開。Pi・OpenCode・Hermes Agentの3種のハーネスでQwen3.8-27Bに適用し、SWE-bench Pro（上位51件）の正答率を最大24ポイント改善。別種のタスク（AutomationBench）では明確な改善が見られず、効果は課題の種類に依存するという（[daily](../daily/2026-11-23.md) / [topics/hugging-face](hugging-face.md) / [出典](https://huggingface.co/blog/harness-adapters-at-scale)）
 - 2026-11-13（今日の現場ネタ）: シニアエンジニアの開発ワークフローをAIコーディングエージェントに守らせるSkill集「agent-skills」がGitHub Trendingで急上昇（本日+812スター・累計11.7万）。定義・計画・実装・検証・レビュー・リリースの25スキルと9スラッシュコマンドで構成し、70以上のエージェントに対応（[daily](../daily/2026-11-13.md) / [topics/claude-code](claude-code.md) / [出典](https://github.com/addyosmani/agent-skills)）

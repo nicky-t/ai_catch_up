@@ -3,7 +3,7 @@ type: topic
 title: "富士通（Fujitsu）"
 slug: fujitsu
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-08
 tags: [japan-company, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -19,6 +19,7 @@ related: [threads/japan-ai-adoption.md]
 - 独自アーキテクチャ「PHOTON」（2026年6月発表）を使い、Transformerベースのオープンウェイトモデルを変換して処理効率を高める
 - 2026年12月、フルスクラッチ学習の国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表。Googleの「Gemma 4 26B A4B」との26ベンチマーク比較で21種で上回ったと説明（平均スコアは37.6%対56.5%、いずれも自社発表の数値で第三者検証ではない）
 - 独自CPU「FUJITSU-MONAKA」などハードウェアとモデルを組み合わせる方向性を示している（要追記：具体的な統合方法は今後の発表で補う）
+- 「Kozuchi PHOTON 35B A3B」について、開発者の市川佑馬氏は他モデルの出力を学習に使う「蒸留」を一切行っていないと説明。3B規模のモデルで学習データを徹底的に選別し、MoE計算の高速化（Sonic MoE）やデータ混合比の最適化も組み合わせて高精度を実現したという（開発者本人の説明で第三者検証は示されていない）
 
 ## 実務での使い方
 - 企業のプライベート環境で複数のAIモデルを組み合わせ、性能・コスト・セキュリティを両立させる「Multi LLM Orchestrator」の実証実験を2026年12月4日から開始。許可された必要最小限の情報に限り社外のAIを使う仕組みも備えるとされる（要追記：実証の対象企業・結果は今後補う）
@@ -31,6 +32,7 @@ related: [threads/japan-ai-adoption.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-07: 開発者の市川佑馬氏がX上で、「Kozuchi PHOTON 35B A3B」は他モデルの出力を学習に使う「蒸留」を一切行っていないと説明。「3B規模のモデルを用いて学習データを徹底的に選別することで、この精度を実現した」とし、MoE計算の高速化（Sonic MoE）の改良やデータ混合比の最適化、AIエージェントの活用による学習速度の向上も要因に挙げた。開発者本人による説明で、第三者による検証は示されていない（[daily](../daily/2026-12-08.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/)）
 - 2026-12-05: フルスクラッチ学習の国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表。独自アーキテクチャ「PHOTON」（6月発表）を採用し、Googleの「Gemma 4 26B A4B」との26ベンチマーク比較で21種で上回ったとする（平均スコア37.6%対56.5%、自社発表）。同日、企業のプライベート環境で複数モデルを組み合わせる「Multi LLM Orchestrator」の実証実験も開始（[daily](../daily/2026-12-05.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/)）
 
 ## 関連
