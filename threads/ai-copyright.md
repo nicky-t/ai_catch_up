@@ -3,7 +3,7 @@ type: thread
 title: "AI学習と著作権をめぐる訴訟・議論（ai-copyright）"
 slug: ai-copyright
 created: 2026-08-24
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [copyright, regulation]
 status: active
 related: [topics/anthropic.md]
@@ -24,6 +24,7 @@ related: [topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-09: New York Timesが、対話AI「Grok」がNYTの報道コンテンツで学習されたとして運営会社SpaceXAIを著作権侵害で提訴。訴状は「生成AI技術と独立系ジャーナリズムは両立しないものではない」としつつ、AIチャットボットがニュース的サービスを提供できるのは人間が作ったジャーナリズムのコピーに依存しているためだと主張。NYTは既にOpenAI・Microsoft・Perplexityにも同種の訴訟を起こしている（[daily](../daily/2026-12-09.md) / [topics/xai](../topics/xai.md) / [出典](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)）
 - 2026-12-07: 歌手のAdoさんが、Xで生成AIを使ったファンアートの投稿を控えるよう呼びかけた。対象は生成AIで一から制作した作品に加え、他のクリエイターの作品をAIに入力して生成したイラストやGIFも含む。AIの有用性自体は認めつつ「クリエイターの方々を傷つけることになります」「創作活動がAIに取って代わられることになれば、多くのクリエイターが悲しむ」と述べた。権利者本人による懸念表明が、法的な適法性とは別の軸で問題になりうることを示す事例（[daily](../daily/2026-12-08.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/)）
 - 2026-12-07: AI作曲サービスのSunoが、複数回のプロンプトで人間の関与があった楽曲にその旨を示すラベルを導入する計画を発表。単一のプロンプトのみで生成した楽曲には「人間の関与がごくわずか」という開示が付く。プラットフォーム側がこれを「完全なAI生成物ではない証明」として受け入れるかは不明だが、12/6既報のYouTubeの「完全AI」楽曲の収益分配除外方針に続き、AI生成音楽の線引きを事業者側が運用に落とす事例が積み上がっている（[daily](../daily/2026-12-08.md) / [出典](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)）
 - 2026-12-06: YouTubeが、人間のアーティストをAIの影響から守る措置を発表。AI生成音楽自体の削除はしないが、完全にAIが生成した「fully AI」楽曲はサブスクリプション収益の分配対象から除外する。「ファンが音楽サブスクリプションに支払ったお金は、その音楽を作った人に還元されるべきだ」と説明し、アーティストが自分の声を模倣したAI音源を検出・削除依頼できる仕組みと、人間制作の高品質な音楽を推奨で優先する取り組みも導入。広告収益への扱いは言及がなく、「完全にAI」の線引きの詳細も不明。11月にTidalが完全AI楽曲を禁止した動きに続く（[daily](../daily/2026-12-06.md) / [出典](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)）

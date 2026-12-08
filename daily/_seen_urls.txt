@@ -1003,3 +1003,14 @@ https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai
 https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
 https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/
 https://huggingface.co/blog/harness-adapters-for-all
+https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+https://www.itmedia.co.jp/news/article/2612/08/2000003819/
+https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+https://www.itmedia.co.jp/news/article/2612/08/2000003808/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html
+https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/
+https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+https://github.com/jackwener/OpenCLI
+https://github.com/magnitudedev/magnitude

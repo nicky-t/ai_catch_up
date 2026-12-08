@@ -3,7 +3,7 @@ type: thread
 title: "NVIDIAのトップ人事危機（nvidia-leadership-crisis）"
 slug: nvidia-leadership-crisis
 created: 2026-11-16
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [nvidia, safety]
 status: active
 related: [topics/nvidia.md]
@@ -29,6 +29,7 @@ related: [topics/nvidia.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-09: ニューヨーク連邦検察が、NVIDIA製GPU（B200・H200含む）を中国Megaspeed社へ転用しようとした3人（Shuwei "Sam" Shao、Yih-Shyan "Wally" Liaw、Ruei-Tsang "Steven" Chang）を輸出管理法違反等3罪で起訴。約25億ドル相当のサーバー機器の購入・転売を計画していたとされ、NVIDIAが2025年2月にMegaspeedをサプライヤー保留にした後も計画は継続し10月のNYT報道後も続いていたという。NVIDIA・Megaspeed自体は不起訴（[daily](../daily/2026-12-09.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)）
 - 2026-12-07: 米司法長官トッド・ブランシュ氏が複数のサンデー番組で、NVIDIAが刑法に違反した証拠はないと述べ「良き企業市民」と評した。前週の議会証言でウォーレン議員らから強まっていた「議会で嘘をついた」「刑事訴追すべきだ」との批判への事実上の反論となる。サーバーの中国流出経路について司法省の複数調査が進行中としつつ、それにはNVIDIAへの虚偽説明が伴う必要があると指摘し、中国情報機関との接点が疑われるアリス・フアン氏がスパイかどうかにも疑問を呈した（[daily](../daily/2026-12-07.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)）
 - 2026-12-06: 下院外交委員会が、12月2日に行われたフアン氏の非公開証言の全文を公開。委員会によると証言中に「I do not recall（記憶にない）」を138回、「I don't know（知らない）」を122回使用。委員長Brian Mast氏は「意図的な無視」と批判し、中国特別委員会委員長John Moolenaar氏と共同で「フアン氏の優秀さは誰も疑わないが、中国のスパイ活動の脅威を理解する必要がある」「年内に輸出管理法案を通すべきだ」と声明。安全保障機密情報の取扱資格の有無を問われ「時々です」、等級は「確信がない」と返答。同じ週末、NVIDIAはSECへの10-Q提出を延期し、経営陣が関係開示の社内規定を守らず内部通報も適切な担当者に伝わらなかったとして「財務報告の内部統制に重大な欠陥がある」と開示。元販売責任者Ajay Puri氏とSuper Micro社元幹部との関係（WSJ報道によれば交際後に結婚、7月に退職）も調査対象になっているという（[daily](../daily/2026-12-06.md) / [topics/nvidia](../topics/nvidia.md) / [出典1](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) / [出典2](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)）
 - 2026-12-05: 上院証言後、与野党双方の議員から批判が強まる。ウォーレン議員は、フアン氏が中国へのチップ流出を公に否定していた一方で実際には流出工作を把握していたとみて「議会に対し明らかに嘘をついた」「それは重罪だ」と述べ、司法省への刑事告発を同僚議員と協議する考えを示した。対中輸出許可申請で中国軍が流出チップに依存する理由がないと伝えていたか問われたフアン氏は「質問の意味が分からない」と返答。ギャロット議員もMegaspeed社元幹部と中国情報機関の関係をフアン氏がNYT報道前に知っていた証拠があれば訴追の可能性に言及。スコット議員は「いつ何を知っていたか」の全容開示を要求しフアン氏は「協力したい」と応じた。商務長官ラトニック氏は12月17日に証言予定で、民主党は来年の議会多数派奪還後も追及を継続する構え（[daily](../daily/2026-12-05.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)）

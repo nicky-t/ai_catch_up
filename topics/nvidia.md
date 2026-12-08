@@ -3,7 +3,7 @@ type: topic
 title: "NVIDIA（エヌビディア）"
 slug: nvidia
 created: 2026-08-28
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [nvidia, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -30,6 +30,7 @@ AIモデルの学習・推論に使われるGPU（画像処理用半導体）を
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-09: ニューヨーク連邦検察が、NVIDIA製GPU（B200・H200含む）を中国Megaspeed社へ転用しようとした3人を輸出管理法違反等3罪で起訴。約25億ドル相当のサーバー機器の購入・転売を計画していたとされ、NVIDIAが2025年2月にMegaspeedをサプライヤー保留にした後も計画は継続し10月のNYT報道後も続いていたという。NVIDIA・Megaspeed自体は不起訴（[daily](../daily/2026-12-09.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)）
 - 2026-12-07: 米司法長官トッド・ブランシュ氏が複数のサンデー番組で、NVIDIAが刑法に違反した証拠はないと述べ「良き企業市民」と評した。前週の下院・上院証言でウォーレン議員らから強まっていた「議会で嘘をついた」との批判への事実上の反論。サーバーの中国流出経路について司法省の複数調査が進行中としつつ、それにはNVIDIAへの虚偽説明が伴う必要があると指摘し、アリス・フアン氏がスパイかどうかにも疑問を呈した（[daily](../daily/2026-12-07.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)）
 - 2026-12-06: 下院外交委員会が12月2日の非公開証言の全文を公開。フアン氏は「記憶にない」を138回、「知らない」を122回使用したと判明し、委員長Brian Mast氏は「意図的な無視」と批判。同じ週末、NVIDIAはSECへの10-Q提出を延期し、経営陣が関係開示の社内規定を守らず内部通報も適切な担当者に伝わらなかったとして「財務報告の内部統制に重大な欠陥がある」と開示した。元販売責任者Ajay Puri氏とSuper Micro社元幹部との関係も調査対象（[daily](../daily/2026-12-06.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典1](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) / [出典2](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)）
 - 2026-12-06（関連）: TSMCがアリゾナ州の半導体製造拠点にさらに1000億ドルを追加投資すると発表（累計265億ドル超）。5棟目のウエハー工場の起工式にはApple・AMD・Broadcom・Qualcommの各CEOが出席したが、NVIDIAのフアンCEOはCNBC報道によれば欠席したという（[daily](../daily/2026-12-06.md) / [出典](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)）

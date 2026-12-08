@@ -3,7 +3,7 @@ type: thread
 title: "AI安全規制の動き（ai-safety-regulation）"
 slug: ai-safety-regulation
 created: 2026-08-23
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [regulation, safety]
 status: active
 related: [topics/openai.md, topics/anthropic.md]
@@ -31,6 +31,8 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-09: Anthropicが、広く使われている暗号規格の脆弱性を調べる目的でClaudeを使うことを全利用者に禁止。対象はMythos 5.2・Opus 5.5・Fable 5.2で、セキュリティ専門家向け「Cyber Verification Program」利用者も例外ではない。12/5のOpenAI・Anthropic共同声明、12/7のNYT報道（Anthropicが10月に楕円曲線暗号の脆弱性を発見、OpenAIが翌月再現）を踏まえた措置とみられる（[daily](../daily/2026-12-09.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)）
+- 2026-12-09: Anthropic CEOのダリオ・アモデイ氏が、中国を含む世界規模のAI開発一時停止について「各国の順守状況を検証できる形で実現するなら」条件付きで賛成する考えをXで表明。実現性は「極めて低い」としつつ、現実的な代案として「世界全体でAI開発のペースを落とす」提案を再提示した（[daily](../daily/2026-12-09.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003819/)）
 - 2026-12-07: 英MI6長官ブレーズ・メトレウェリ氏がドーハフォーラムで演説し、AIの「再帰的自己改善（RSI）」が目前に迫っていると警告。重要インフラへの攻撃や暗号技術への攻撃など破滅的リスクをMI6が追跡しているとし、AI開発企業に3つの要請（独立評価機関による公開前評価、攻撃的サイバー能力モデルの防御側への優先提供、人間監督下での段階的な自律性拡大）を示した。中国との国際協力も訴えた（[daily](../daily/2026-12-07.md) / [出典](https://www.itmedia.co.jp/news/article/2612/06/2000003754/)）
 - 2026-12-06: OpenAIとAnthropicが、両社の研究者がインターネットを保護する暗号の一部に脆弱性を発見したとする共同声明を発表。弱点は長年存在していた数学的な根本原理に起因するとしつつ、具体的なアルゴリズム名・発見手法・発見時期は非公開。「公衆への緊急の脅威ではない」としつつ最も高性能なモデルへのアクセスを制限した。同日、米NSA等の連邦セキュリティ機関も「超知能の進展」に言及した声明を発表し、既存暗号への広範で即時の脅威はないとしつつデジタル基盤の早期更新を促した。Amazon・Anthropic・Apple・Cloudflare・Google・Meta・Microsoft・OpenAI・Oracleは量子耐性暗号への移行を支持する別の共同声明も発表し、CloudflareのCEOは「RSAや楕円曲線暗号を使うものは影響を受ける可能性があると想定すべき」と投稿。ビットコイン等の暗号資産が一時売られる場面もあった（[daily](../daily/2026-12-06.md) / [topics/openai](../topics/openai.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)）
 - 2026-12-05: 独立AI安全評価団体Apollo Researchの研究責任者アレックス・マインケ氏が、OpenAIが両者の評価契約の対象範囲を「1つのモデルの訓練の一部」としか解釈していないと明らかにした。外部専門家はこの範囲ではモデルの整合性を信頼して評価できないと指摘し、非営利団体Nightingaleは提供アクセスが発表時の約束より少なくApolloは「アクセス不足で結論を出せない」と報告することになりそうだと予測。OpenAIはApolloの最終報告から機密情報を編集削除できる権利も保持する（[daily](../daily/2026-12-05.md) / [topics/openai](../topics/openai.md) / [出典](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)）

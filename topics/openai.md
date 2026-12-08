@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-09: Microsoft・NVIDIA・Notionと共同で、AIツール間でユーザーのコンテキストを共有できる仕組み「Interoperable Context」の構築を発表。MCP・AGENTS.md・Agent Skills・Agent Pluginsを基盤にする想定で、Anthropic・Google・Metaは発表時点で参加していない（[daily](../daily/2026-12-09.md) / [topics/mcp](mcp.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003808/)）
 - 2026-12-07: カナダ・タンブラーリッジの学校銃撃事件に関する訴訟の棄却を米連邦裁に申し立てた。加害者とChatGPTとの対話記録の一部を封印するよう求めていたが、ジャクリーン・コーリー判事はブリティッシュコロンビア州の関係者がプライバシー侵害を主張していないことなどを理由に封印請求を却下。OpenAIは精神療法士のような「警告義務」は負わないと主張し、ChatGPTは加害者のプロンプトに1,800回超応じず、専門家への相談を500回超促したと説明した（[daily](../daily/2026-12-08.md) / [出典](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)）
 - 2026-12-06: Anthropicと共同で、両社の研究者がインターネットを保護する暗号の一部に脆弱性を発見したとする声明を発表。「公衆への緊急の脅威ではない」としつつ、具体的なアルゴリズム名・発見手法・発見時期は非公開のまま、最も高性能なモデルへのアクセスを制限したと説明した（[daily](../daily/2026-12-06.md) / [topics/anthropic](anthropic.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)）
 - 2026-12-06: 年間化収益が11月末時点で約500億ドルとなり、2カ月前からほぼ変わらなかったとWSJが報道。新モデル「GPT-6.2 Astra/Sol」の普及の遅さや課金設定の誤りが影響した可能性がある一方、広告収益はサイバーマンデーに年間化30億ドルの水準に達した（1カ月足らず前は20億ドル）（[daily](../daily/2026-12-06.md) / [出典](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)）

@@ -3,7 +3,7 @@ type: topic
 title: "xAI（エックスエーアイ）"
 slug: xai
 created: 2026-09-23
-updated: 2026-12-02
+updated: 2026-12-09
 tags: [xai, grok]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-09: New York Timesが、対話AI「Grok」がNYTの報道コンテンツで学習されたとして運営会社SpaceXAIを著作権侵害で提訴。NYTは既にOpenAI・Microsoft・Perplexityにも同種の訴訟を起こしている（[daily](../daily/2026-12-09.md) / [threads/ai-copyright](../threads/ai-copyright.md) / [出典](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)）
 - 2026-12-02: 8月にCursorの開発企業を買収した米SpaceX Super Intelligence（旧SpaceXAI、社名変更）が、両社製品の開発チーム統合に伴い「Grok」ブランドへの統一を図り、Cursorを「Grok Build」へ改称した（11月30日発表）。デスクトップアプリの刷新・エージェント並行管理機能の強化など複数の新機能を同時公開（[daily](../daily/2026-12-02.md) / [topics/cursor](cursor.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/)）
 - 2026-11-22（週次整理・要追記対応）: 決済企業Shift4 Paymentsが、xAIのオンサイト技術支援を経て顧客感情分析用途でGrokを日常利用する複数百万ドル規模の契約を結んだとBloombergが報道（2026年3月20日付、要約報道による確認）。コーディング用途ではAnthropicのClaudeを継続利用しており、部分的な切り替えにとどまる（[出典](https://www.paymentsdive.com/news/shift4-taps-xai-for-customer-service/813580/)、取得日2026-11-22）
 - 2026-11-03: ハロウィーン週末、一部のGrok Bot利用者が夜間未使用にもかかわらず週次利用上限に達する事象が発生。イーロン・マスク氏はXで不具合ではなく意図的な変更と認め「Grok Botを提供するコストは収益に対して持続不可能なほど高かった」と説明した。新しい上限の数値やコストの金額は非公表（[daily](../daily/2026-11-03.md) / [出典](https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/)）
