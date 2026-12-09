@@ -1014,3 +1014,14 @@ https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
 https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
 https://github.com/jackwener/OpenCLI
 https://github.com/magnitudedev/magnitude
+https://www.itmedia.co.jp/news/article/2612/09/2000003848/
+https://www.itmedia.co.jp/news/article/2612/09/2000003718/
+https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/
+https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+https://www.itmedia.co.jp/news/article/2612/09/2000003820/
+https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/
+https://openai.com/index/violence-interventions-in-chatgpt
+https://www.itmedia.co.jp/business/articles/2612/09/news064.html
+https://github.com/hindsightai/hindsight
+https://getfrostbyte.dev/?via=hn

@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -29,6 +29,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-10: みずほ証券が、Cognition AI JapanのイベントでAI駆動開発の事例を公開。2025年7月にDevinを知り12月にエンタープライズ契約、PHPの脆弱性対応における影響調査に活用した。10システムのコードスキャンは1システム平均9分・全体55分で完了し、対応が必要と判定された1システムの影響調査に38分、レポート作成に10分（ソースコード修正は不要だった回）。担当者は人手なら10システムの調査に「数日かかっていた」と推測しているが、これは計測値ではなく見積もり（[daily](../daily/2026-12-10.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/)）
 - 2026-12-09: エンジニア経験のないJR九州の現業部門職員が、Pythonフレームワーク製の業務改善アプリ（車両データのリアルタイム監視・シフト作成）をGeminiに自然言語で要件を伝えて開発し、コードの9割以上をGeminiが記述。外部ベンダーなら1年かかる想定を2〜3カ月に短縮した。2025年9月にPoC開始、11月にGemini採用、運用開始時点で約400人にアカウントを広く開放し部門別研修・活用事例共有を併走させた（[daily](../daily/2026-12-09.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html)）
 - 2026-12-06: ローソンが、調理ロボットで加熱調理したラーメンを12月3日から江東潮見一丁目店・横浜樽町三丁目店・海老名中央店の3店舗限定で発売。スマートフォン・店内端末・レジのいずれかで注文を受けてから調理する。使用するのはTechMagic（東京都江東区）製の調理ロボット「I-Robo 2」で、かき混ぜ・加熱・鍋の洗浄を自動化し熟練者のレシピを再現するという。商品は「鍋さばき！醤油ラーメン」など計5種。2025年7月から一部店舗で同ロボットを実証しチャーハン・焼きそばなど既に16品を販売しており、今回はラーメンへの展開（[daily](../daily/2026-12-06.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/)）
 - 2026-12-05: 富士通が、自社でフルスクラッチ学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表。独自アーキテクチャ「PHOTON」（6月発表）を採用し、Googleの「Gemma 4 26B A4B」との26ベンチマーク比較で21種で上回ったとする（平均スコア37.6%対56.5%、自社発表）。同日、企業のプライベート環境で複数モデルを組み合わせる「Multi LLM Orchestrator」の実証実験も開始した（[daily](../daily/2026-12-05.md) / [topics/fujitsu](../topics/fujitsu.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/)）

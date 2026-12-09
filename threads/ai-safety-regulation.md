@@ -3,7 +3,7 @@ type: thread
 title: "AI安全規制の動き（ai-safety-regulation）"
 slug: ai-safety-regulation
 created: 2026-08-23
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [regulation, safety]
 status: active
 related: [topics/openai.md, topics/anthropic.md]
@@ -31,6 +31,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-10: Microsoftが65ページの白書「AI Safety Can't Wait」を公開し、米議会に2027年上半期までに超党派のAI安全法を成立させるよう要求。柱は最先端モデルの公開前の安全性評価義務化・政府による危険なモデルの公開停止権限・暗号解読目的のAI利用制限・人間の監督なしの自律的自己改善の禁止・国際的な安全基準の協調の5点。ブラッド・スミス社長は「AIの進歩が社会の安全確保能力を上回っている」と説明した（[daily](../daily/2026-12-10.md) / [topics/microsoft](../topics/microsoft.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003848/)）
 - 2026-12-09: Anthropicが、広く使われている暗号規格の脆弱性を調べる目的でClaudeを使うことを全利用者に禁止。対象はMythos 5.2・Opus 5.5・Fable 5.2で、セキュリティ専門家向け「Cyber Verification Program」利用者も例外ではない。12/5のOpenAI・Anthropic共同声明、12/7のNYT報道（Anthropicが10月に楕円曲線暗号の脆弱性を発見、OpenAIが翌月再現）を踏まえた措置とみられる（[daily](../daily/2026-12-09.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)）
 - 2026-12-09: Anthropic CEOのダリオ・アモデイ氏が、中国を含む世界規模のAI開発一時停止について「各国の順守状況を検証できる形で実現するなら」条件付きで賛成する考えをXで表明。実現性は「極めて低い」としつつ、現実的な代案として「世界全体でAI開発のペースを落とす」提案を再提示した（[daily](../daily/2026-12-09.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003819/)）
 - 2026-12-07: 英MI6長官ブレーズ・メトレウェリ氏がドーハフォーラムで演説し、AIの「再帰的自己改善（RSI）」が目前に迫っていると警告。重要インフラへの攻撃や暗号技術への攻撃など破滅的リスクをMI6が追跡しているとし、AI開発企業に3つの要請（独立評価機関による公開前評価、攻撃的サイバー能力モデルの防御側への優先提供、人間監督下での段階的な自律性拡大）を示した。中国との国際協力も訴えた（[daily](../daily/2026-12-07.md) / [出典](https://www.itmedia.co.jp/news/article/2612/06/2000003754/)）

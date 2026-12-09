@@ -3,7 +3,7 @@ type: topic
 title: "Anthropic（アンソロピック）"
 slug: anthropic
 created: 2026-08-22
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [anthropic, claude, safety, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ related: [topics/claude-code.md, topics/openai.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-10: 組織内の同僚が作ったClaudeの成果物（Artifacts）を探して再利用できる新ページ「Claude Explore」をベータ公開。公開時に「Explore に表示」を選ぶと同じ組織内の同僚に見えるようになり、管理者は人気の成果物を目立たせられる。Anthropic社員などの成果物を誰でも見られる公開版ページも別途用意し、Web・デスクトップでベータ提供（EU・英国を除く）（[daily](../daily/2026-12-10.md) / [出典](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)）
 - 2026-12-09: Claudeによる広く使われる暗号規格の脆弱性研究を全利用者に禁止。対象はMythos 5.2・Opus 5.5・Fable 5.2で、セキュリティ専門家向け「Cyber Verification Program」利用者も例外ではない。12/5のOpenAIとの共同声明、12/7のNYT報道（Anthropicが10月に楕円曲線暗号の脆弱性を発見、OpenAIが翌月再現）を踏まえた措置とみられる（[daily](../daily/2026-12-09.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)）
 - 2026-12-09: CEOのダリオ・アモデイ氏が、中国を含む世界規模のAI開発一時停止について「各国の順守状況を検証できる形で実現するなら」条件付きで賛成する考えをXで表明。実現性は「極めて低い」としつつ、現実的な代案として「世界全体でAI開発のペースを落とす」提案を再提示した（[daily](../daily/2026-12-09.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003819/)）
 - 2026-12-09: 所属の数学者が、Claudeとの共同作業でABC予想の証明に至ったとXに投稿。11/23既報のリーマン予想の件に続く発信で、数学界による独立検証はこれから（[daily](../daily/2026-12-09.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/)）

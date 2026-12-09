@@ -3,7 +3,7 @@ type: topic
 title: "Microsoft（マイクロソフト）"
 slug: microsoft
 created: 2026-09-06
-updated: 2026-12-01
+updated: 2026-12-10
 tags: [microsoft, guardrails, prompt-engineering, safety, cost, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ Windows・Office・Azure・GitHubなどを展開する米国のテクノロジ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-10: 65ページの白書「AI Safety Can't Wait」を公開し、米議会に2027年上半期までに超党派のAI安全法を成立させるよう要求。柱は最先端モデルの公開前の安全性評価義務化・政府による危険なモデルの公開停止権限・暗号解読目的のAI利用制限・人間の監督なしの自律的自己改善の禁止・国際的な安全基準の協調の5点。ブラッド・スミス社長は「AIの進歩が社会の安全確保能力を上回っている」と説明した（[daily](../daily/2026-12-10.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003848/)）
 - 2026-12-01: 参天製薬が2025年11月ごろからMicrosoft Copilotを全世界の社員に展開し、導入1年で社内に約4,000のAIエージェントが作られたと公表。95%超は業務部門の社員が作った宣言型（ローコード）エージェントで、約180人の「アンバサダー」が各事業部に配置され知見を横展開する体制。深いシステム連携が必要な一部（約10件）はIT部門がコードで構築し、データ利用はMicrosoft 365のセキュリティ範囲に限定、使われないエージェントは退役させる運用ルールも設けた（[daily](../daily/2026-12-01.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html)）
 - 2026-11-18（Ignite 2026）: 「AIによるサイバー攻撃にAIで対抗」する新サービス「Microsoft Perception」を発表。攻撃側視点で脆弱性を探す「Red」・検知と調査を行う「Blue」・修正を行う「Green」の3種のAIエージェント群がプレイブックに沿って自律連携する設計で、Greenチームの修正対象はAWS・Google Cloudにも対応。重要な判断には人間が関わるという（[daily](../daily/2026-11-21.md) / [出典](https://www.itmedia.co.jp/news/article/2611/20/2000003368/)）
 - 2026-11-13: Microsoft 365（Outlook・Teams等）で障害が発生し、ChatGPTとClaudeのMicrosoft 365コネクタも正常動作しなくなった。Microsoftはサイバー攻撃やAIとは無関係のネットワーク容量増強時の問題と説明し、14日未明までに両社とも復旧を報告（[daily](../daily/2026-11-15.md) / [topics/anthropic](anthropic.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/13/2000003164/)）

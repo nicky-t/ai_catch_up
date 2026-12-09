@@ -3,7 +3,7 @@ type: topic
 title: "富士通（Fujitsu）"
 slug: fujitsu
 created: 2026-12-05
-updated: 2026-12-08
+updated: 2026-12-10
 tags: [japan-company, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ related: [threads/japan-ai-adoption.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-10: CTOが自社開発CPU「FUJITSU-MONAKA」について「断トツでNo.1」と発言。1チップ144コア・TSMCの2nmプロセスで製造し、AIシステムにおけるCPUとGPUの比率は2年前の1対8から現在は1対2に変化したと説明。学習はGPUが適するが、推論・AIエージェント運用ではデータの前処理・後処理やアプリ連携にCPUが必要になるとした（[daily](../daily/2026-12-10.md) / [出典](https://www.itmedia.co.jp/business/articles/2612/09/news064.html)）
 - 2026-12-07: 開発者の市川佑馬氏がX上で、「Kozuchi PHOTON 35B A3B」は他モデルの出力を学習に使う「蒸留」を一切行っていないと説明。「3B規模のモデルを用いて学習データを徹底的に選別することで、この精度を実現した」とし、MoE計算の高速化（Sonic MoE）の改良やデータ混合比の最適化、AIエージェントの活用による学習速度の向上も要因に挙げた。開発者本人による説明で、第三者による検証は示されていない（[daily](../daily/2026-12-08.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/)）
 - 2026-12-05: フルスクラッチ学習の国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表。独自アーキテクチャ「PHOTON」（6月発表）を採用し、Googleの「Gemma 4 26B A4B」との26ベンチマーク比較で21種で上回ったとする（平均スコア37.6%対56.5%、自社発表）。同日、企業のプライベート環境で複数モデルを組み合わせる「Multi LLM Orchestrator」の実証実験も開始（[daily](../daily/2026-12-05.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/)）
 
