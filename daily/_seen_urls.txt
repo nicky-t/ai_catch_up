@@ -1025,3 +1025,14 @@ https://openai.com/index/violence-interventions-in-chatgpt
 https://www.itmedia.co.jp/business/articles/2612/09/news064.html
 https://github.com/hindsightai/hindsight
 https://getfrostbyte.dev/?via=hn
+https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+https://alignment.anthropic.com/2026/pretraining-misalignment/
+https://simonwillison.net/2026/Dec/10/claude-model-4/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html
+https://www.itmedia.co.jp/news/article/2612/09/2000003868/
+https://www.itmedia.co.jp/news/article/2612/10/2000003888/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html
+https://qiita.com/supportapp3/items/a50177ba721d47fe837a
+https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html
+https://github.com/mksglu/context-mode

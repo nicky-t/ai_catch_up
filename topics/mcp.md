@@ -3,7 +3,7 @@ type: topic
 title: "MCP（Model Context Protocol）"
 slug: mcp
 created: 2026-08-23
-updated: 2026-12-09
+updated: 2026-12-11
 tags: [mcp, agent, tool-use, guardrails]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ AI アシスタントが外部のデータ源・ツール・業務システム�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-11: Anthropic・OpenAI・Oktaなどが、AIエージェントのアクセスを認可するオープン規格「Workload Authorization Grant（WAG）」を策定。OAuthを基盤にエージェントごとに短命なクライアント認証情報を発行し、共有APIキーの使い回しによる権限過剰付与を防ぐ。IETFドラフトとして提案され、MCPサーバーの対応も進んでいる（[daily](../daily/2026-12-11.md) / [topics/anthropic](anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html)）
 - 2026-12-09: OpenAI・Microsoft・NVIDIA・Notionの4社が、複数のAIツール間でユーザー自身のコンテキスト（習慣・好み・信頼する情報源等）を共有できる仕組み「Interoperable Context」の構築を公開書簡で発表。MCP・AGENTS.md・Agent Skills・Agent Pluginsを基盤にする想定で、発表時点でAnthropic・Google・Metaの名前はない（[daily](../daily/2026-12-09.md) / [topics/openai](openai.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003808/)）
 - 2026-11-30: Linux Foundation傘下のAgentic AI Foundation（AAIF）が、MCP仕様の更新を基本的に毎年3月・9月の最終火曜日に行う方針を発表。計画立案（8カ月前）からソフトフリーズ（2カ月半前）・ハードフリーズ（1カ月前）までの逆算スケジュールを定め、次回更新は2027年3月30日の予定。これまで不定期だった更新計画が開発者に見通しやすくなる（[daily](../daily/2026-11-30.md) / [出典](https://www.publickey1.jp/blog/26/mcp39.html)）
 - 2026-11-30（今日の現場ネタ）: Google Stitchのデザインをコーディングエージェントに渡すSkill集「stitch-skills」がGitHub Trendingで急上昇（本日+329スター、累計約1.42万）。React・React Native・shadcn/uiへの変換やDESIGN.md管理に対応し、事前にStitch MCPサーバーの設定が必要（[daily](../daily/2026-11-30.md) / [出典](https://github.com/google-labs-code/stitch-skills)）

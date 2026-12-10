@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,7 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-11: 10月から先行提供していた業務向けAIエージェント「Geminiエージェント」を、企業規模を問わず日本を含む世界へ拡大すると発表。12月10日から「minis」のプレビュー提供を開始、利用モデルはGoogle製に加えAnthropicのClaudeも選べる。国内従業員50人以下の新規顧客は2027年3月31日まで対象プランが15％割引（[daily](../daily/2026-12-11.md) / [topics/anthropic](anthropic.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/news/article/2612/10/2000003888/)）
 - 2026-12-10: Workspace向けの新しいAIサブエージェント「Gemini minis」を発表。個人向け「Personal Minis」は専用のメールアドレスとGoogle Driveを持ち利用者本人の権限で動作し、チーム向けは複数ユーザー間の引き継ぎをこなす「協働コワーカー」として機能する。Meta「Muse」・OpenAI「dots」に続く、擬人化されたエージェントの投入（[daily](../daily/2026-12-10.md) / [出典](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)）
 - 2026-12-09: Google検索内で使える新しい画像生成・編集モデル「Nano Banana 3」を公開。段階的な編集、背景の透過、レイヤーを使った非破壊編集に対応する（[daily](../daily/2026-12-09.md) / [出典](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)）
 - 2026-12-02: 出版社向け機能「Preferred Sources」を「Favorites」に改称・対象拡大し、AI Overviews・AI Modeからのクリック数・クリック率を確認できるSearch Console新機能（Query Groups・AI impression share）を追加。Favoritesの利用は今年7倍以上に増え、設定した媒体のクリック率は2倍になるとGoogleは説明する一方、第三者分析では検索からの流入が過去1年で34〜40%減少したとの報道もある（[daily](../daily/2026-12-02.md) / [出典](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)）

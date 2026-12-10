@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,8 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-11: 発見したコーディングエージェント「Codex」とサイバーセキュリティ向けモデル群「Daybreak」が、.NET Frameworkの緊急脆弱性「CVE-2026-142748」（CVSS 9.8）の発見に貢献。Microsoftが正式な修正を開発する間、Codexを使った暫定的な防御策の開発・検証も行われた（[daily](../daily/2026-12-11.md) / [topics/microsoft](microsoft.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003868/)）
+- 2026-12-11: AnthropicやOktaなどと共に、AIエージェントのアクセスを認可するオープン規格「Workload Authorization Grant（WAG）」の策定に参加。OAuthを基盤にエージェントごとに短命なクライアント認証情報を発行する仕組み（[daily](../daily/2026-12-11.md) / [topics/anthropic](anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html)）
 - 2026-12-10: 暴力防止の非営利団体「Moonshot」（中国のAI企業Moonshot AIとは別組織）と協力し、ChatGPTの暴力関連の有害な会話への早期介入策を設計したと公表。警告表示・会話の終了・24時間の一時停止・ティーン利用者の保護者通知を段階的に導入し、初期分析では審査対象アカウントの約60%が早期に対応を受けていたはずと推定、導入後は機能有効アカウントで危害リスクを示すメッセージが43%減少した（[daily](../daily/2026-12-10.md) / [出典](https://openai.com/index/violence-interventions-in-chatgpt)）
 - 2026-12-09: Microsoft・NVIDIA・Notionと共同で、AIツール間でユーザーのコンテキストを共有できる仕組み「Interoperable Context」の構築を発表。MCP・AGENTS.md・Agent Skills・Agent Pluginsを基盤にする想定で、Anthropic・Google・Metaは発表時点で参加していない（[daily](../daily/2026-12-09.md) / [topics/mcp](mcp.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003808/)）
 - 2026-12-07: カナダ・タンブラーリッジの学校銃撃事件に関する訴訟の棄却を米連邦裁に申し立てた。加害者とChatGPTとの対話記録の一部を封印するよう求めていたが、ジャクリーン・コーリー判事はブリティッシュコロンビア州の関係者がプライバシー侵害を主張していないことなどを理由に封印請求を却下。OpenAIは精神療法士のような「警告義務」は負わないと主張し、ChatGPTは加害者のプロンプトに1,800回超応じず、専門家への相談を500回超促したと説明した（[daily](../daily/2026-12-08.md) / [出典](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)）
