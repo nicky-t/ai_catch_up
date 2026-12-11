@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-11
+updated: 2026-12-12
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,8 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-12: 新フラッグシップモデル「GPT-6.3 Astra」を発表。フロントエンド設計・自律デバッグ・3Dモデルの2D技術図変換・音声動画のネイティブ処理を強化し、数時間〜最大24時間かけて1つの課題に取り組む「Persistent mode」を搭載。独自ベンチマークTerminal-Bench 4.1で67.3%（1タスク4.40ドル）とClaude Fable 5.2の65.8%（49.98ドル）を上回り「約1/10のコスト」と主張。API価格は旧モデルと同じ（入力100万トークン8ドル・出力40ドル）（[daily](../daily/2026-12-12.md) / [topics/anthropic](anthropic.md) / [出典](https://openai.com/index/introducing-gpt-6-3-astra)）
+- 2026-12-12: ChatGPT・Codexの1クエリあたりの電力・水消費量の推計を公表（7月のデータ基準）。中央値は電力0.33Wh（テレビ15秒分）・水0.002ml（ゴマ1粒程度）、平均値は長時間タスクの影響で電力2.9Wh・水0.97mlに上昇。3〜7月で1クエリ当たりの電力消費は27%・水消費は49%減ったという（API利用・学習・建設コストは含まない）（[daily](../daily/2026-12-12.md) / [出典（経由: ITmedia AI+）](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/)）
 - 2026-12-11: 発見したコーディングエージェント「Codex」とサイバーセキュリティ向けモデル群「Daybreak」が、.NET Frameworkの緊急脆弱性「CVE-2026-142748」（CVSS 9.8）の発見に貢献。Microsoftが正式な修正を開発する間、Codexを使った暫定的な防御策の開発・検証も行われた（[daily](../daily/2026-12-11.md) / [topics/microsoft](microsoft.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003868/)）
 - 2026-12-11: AnthropicやOktaなどと共に、AIエージェントのアクセスを認可するオープン規格「Workload Authorization Grant（WAG）」の策定に参加。OAuthを基盤にエージェントごとに短命なクライアント認証情報を発行する仕組み（[daily](../daily/2026-12-11.md) / [topics/anthropic](anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html)）
 - 2026-12-10: 暴力防止の非営利団体「Moonshot」（中国のAI企業Moonshot AIとは別組織）と協力し、ChatGPTの暴力関連の有害な会話への早期介入策を設計したと公表。警告表示・会話の終了・24時間の一時停止・ティーン利用者の保護者通知を段階的に導入し、初期分析では審査対象アカウントの約60%が早期に対応を受けていたはずと推定、導入後は機能有効アカウントで危害リスクを示すメッセージが43%減少した（[daily](../daily/2026-12-10.md) / [出典](https://openai.com/index/violence-interventions-in-chatgpt)）

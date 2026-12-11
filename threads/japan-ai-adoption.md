@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-11
+updated: 2026-12-12
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -16,6 +16,7 @@ related: [topics/openai.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
+- 日立製作所とSakana AIが、サイバーセキュリティ・ソブリンAIで戦略的提携を発表。セキュリティ特化LLM「Sakana Fugu Cyber」×日立のOT知見、産業特化モデル「Sakana Sawara」のオンプレミス提供を計画（12/11）
 - ローソンが調理ロボット「鍋さばきロボ」（TechMagic製「I-Robo 2」）で加熱調理したラーメンを3店舗限定で発売。2025年7月からの実証でチャーハン・焼きそばなど既に16品を販売しており、今回はラーメンへの展開（12/6）
 - 富士通がフルスクラッチ学習の国産LLM「Kozuchi PHOTON 35B A3B」を発表し、独自CPU「FUJITSU-MONAKA」等と組み合わせる企業向けソブリンAI基盤を目指す方針を示した（12/4）
 - 安川電機がカメラ・力覚センサー搭載の双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売（12/3）。一方でIDC調査は日本を除くアジア太平洋地域の本番AIの6割超がKPI未達（達成率37%）と指摘（12/3）
@@ -29,6 +30,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-11: 日立製作所と国内AIスタートアップSakana AIが、サイバーセキュリティとソブリンAIの分野で戦略的提携を発表。Sakana AIのセキュリティ特化LLM基盤「Sakana Fugu Cyber」と日立のOT（制御システム）知見を組み合わせ、脆弱性探索と修正コードの生成・検証を進める（最終判断は人間）。国内で事前学習した産業特化モデル「Sakana Sawara」のオンプレミス提供・ソブリンクラウド基盤の構築も計画し、日立のAI CoE責任者は「透明性のある国内学習済みモデル」への企業の需要の強さを指摘した（[daily](../daily/2026-12-12.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/)）
 - 2026-12-11: Googleが、10月から一部企業に先行提供していた業務向けAIエージェント「Geminiエージェント」を企業規模を問わず日本を含む世界へ拡大すると発表。12月10日から特定業務を継続担当する「minis」のプレビュー提供を開始し、利用モデルはGoogle製に加えAnthropicのClaudeも選べ、近くOpenAIのモデルも追加予定。国内従業員50人以下の新規顧客は2027年3月31日まで対象プランが15％割引になる（[daily](../daily/2026-12-11.md) / [topics/google](../topics/google.md) / [出典](https://www.itmedia.co.jp/news/article/2612/10/2000003888/)）
 - 2026-12-10: みずほ証券が、Cognition AI JapanのイベントでAI駆動開発の事例を公開。2025年7月にDevinを知り12月にエンタープライズ契約、PHPの脆弱性対応における影響調査に活用した。10システムのコードスキャンは1システム平均9分・全体55分で完了し、対応が必要と判定された1システムの影響調査に38分、レポート作成に10分（ソースコード修正は不要だった回）。担当者は人手なら10システムの調査に「数日かかっていた」と推測しているが、これは計測値ではなく見積もり（[daily](../daily/2026-12-10.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/)）
 - 2026-12-09: エンジニア経験のないJR九州の現業部門職員が、Pythonフレームワーク製の業務改善アプリ（車両データのリアルタイム監視・シフト作成）をGeminiに自然言語で要件を伝えて開発し、コードの9割以上をGeminiが記述。外部ベンダーなら1年かかる想定を2〜3カ月に短縮した。2025年9月にPoC開始、11月にGemini採用、運用開始時点で約400人にアカウントを広く開放し部門別研修・活用事例共有を併走させた（[daily](../daily/2026-12-09.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html)）

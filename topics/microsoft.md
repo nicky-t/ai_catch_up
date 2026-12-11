@@ -3,7 +3,7 @@ type: topic
 title: "Microsoft（マイクロソフト）"
 slug: microsoft
 created: 2026-09-06
-updated: 2026-12-11
+updated: 2026-12-12
 tags: [microsoft, guardrails, prompt-engineering, safety, cost, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ Windows・Office・Azure・GitHubなどを展開する米国のテクノロジ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-12: 自社コーディングモデル「MAI Code 2.1」が、Artificial AnalysisのCoding Agent IndexでOpenAIのGPT-6.2 Astra（Codex組み合わせ）と同じ53点で並んだ。Gemini 4 NeonやAnthropicのClaude Fable 5.2・Opus 5.5はより高得点だが、タスク当たりコストはGPT-6.2 Astraの約1/10（入力100万トークン0.5ドル・出力2.5ドル、キャンペーン価格と注記）。GitHub Copilot・Microsoft Foundryで近く提供予定（[daily](../daily/2026-12-12.md) / [topics/openai](openai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/)）
 - 2026-12-11: .NET Frameworkの緊急脆弱性「CVE-2026-142748」（CVSS 9.8）を修正する更新を公開。ASP.NETの実行時コンパイル処理の不備で認証なしに任意のコードを実行される恐れがあり、発見にはOpenAIのコーディングエージェント「Codex」とサイバーセキュリティ向けモデル群「Daybreak」が使われた（[daily](../daily/2026-12-11.md) / [topics/openai](openai.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003868/)）
 - 2026-12-10: 65ページの白書「AI Safety Can't Wait」を公開し、米議会に2027年上半期までに超党派のAI安全法を成立させるよう要求。柱は最先端モデルの公開前の安全性評価義務化・政府による危険なモデルの公開停止権限・暗号解読目的のAI利用制限・人間の監督なしの自律的自己改善の禁止・国際的な安全基準の協調の5点。ブラッド・スミス社長は「AIの進歩が社会の安全確保能力を上回っている」と説明した（[daily](../daily/2026-12-10.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003848/)）
 - 2026-12-01: 参天製薬が2025年11月ごろからMicrosoft Copilotを全世界の社員に展開し、導入1年で社内に約4,000のAIエージェントが作られたと公表。95%超は業務部門の社員が作った宣言型（ローコード）エージェントで、約180人の「アンバサダー」が各事業部に配置され知見を横展開する体制。深いシステム連携が必要な一部（約10件）はIT部門がコードで構築し、データ利用はMicrosoft 365のセキュリティ範囲に限定、使われないエージェントは退役させる運用ルールも設けた（[daily](../daily/2026-12-01.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html)）

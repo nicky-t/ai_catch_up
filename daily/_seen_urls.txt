@@ -1036,3 +1036,13 @@ https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html
 https://qiita.com/supportapp3/items/a50177ba721d47fe837a
 https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html
 https://github.com/mksglu/context-mode
+https://openai.com/index/introducing-gpt-6-3-astra
+https://www.anthropic.com/news/risk-report-updates
+https://www.itmedia.co.jp/news/article/2612/11/2000003939/
+https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/
+https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/
+https://www.itmedia.co.jp/news/article/2612/11/2000003900/
+https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/
+https://github.com/KKKKhazix/khazix-skills
+https://github.com/koala73/worldmonitor
