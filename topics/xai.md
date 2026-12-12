@@ -3,7 +3,7 @@ type: topic
 title: "xAI（エックスエーアイ）"
 slug: xai
 created: 2026-09-23
-updated: 2026-12-09
+updated: 2026-12-13
 tags: [xai, grok]
 level: beginner
 audience: [engineer, business, instructor]
@@ -23,7 +23,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 実務での使い方
 - Grokの「同等クラスのモデル比で2倍高速・価格半分」という位置づけは、コスト重視でモデルを選定する際の比較対象になる。実際の導入事例としては、決済企業Shift4 Payments（CEOタイラー・ロウバー氏）が2025年末からxAIのオンサイト技術支援を受け、顧客の感情分析用途で日常的にGrokを利用する複数百万ドル規模の契約を結んだとBloombergが報道。ただしコーディング用途では同社はAnthropicのClaudeを継続利用しており、全面的な切り替えではない点に注意（出典: [Payments Dive — Shift4 taps xAI for customer service](https://www.paymentsdive.com/news/shift4-taps-xai-for-customer-service/813580/)、Bloomberg記事の要約報道、取得日2026-11-22）
-- X連携の強みを活かしたユースケース（SNS分析・リアルタイム情報反映など）は今後の動向を要確認（要追記）
+- X連携の強みを活かしたユースケースとして、2026年8月29日に強化された「Grok Bot」のX Connectorが挙げられる。X投稿検索・タイムライン閲覧・自分へのメンション確認・「いまXで何が起きているか」の整理を自然言語で依頼できる。Xの開発者アカウントがない利用者にも接続時に作成する仕組みがあり、有料ユーザーには利用開始用のX APIクレジットが提供される。広報・マーケティング業務でのSNS動向把握の代行役として使える
 
 ## 講座で使うなら
 - 30 秒説明: 「イーロン・マスク氏のxAIが開発する対話AI『Grok』。他社が値下げ競争をする中、価格据え置きで性能向上に注力しています」
@@ -32,6 +32,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-13（週次整理・要追記対応）: 「Grok Bot」のX Connectorが2026年8月29日に強化され、投稿検索・タイムライン閲覧・メンション確認・「Xの今」の整理を自然言語で依頼できるようになったことを確認（[出典](https://dxmagazine.jp/?p=220361)、取得日2026-12-13）
 - 2026-12-09: New York Timesが、対話AI「Grok」がNYTの報道コンテンツで学習されたとして運営会社SpaceXAIを著作権侵害で提訴。NYTは既にOpenAI・Microsoft・Perplexityにも同種の訴訟を起こしている（[daily](../daily/2026-12-09.md) / [threads/ai-copyright](../threads/ai-copyright.md) / [出典](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)）
 - 2026-12-02: 8月にCursorの開発企業を買収した米SpaceX Super Intelligence（旧SpaceXAI、社名変更）が、両社製品の開発チーム統合に伴い「Grok」ブランドへの統一を図り、Cursorを「Grok Build」へ改称した（11月30日発表）。デスクトップアプリの刷新・エージェント並行管理機能の強化など複数の新機能を同時公開（[daily](../daily/2026-12-02.md) / [topics/cursor](cursor.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/)）
 - 2026-11-22（週次整理・要追記対応）: 決済企業Shift4 Paymentsが、xAIのオンサイト技術支援を経て顧客感情分析用途でGrokを日常利用する複数百万ドル規模の契約を結んだとBloombergが報道（2026年3月20日付、要約報道による確認）。コーディング用途ではAnthropicのClaudeを継続利用しており、部分的な切り替えにとどまる（[出典](https://www.paymentsdive.com/news/shift4-taps-xai-for-customer-service/813580/)、取得日2026-11-22）

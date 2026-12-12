@@ -33,6 +33,7 @@ categories:
     - replit
     - crowdstrike
     - tsmc
+    - jetbrains
     - japan-company   # 国内企業全般
   tool:
     - claude-code
@@ -87,6 +88,8 @@ importance_levels:
   medium: "注目。文脈として知っておくべき"
   low:    "参考。記録として残す"
 
+# 2026-12-13（2026-W50）: 週次整理で新規トピック作成に伴い採用
+# - jetbrains（category: company）: AIコーディングエージェント「Junie」・ローカル実行版「Junie Local」・エージェント型IDE「ThinkRail」を展開し、トークン消費量の実測調査（08-19・12-10）も継続的に発信。08-19・08-31・10-21・10-28・12-10と約4カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（replit/cloudflare等）と同様の粒度で新規トピック作成とともに採用
 # 2026-12-06（2026-W49）: 採用済みの提案
 # - tsmc（2026-12-06提案、category: company）: 半導体製造のTSMCがアリゾナ工場への1000億ドル追加投資（累計265億ドル超）で登場。10/14（Microsoft新AIチップの製造委託先）・11/11・11/19（AnthropicのIPO私募出資者）・12/06（自己投資）と約2カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（nvidia/amd等）と同様の粒度で採用
 # 2026-11-29（2026-W48）: 採用済みの提案
