@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-12
+updated: 2026-12-13
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,9 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-13: 元安全チームのJasmine Wang氏（「疑わしい状況」で解雇されたと主張）が、非営利団体Encodeに参加しAI開発ペースを法律で制限する動きを後押ししていると表明。カリフォルニア州SB27法案・連邦のFRONTIER法等を支持（[daily](../daily/2026-12-13.md) / [topics/anthropic](anthropic.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)）
+- 2026-12-13: WSJ報道（未検証）によれば、11月の企業向け売上が目標比42%未達、前月比成長率も企業向け1%・コンシューマー向け6%に鈍化。年率換算収益は約500億ドルで2カ月ほど停滞。CEOサム・アルトマン氏は「GPT-6.2に関して気に入らない部分があった」と認めた（[daily](../daily/2026-12-13.md) / [出典](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)）
+- 2026-12-13: サイバーセキュリティ特化モデル「GPT-6 Cyber」を使い、Mozillaが約3週間のテストでFirefoxのバグ146件（うち17件重要度高）を発見したと公表。既知バグのvariant scanningでも新たに14件発見（[daily](../daily/2026-12-13.md) / [出典](https://openai.com/business/customer-stories/mozilla-firefox-security)）
 - 2026-12-12: 新フラッグシップモデル「GPT-6.3 Astra」を発表。フロントエンド設計・自律デバッグ・3Dモデルの2D技術図変換・音声動画のネイティブ処理を強化し、数時間〜最大24時間かけて1つの課題に取り組む「Persistent mode」を搭載。独自ベンチマークTerminal-Bench 4.1で67.3%（1タスク4.40ドル）とClaude Fable 5.2の65.8%（49.98ドル）を上回り「約1/10のコスト」と主張。API価格は旧モデルと同じ（入力100万トークン8ドル・出力40ドル）（[daily](../daily/2026-12-12.md) / [topics/anthropic](anthropic.md) / [出典](https://openai.com/index/introducing-gpt-6-3-astra)）
 - 2026-12-12: ChatGPT・Codexの1クエリあたりの電力・水消費量の推計を公表（7月のデータ基準）。中央値は電力0.33Wh（テレビ15秒分）・水0.002ml（ゴマ1粒程度）、平均値は長時間タスクの影響で電力2.9Wh・水0.97mlに上昇。3〜7月で1クエリ当たりの電力消費は27%・水消費は49%減ったという（API利用・学習・建設コストは含まない）（[daily](../daily/2026-12-12.md) / [出典（経由: ITmedia AI+）](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/)）
 - 2026-12-11: 発見したコーディングエージェント「Codex」とサイバーセキュリティ向けモデル群「Daybreak」が、.NET Frameworkの緊急脆弱性「CVE-2026-142748」（CVSS 9.8）の発見に貢献。Microsoftが正式な修正を開発する間、Codexを使った暫定的な防御策の開発・検証も行われた（[daily](../daily/2026-12-11.md) / [topics/microsoft](microsoft.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003868/)）

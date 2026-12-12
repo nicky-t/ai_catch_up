@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-12-11
+updated: 2026-12-13
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,8 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-13: バージョン2.1.345〜346を公開。失敗・停止したワークフローを完了済みのagent呼び出しを再実行せずに`/workflows`から再開できる機能、OpenTelemetryのトレースへのカスタムシステムプロンプト記録設定（既定オフ）、macOSサンドボックス内でのgitリポジトリのclone・新規作成の許可などを追加（[daily](../daily/2026-12-13.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
+- 2026-12-13（今日の現場ネタ・続報）: コーディングエージェントに「まず書かない」を優先させるSkill「ponytail」がGitHub Trendingで3カ月超ぶりに再急上昇（本日+1,110スター。9/4公開時点は本日+2,138スター）。Cloudflare公式のセキュリティ監査Skill「security-audit-skill」も再急上昇（本日+1,418スター、10/24既報時点は+2,706スター）（[daily](../daily/2026-12-13.md) / [出典1](https://github.com/DietrichGebert/ponytail) / [出典2](https://github.com/cloudflare/security-audit-skill)）
 - 2026-12-11: バージョン2.1.340〜2.1.341を公開。サンドボックス化されたコマンドが既定で保存済みのSSH・クラウドの認証情報を読まないよう変更（2.1.341）。個人検証者がダミーのHOME環境で検証したところ、`~/.ssh`・`~/.aws`は既定で読めなくなった一方、`~/.git-credentials`や`~/.kube/config`は従来通り読めたままで、環境変数`ENV_SCRUB`を設定すると`~/.ssh`も再び読めるようになったという。他にmanaged設定でのエフォートレベル固定（`lockedEffortLevel`）、Vertex AI組織向けGoogleサインインなども追加（[daily](../daily/2026-12-11.md) / [出典1](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md) / [出典2](https://qiita.com/supportapp3/items/a50177ba721d47fe837a)）
 - 2026-12-09: バージョン2.1.339を公開。`/model`でHaiku 5.5を選べるようになり（Bedrock/Vertex/Foundry）、別アカウント・組織で会話を続ける際の確認ダイアログ、Code ModeでのRemote Control・background・fork対応を追加。CRLF/LF混在ファイルでのEdit不具合、二重送信による二重課金、日本語・中国語・韓国語入力が権限プロンプトで失われる不具合などを修正（[daily](../daily/2026-12-09.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-07: セキュリティ企業Apiiroの拡大調査で、「今後確認しない（Don't Ask Again）」設定に由来する認証情報漏えいが、Git履歴や共有の`settings.json`等も含めると1,994リポジトリ・2,539件（APIトークン398件、DBパスワード379件など）に達していたと判明（11月9日に未検証として既報の内容を確認）。1,105リポジトリの半数近くはClaudeを使って設定ファイル自体がコミットされていた。さらにQiitaでは個人検証者が、会話を保存する`/export`コマンドでプロンプトに貼ったAPIキーがデフォルトのファイル名にも反映されプロジェクトルート直下に保存されると報告（Claude Code 2.1.337で検証）（[daily](../daily/2026-12-07.md) / [出典1](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html) / [出典2](https://qiita.com/supportapp3/items/e000b1cb42c84a5a17ff)）

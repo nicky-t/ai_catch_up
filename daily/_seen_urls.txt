@@ -1046,3 +1046,11 @@ https://www.itmedia.co.jp/news/article/2612/11/2000003900/
 https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/
 https://github.com/KKKKhazix/khazix-skills
 https://github.com/koala73/worldmonitor
+https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
+https://openai.com/business/customer-stories/mozilla-firefox-security
+https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+https://github.com/DietrichGebert/ponytail
+https://github.com/cloudflare/security-audit-skill
