@@ -3,7 +3,7 @@ type: thread
 title: "AIの生産性・雇用への影響（ai-productivity-employment）"
 slug: ai-productivity-employment
 created: 2026-10-18
-updated: 2026-12-12
+updated: 2026-12-14
 tags: [productivity, hr, survey]
 status: active
 related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
@@ -16,6 +16,7 @@ related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
+- Anthropicの利用者調査（Claude・Claude Code、490,074人・180カ国）で、自由回答の最大の要望は「より安全なAI開発」（32%）、次が「AIへのアクセス改善」（27%）。豊かな国ほど安全性重視、貧しい国ほど「価格が高すぎる」の傾向。職種別では製造・サービス職は恩恵を感じる回答が多い一方、メディア・デザイン・芸術分野（特に自営業）は否定的な回答が目立った（12/14）
 - シカゴ大・コペンハーゲン大の研究（デンマーク約2.5万人の行政データ）で、AIによる時短のうち84.7%は他業務に回り、休憩7.2%・余暇5.8%にとどまると判明。賃金・労働時間への影響は2年経ってもほぼゼロで、唯一の効果は職種間の移動だった（12/11）
 - ボストン大・BCGの実験で、AIを「社員」と呼ぶだけで管理職のミス発見率が相対的に17%低下する「ホットポテト効果」が確認された（12/4）。「AIをどう呼ぶか」が人間側の確認行動まで変えるという、11/26既報の研究に連なる論点が加わった
 - 「AIを使っている間の成果」と「AIを外した後に残る実力」は別物だと示す研究が登場：ボストン大・BCG・OpenAIのNature Human Behaviour誌掲載研究で、ChatGPT支援は専門外業務の成績を一時的に向上させたが、タスク後にAIなしで答えさせると知識は定着していなかった。論文は「着ている間だけ専門外の仕事もできるパワードスーツ」と表現（11/26）

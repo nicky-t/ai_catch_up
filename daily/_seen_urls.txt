@@ -1054,3 +1054,10 @@ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
 https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
 https://github.com/DietrichGebert/ponytail
 https://github.com/cloudflare/security-audit-skill
+https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+https://www.anthropic.com/research/acceleration-in-ai-capabilities
+https://www.itmedia.co.jp/news/article/2612/13/2000003981/
+https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
+https://www.publickey1.jp/blog/26/grafana_labsaiai.html
+https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/
+https://github.com/AlexsJones/llmfit
