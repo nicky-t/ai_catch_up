@@ -3,8 +3,8 @@ type: topic
 title: "Preferred Networks（PFN）"
 slug: pfn
 created: 2026-11-06
-updated: 2026-11-06
-tags: [japan-company, open-weights]
+updated: 2026-12-15
+tags: [japan-company, open-weights, privacy]
 level: beginner
 audience: [engineer, business, instructor]
 related: [topics/plamo.md, threads/japan-ai-adoption.md]
@@ -32,6 +32,7 @@ related: [topics/plamo.md, threads/japan-ai-adoption.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: 開発者向けシステムのアカウントが第三者に不正取得され、ソースコード・顧客情報を含むファイルの一部が漏えいした、またはその可能性があると発表。12/8夜にアカウント不正取得、12/9夜に侵入、12/10深夜ごろから情報の不正取得開始とみられ、12/11朝に検知して法人向けAIクラウド「PFCP」とAIローカライズ基盤「プリロカ」を緊急停止。クレジットカード決済サービスへの影響・顧客情報の不正利用は現時点で未確認（[daily](../daily/2026-12-15.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/)）
 - 2026-11-06: 翻訳特化LLM「PLaMo 3 Translate」をオープンウェイトで公開。0.8B・2B・8B・31Bの4サイズで、スマートフォン・ノートPCでのオンデバイス実行に対応。最小の0.8Bモデルでも、Googleの「TranslateGemma」・Tencentの「Hy-MT2」を上回る翻訳性能と主張。重みはHugging Faceで公開、「PLaMoコミュニティライセンス」下で直近事業年度の売上10億円以下の企業・個人は商用利用可能（[daily](../daily/2026-11-06.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/05/2000002900/)）
 
 ## 関連

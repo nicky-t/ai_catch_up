@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-13
+updated: 2026-12-15
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,8 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: Mac向けコンピューター操作エージェント「Skydive」を公開。音声・テキスト指示で画面を見ながらクリック・入力を行い、GPT-6ファミリーのアップデートで既存Computer useより応答が最大26倍速いと主張（OSWorld 2.1では精度ほぼ同等、1タスク所要時間は約11分→約2分）。Proユーザー（EEA・英国・スイス除く）とBusiness Premium向け、Windows版は準備中（[daily](../daily/2026-12-15.md) / [topics/agent-harness](agent-harness.md) / [出典](https://openai.com/index/meet-skydive)）
+- 2026-12-15: GitHubリポジトリ「openai/math」に論文原稿12本を追加（累計748本）。拡張リーマン予想・一般化abc予想・シャヌエル予想等の証明を主張するが、生成したのは未公開の社内モデルで、OpenAI自身は査読前の「生の研究データ」と位置づける。主要成果の約42%はLeanでの形式検証が完了（[daily](../daily/2026-12-15.md) / [出典（経由: ITmedia NEWS）](https://www.itmedia.co.jp/news/article/2612/14/2000003992/)）
 - 2026-12-13: 元安全チームのJasmine Wang氏（「疑わしい状況」で解雇されたと主張）が、非営利団体Encodeに参加しAI開発ペースを法律で制限する動きを後押ししていると表明。カリフォルニア州SB27法案・連邦のFRONTIER法等を支持（[daily](../daily/2026-12-13.md) / [topics/anthropic](anthropic.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)）
 - 2026-12-13: WSJ報道（未検証）によれば、11月の企業向け売上が目標比42%未達、前月比成長率も企業向け1%・コンシューマー向け6%に鈍化。年率換算収益は約500億ドルで2カ月ほど停滞。CEOサム・アルトマン氏は「GPT-6.2に関して気に入らない部分があった」と認めた（[daily](../daily/2026-12-13.md) / [出典](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)）
 - 2026-12-13: サイバーセキュリティ特化モデル「GPT-6 Cyber」を使い、Mozillaが約3週間のテストでFirefoxのバグ146件（うち17件重要度高）を発見したと公表。既知バグのvariant scanningでも新たに14件発見（[daily](../daily/2026-12-13.md) / [出典](https://openai.com/business/customer-stories/mozilla-firefox-security)）
