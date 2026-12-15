@@ -3,7 +3,7 @@ type: topic
 title: "Anthropic（アンソロピック）"
 slug: anthropic
 created: 2026-08-22
-updated: 2026-12-14
+updated: 2026-12-16
 tags: [anthropic, claude, safety, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,8 @@ related: [topics/claude-code.md, topics/openai.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: 開発者向けアカウント経由の不正アクセスを受けたモスクワのSkala Technologies（ブランド「ReloCare」）による偽装求人オペレーション（GTG-23003）がClaudeを悪用していたと公表。ジンバブエ・DRC・エクアドル等の求職者を非戦闘職と偽ってロシア軍の前線配備に勧誘し、Claudeは勧誘スクリプトの多言語作成・求人管理CRM・監視アプリ「OneClickVisa」の開発等に使われた一方、偽の銀行残高証明書の捏造などは拒否。9月に自動検知で発見し、関連12アカウント以上を停止した（[daily](../daily/2026-12-16.md) / [出典](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)）
+- 2026-12-15: Claudeに頼むだけでホーム画面用のウィジェットを自作できる機能をiOS・Android向けに追加。天気・カレンダー・TODO等を表示でき、アプリを閉じていても15〜60分間隔で自動更新される。Pro・Max・Ultraのベータ版、対応OSはiOS 26.4以降・Android 12以降（[daily](../daily/2026-12-16.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/)）
 - 2026-12-14: Anthropic Instituteの研究者6名が、「再帰的自己改善（RSI）」によるAI能力向上の加速を経済モデルで分析した論文を公開（個人見解）。独自指標「AECI」の現在値は約186で、219シナリオの69%で2028年末までに300を超えると推計（計算資源の効果が一定なら44%・高まるなら94%）。対策がなければAIが多くの認知タスクで最良の人間を大きく上回る可能性は「五分より高い」とした（[daily](../daily/2026-12-14.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.anthropic.com/research/acceleration-in-ai-capabilities)）
 - 2026-12-14: Claude・Claude Code利用者490,074人（180カ国）への調査結果を公表。自由回答での最大の要望は「より安全なAI開発」（32%）、次いで「AIへのアクセス改善」（27%）。豊かな国ほど安全性重視、貧しい国ほど「価格が高すぎる」の傾向。職種別ではメディア・デザイン・芸術分野（特に自営業）で否定的な回答が目立った（[daily](../daily/2026-12-14.md) / [threads/ai-productivity-employment](../threads/ai-productivity-employment.md) / [出典](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)）
 - 2026-12-13: 元社員のGavin Weinberg氏が、非営利団体Encodeに参加しAI開発ペースを法律で制限する動きを後押ししていると表明。在籍中（2月〜8月）にClaudeが担うAI研究開発の比率が1%から26%に急伸したと証言し、「意図的にRSIへ競争している」と述べた（[daily](../daily/2026-12-13.md) / [topics/openai](openai.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)）

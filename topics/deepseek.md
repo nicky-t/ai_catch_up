@@ -3,7 +3,7 @@ type: topic
 title: "DeepSeek（ディープシーク）"
 slug: deepseek
 created: 2026-09-11
-updated: 2026-11-07
+updated: 2026-12-16
 tags: [deepseek, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ related: [topics/openrouter.md, topics/qwen.md, topics/glm.md, topics/moonshot-a
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-14（続報）: 「DeepSeek-V4.1-Flash-1017」の後継「DeepSeek-V4.1-Flash-1214」をMITライセンス（商用可）で公開。総パラメータ763億。コンピューター操作タスクの自律遂行能力向上に加え、Huawei製「Ascend 950DT」チップ向けカーネル記述など「AIシステム自体の改善」能力を強化。学習にはNVIDIA製GPUに加えAscend 950DTも併用し、「再帰的自己改善（RSI）に向けて構築を進めている」とコメント（[daily](../daily/2026-12-16.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/)）
 - 2026-11-07: 国内ソフトウェア開発企業フィックスターズが、国内GPUサーバ上でオープンウェイトモデルを使えるサービスを発表。入出力データは国内GPUサーバのみで処理・保存しないとし、最初に提供するのは「DeepSeek-V4.1-Flash-1017」。価格は100万トークンあたり入力48円・出力192円・キャッシュ読み取り0.96円（[daily](../daily/2026-11-07.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/06/2000002955/)）
 - 2026-10-23: Bloomberg報道によると約150億ドル（約100億人民元）規模の資金調達を実施したとみられ、CATL・Tencent等が出資先候補に挙がる。10/21既報の米国土安全保障省によるDeepSeek排除命令からわずか数日後の報道で、6月の500億ドル評価・7月の約710億ドル評価からさらに評価額が上昇した可能性がある（[daily](../daily/2026-10-23.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/)）
 - 2026-10-21: 米国土安全保障省（DHS）が連邦官報で、連邦民間機関の調達・既存ITシステムからDeepSeek（および同社の実装を使った第三者製品）を排除する命令を発表。2018年のFASCSAに基づき、FASCの勧告を受けて発令された。10/17のV4.1-Flash-1017公開の直後の措置だが、記事は両者を直接関連づけていない（[daily](../daily/2026-10-21.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2610/20/2000002405/)）

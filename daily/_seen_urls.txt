@@ -1071,3 +1071,13 @@ https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-ins
 https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html
 https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html
 https://github.com/heygen-com/hyperframes
+https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/
+https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
+https://openai.com/index/enterprise-ai-in-2027
+https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+https://www.itmedia.co.jp/business/articles/2612/15/news040.html
+https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/
+https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
+https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/
+https://github.com/mksglu/context-mode

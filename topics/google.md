@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,7 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: 「AI & Economy ATLAS 2.0」として、Geminiアプリ・AI Mode・Gemini APIの匿名化対話6000万件（151カ国）を分析。世界の雇用の9割超を占める職種でAIが使われる一方、対話全体の9割は仕事以外の利用。学習目的の対話が全体の約17%を占め仕事目的を上回った。普及格差は全成人で上位2割の国が下位2割の26倍だが、インターネット利用者限定では7倍に縮小し「最大の壁はインターネット接続であって需要ではない」と説明（[daily](../daily/2026-12-16.md) / [出典](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)）
 - 2026-12-15: 新しい「Gemini agent」を米国・カナダ・オーストラリア・韓国の全ユーザー向けに提供開始。Geminiアプリの新「Agent」タブで会話を1スレッドにまとめ、Calendar・Gmail・Driveと連携。価格監視・Universal Commerce Protocol経由の注文・音声での店舗確認や予約に対応、米国ではAndroidのGoogle Messagesとも連携。他国展開は2027年予定（[daily](../daily/2026-12-15.md) / [出典](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)）
 - 2026-12-12: 社員のJeff Klingner氏（在籍14年）が公開の辞職の手紙を発表。2018年の「AI兵器を開発しない」という誓約を2025年のAI原則改定で撤回したこと、AI研究チームへの大規模なリソース投入や「自己改善するAIを作る競争への参加」を理由に挙げ、社内のAI安全チームも実効的な変化を生めなかったと説明。元Anthropic研究者らの離職表明に連なる動きという（[daily](../daily/2026-12-12.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)）
 - 2026-12-11: 10月から先行提供していた業務向けAIエージェント「Geminiエージェント」を、企業規模を問わず日本を含む世界へ拡大すると発表。12月10日から「minis」のプレビュー提供を開始、利用モデルはGoogle製に加えAnthropicのClaudeも選べる。国内従業員50人以下の新規顧客は2027年3月31日まで対象プランが15％割引（[daily](../daily/2026-12-11.md) / [topics/anthropic](anthropic.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/news/article/2612/10/2000003888/)）

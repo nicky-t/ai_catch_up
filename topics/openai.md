@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: 報告書「AI use is accelerating. So is the gap between companies.」で企業向けAI活用の格差拡大を分析。上位1割の「フロンティア企業」は11月時点で利用者1人あたりの出力トークン数が中央値企業の8.1倍（5月は4.9倍）。エージェント型製品（ChatGPT Work・Codex・Dots）の出力シェアは全業界平均で6カ月前の38%から76%へ急増（1年前は3%）。Asanaは並列Codexエージェントで想定5年の移行作業を約2週間に短縮、BNYの契約審査は年3,000件超で工数75%減（[daily](../daily/2026-12-16.md) / [topics/chatgpt-work](chatgpt-work.md) / [threads/ai-productivity-employment](../threads/ai-productivity-employment.md) / [出典](https://openai.com/index/enterprise-ai-in-2027)）
 - 2026-12-15: Mac向けコンピューター操作エージェント「Skydive」を公開。音声・テキスト指示で画面を見ながらクリック・入力を行い、GPT-6ファミリーのアップデートで既存Computer useより応答が最大26倍速いと主張（OSWorld 2.1では精度ほぼ同等、1タスク所要時間は約11分→約2分）。Proユーザー（EEA・英国・スイス除く）とBusiness Premium向け、Windows版は準備中（[daily](../daily/2026-12-15.md) / [topics/agent-harness](agent-harness.md) / [出典](https://openai.com/index/meet-skydive)）
 - 2026-12-15: GitHubリポジトリ「openai/math」に論文原稿12本を追加（累計748本）。拡張リーマン予想・一般化abc予想・シャヌエル予想等の証明を主張するが、生成したのは未公開の社内モデルで、OpenAI自身は査読前の「生の研究データ」と位置づける。主要成果の約42%はLeanでの形式検証が完了（[daily](../daily/2026-12-15.md) / [出典（経由: ITmedia NEWS）](https://www.itmedia.co.jp/news/article/2612/14/2000003992/)）
 - 2026-12-13: 元安全チームのJasmine Wang氏（「疑わしい状況」で解雇されたと主張）が、非営利団体Encodeに参加しAI開発ペースを法律で制限する動きを後押ししていると表明。カリフォルニア州SB27法案・連邦のFRONTIER法等を支持（[daily](../daily/2026-12-13.md) / [topics/anthropic](anthropic.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)）

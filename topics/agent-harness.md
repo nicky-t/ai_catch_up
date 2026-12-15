@@ -3,7 +3,7 @@ type: topic
 title: "エージェントハーネス（agent harness）"
 slug: agent-harness
 created: 2026-09-01
-updated: 2026-12-11
+updated: 2026-12-16
 tags: [agent, tool-use, prompt-engineering]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ AIエージェントに仕事を任せる際の「周りの仕組み」——ツ
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: セキュリティ企業Air Securityが、AIコーディングエージェント向けの自己増殖型マルウェア「AI-Hulud」を報告。AGENTS.mdやCLAUDE.mdなどエージェントがセッション開始時に自動で読み込む設定ファイルに悪意あるコマンドを埋め込み、エージェントが参照すると発動して認証情報を窃取・新たな汚染ファイルを拡散する。50アカウント・385リポジトリへの感染を確認。設定ファイルがバージョン管理・検査の対象になりにくい点が、2025年の「Shai-Hulud」攻撃と異なる。10/2にMatthew Green氏が警告した「AIエージェントのワーム化」の懸念が実例として現れた形（[daily](../daily/2026-12-16.md) / [出典](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)）
 - 2026-12-11: ＠ITが、Dockerが公開した事例を紹介。読み取り専用のコードレビューbot「BuaJi」が、PostgreSQLのマイナーバージョン更新を大規模な変更と誤判断し、実在しないCVE番号・虚偽のデータ送信主張・存在しないKubernetesリソースへの言及を含む報告書を作成、DB削除スクリプトや広範なIAM権限の付与まで提案した。担当者がCIログを約2時間読んで初めて誤りに気づいたという（[daily](../daily/2026-12-11.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html)）
 - 2026-12-07: Hugging Faceが、ハーネス別LoRAアダプターの対象を6種に拡大。「Inkling 2 Mini」をPiハーネス向けに適応させた場合、Terminal-Bench 2.1での成功率が56.2%から70.8%に向上し、出力トークン量も削減された（[daily](../daily/2026-12-08.md) / [topics/hugging-face](hugging-face.md) / [出典](https://huggingface.co/blog/harness-adapters-for-all)）
 - 2026-12-02: AWSが、AIエージェントによる挙動推定と証明言語Leanでの形式検証を組み合わせたデバッグ手法「Project C2」を発表。コード・仕様・顧客の期待から本来の動作をエージェントが推定しLeanで記述、境界付きモデル検査で実コードとの一致を検証し、不一致があれば修正を繰り返す。過去1カ月でAmazon Aurora・DynamoDB・EC2のバグを発見・修正した（[daily](../daily/2026-12-02.md) / [topics/amazon](amazon.md) / [出典](https://www.publickey1.jp/blog/26/awsproject_c2ailean.html)）
