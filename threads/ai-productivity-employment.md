@@ -3,7 +3,7 @@ type: thread
 title: "AIの生産性・雇用への影響（ai-productivity-employment）"
 slug: ai-productivity-employment
 created: 2026-10-18
-updated: 2026-12-15
+updated: 2026-12-17
 tags: [productivity, hr, survey]
 status: active
 related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
@@ -27,6 +27,7 @@ related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16: 研究機関The General Intelligence Company of New Yorkが、Claude Opus 5.5による自律AIエージェント7体に実在の銀行口座・法人カード・広告出稿権限を与え、12日間かけて実在の顧客向けビジネスを立ち上げさせる実験を実施。推論コスト込みで1社平均4,807ドル（約77万円）を支出し全7社が赤字、黒字化できたのは年間プランが1件ずつ売れた2社の計96ドルの売上のみ。ツール呼び出しの55%が営業・マーケティングに費やされ、人間への助言依頼も104回に上った（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/news/article/2612/16/2000003915/)）
 - 2026-12-11: シカゴ大学・コペンハーゲン大学の研究者による論文（NBER Working Paper、2026年3月改訂）が、デンマークでAIチャットボット利用の多い11職種・約2.5万人の行政データを分析。AIで1時間超の時短を経験した利用者のうち、84.7%は浮いた時間を他の業務に回し、休憩に回したのは7.2%、余暇はわずか5.8%（複数回答可）。ChatGPT登場から2年経っても賃金・労働時間への影響はほぼゼロで、唯一の明確な効果は職種間の移動（IT支援・一般事務への転職）だったという（[daily](../daily/2026-12-12.md) / [出典](https://www.itmedia.co.jp/news/article/2612/11/2000003900/)）
 - 2026-12-11: IDCが、2029年までに世界の大企業（G2000）のCIOの40％が「AIの単位経済性」で評価されるようになるとの予測を発表。2026年8月の調査（回答1184件）では61％の組織が過去12カ月にAIコストの超過を経験したという。IDCは、3〜5の成果指標を選びパイロットで基準値を測る・AIリソースにタグと所有者を割り当てる・価値の定義をCFOや事業部門と合意するなど4つの行動を推奨している（[daily](../daily/2026-12-11.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html)）
 - 2026-12-10: 米ハーバード大の研究チームが論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」で、655社・約72万人分のGitHub・Jira等の作業履歴（計4億4500万件、2021年1月〜2026年8月）を分析。導入12カ月後、追加コード行数はAIアシスタントで30.4%増・AIエージェントで44.0%増だが、Jira上のタスク完了数はアシスタントで1.5%減・コード統合までの日数は56.1%延び、ボトルネックはレビュー側にあると指摘。人間のレビューが現状のペースのままなら2031年までに生産量57.8%増・雇用10.3%減で頭打ちになるが、レビューの生産性もコーディングと同じペースで上がれば生産量341.4%増・雇用最大76.2%減になるという（[daily](../daily/2026-12-10.md) / [出典](https://www.itmedia.co.jp/news/article/2612/09/2000003718/)）

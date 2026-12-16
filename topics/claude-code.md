@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,8 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16（今日の現場ネタ）: vibeコーディングから「エージェント・エンジニアリング」へ進むための実践集「claude-code-best-practice」がGitHub Trendingで本日+899スター（累計約7.1万）。サブエージェント・コマンド・Skill・フック・MCP等の概念ごとにベストプラクティスと実装例をまとめたリファレンス集（[daily](../daily/2026-12-17.md) / [出典](https://github.com/shanraisshan/claude-code-best-practice)）
+- 2026-12-16: バージョン2.1.347〜350を公開。2.1.347で過去のPRに対し`/code-review`を試せる`/eval-builder`ベータ・autoモードが止めた操作を許可するプロンプト・`/desktop`コマンド・MCP提供のSkillsとタスク・Artifactツール内検索を追加した一方、`CLAUDE_CONFIG_DIR`設定時に`~/.claude`の指示を読み込まなくなる破壊的変更も。2.1.349でMCPサーバーからのイベント受信ベータ（Pro/Max/Ultra）・同時実行サブエージェント数の既定上限を20から64（メモリ4GB以下は32）に引き上げ（[daily](../daily/2026-12-17.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-13: バージョン2.1.345〜346を公開。失敗・停止したワークフローを完了済みのagent呼び出しを再実行せずに`/workflows`から再開できる機能、OpenTelemetryのトレースへのカスタムシステムプロンプト記録設定（既定オフ）、macOSサンドボックス内でのgitリポジトリのclone・新規作成の許可などを追加（[daily](../daily/2026-12-13.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-13（今日の現場ネタ・続報）: コーディングエージェントに「まず書かない」を優先させるSkill「ponytail」がGitHub Trendingで3カ月超ぶりに再急上昇（本日+1,110スター。9/4公開時点は本日+2,138スター）。Cloudflare公式のセキュリティ監査Skill「security-audit-skill」も再急上昇（本日+1,418スター、10/24既報時点は+2,706スター）（[daily](../daily/2026-12-13.md) / [出典1](https://github.com/DietrichGebert/ponytail) / [出典2](https://github.com/cloudflare/security-audit-skill)）
 - 2026-12-11: バージョン2.1.340〜2.1.341を公開。サンドボックス化されたコマンドが既定で保存済みのSSH・クラウドの認証情報を読まないよう変更（2.1.341）。個人検証者がダミーのHOME環境で検証したところ、`~/.ssh`・`~/.aws`は既定で読めなくなった一方、`~/.git-credentials`や`~/.kube/config`は従来通り読めたままで、環境変数`ENV_SCRUB`を設定すると`~/.ssh`も再び読めるようになったという。他にmanaged設定でのエフォートレベル固定（`lockedEffortLevel`）、Vertex AI組織向けGoogleサインインなども追加（[daily](../daily/2026-12-11.md) / [出典1](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md) / [出典2](https://qiita.com/supportapp3/items/a50177ba721d47fe837a)）

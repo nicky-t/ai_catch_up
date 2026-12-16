@@ -1081,3 +1081,17 @@ https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/
 https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
 https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/
 https://github.com/mksglu/context-mode
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+https://openai.com/index/dynamic-weird-machine-programming
+https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+https://www.anthropic.com/news/policy-principles-embedded-evaluators
+https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/
+https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
+https://www.anthropic.com/news/model-hardware-standard-arm
+https://www.itmedia.co.jp/news/article/2612/16/2000004070/
+https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html
+https://www.itmedia.co.jp/news/article/2612/16/2000003915/
+https://github.com/shanraisshan/claude-code-best-practice

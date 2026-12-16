@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -31,6 +31,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16（続報）: NECの「AI-Workforce Intelligence Operations Center（AIOC）」が、拡大を続ける「AI社員」（237体、12/14既報）の運用を人間主導で統括。営業向けサマリーレポートの作成時間は約40時間から約30分に短縮された一方、AI社員の増加で個々の成果・品質・コストを人手で逐一確認するのは非現実的になり、ダッシュボードでの一括監視・緊急停止・配属前承認という3つの役割に人間の関与を絞り込んだ（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html)）
 - 2026-12-15: Sakana AIが、自社モデル「Sakana Fugu」に最適化したOSSコーディングエージェント「Sakana Code」を発表。コアエンジン・CLIはApache 2.0ライセンスでGitHub公開、初期提供はmacOS向けアプリとmacOS／Linux向けCLI。2027年1月31日まで先着5,000アカウントに10ドル分のクレジットを無料提供する（[daily](../daily/2026-12-16.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/)）
 - 2026-12-14（続報）: NECの「コーポレートAI・Workforce」部門（9/12既報、発足時17体）のAI社員が237体に拡大。AI監督・AI取締役会・AIマネージャー・AI社員の4階層で構成し、人間のFDE起用時と比べ処理できる依頼数は約14倍、1件あたりの作業時間は約8割減ったという（自社発表）。12月に運用統括組織「AIOC」を新設し、社内の仕組み・技術を顧客にも提供することを目指すとした（[daily](../daily/2026-12-16.md) / [出典](https://www.itmedia.co.jp/business/articles/2612/15/news040.html)）
 - 2026-12-11: 日立製作所と国内AIスタートアップSakana AIが、サイバーセキュリティとソブリンAIの分野で戦略的提携を発表。Sakana AIのセキュリティ特化LLM基盤「Sakana Fugu Cyber」と日立のOT（制御システム）知見を組み合わせ、脆弱性探索と修正コードの生成・検証を進める（最終判断は人間）。国内で事前学習した産業特化モデル「Sakana Sawara」のオンプレミス提供・ソブリンクラウド基盤の構築も計画し、日立のAI CoE責任者は「透明性のある国内学習済みモデル」への企業の需要の強さを指摘した（[daily](../daily/2026-12-12.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/)）

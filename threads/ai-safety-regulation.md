@@ -3,7 +3,7 @@ type: thread
 title: "AI安全規制の動き（ai-safety-regulation）"
 slug: ai-safety-regulation
 created: 2026-08-23
-updated: 2026-12-14
+updated: 2026-12-17
 tags: [regulation, safety]
 status: active
 related: [topics/openai.md, topics/anthropic.md]
@@ -34,6 +34,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: Anthropicが、フロンティアAI企業に独立評価者（IVO）を組み込む法制度に向けて7原則を公表（対象リスクの明確化・内部スタッフ並みのアクセス権・企業の編集権のない報告公開・資金面の独立性など）。同日、OpenAIの安全評価にも参加する解釈可能性スタートアップGoodfireがシリーズCで2億ドルを調達し評価額21億ドルに到達。安全評価のエコシステムが政策提言と資金調達の両面で拡大した（[daily](../daily/2026-12-17.md) / [topics/anthropic](../topics/anthropic.md) / [topics/goodfire](../topics/goodfire.md) / [出典1](https://www.anthropic.com/news/policy-principles-embedded-evaluators) / [出典2](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)）
 - 2026-12-12: 元Anthropic社員Gavin Weinberg氏・元OpenAI安全チームJasmine Wang氏が非営利団体Encodeに参加し、カリフォルニア州SB27法案・連邦FRONTIER法等を支持。Weinberg氏は在籍中（2〜8月）にClaudeが担うR&D比率が1%から26%に急伸したと証言し「意図的にRSIへ競争している」と述べた（[daily](../daily/2026-12-13.md) / [出典](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)）
 - 2026-12-11: Axios報道によれば、米政府高官とAI大手が、フロンティアAI研究の国家機密扱い・連邦監督強化・企業内への国家安全保障担当者常駐・最先端モデル提供前の連邦承認義務化といった「ソフトな国有化」を検討中。研究者の多くが外国籍で機密取扱資格を得にくいこと、シリコンバレー特有のライフスタイルが身辺調査上のリスクと見なされうることが壁になっている。背景にNVIDIAフアンCEОの交際疑惑（[daily](../daily/2026-12-13.md) / [出典](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)）
 - 2026-12-12: Anthropicが8月公表のリスク報告書の2つの評価を更新。社内の最新モデル「Model 7」を踏まえ、不整合（misalignment）による破滅的リスクは「低い」の区分を維持しつつ8月から実際には上昇したと説明。自動化されたAI研究開発のリスクは「低い」から「不確か」に変更し、理由は「最も高度な攻撃者からモデルの重みを守れるセキュリティを持つフロンティア企業は現時点でどこにもない」という判断。次期フロンティアモデルの事前学習を少なくとも1月まで延期し、新モデルを能力研究に使う前の14日間待機措置を試験導入した（[daily](../daily/2026-12-12.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://www.anthropic.com/news/risk-report-updates)）

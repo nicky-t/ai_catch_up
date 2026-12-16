@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,9 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16: サイバー防御特化のフロンティアモデル「Gemini Titanium」を発表。脆弱性発見・侵入テスト・マルウェア解析など7分野に対応し、SEC-bench Proでpass@1 92.2%、Chromeチームの検証でChromiumコードの未知の脆弱性140件を発見。提携先限定の新プラン「Fairwind Beacon」で提供、料金は入力100万トークン6ドル・出力30ドル。同時期にOpenAIも脆弱性発見手法を公表（[daily](../daily/2026-12-17.md) / [topics/openai](openai.md) / [出典](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)）
+- 2026-12-15: 判断特化モデル「Gemini Decision 2」を発表。先代より判断能力が向上しつつ処理時間は約4割短縮、料金は入力100万トークン0.1ドル・出力無料のまま据え置き。同日NVIDIAも初のオープンウェイト判断モデル「Nemotron 3.5 Decision」を公開し、判定特化型AIの競争が一段と具体化した（[daily](../daily/2026-12-17.md) / [topics/nvidia](nvidia.md) / [topics/jev](jev.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/)）
+- 2026-12-15: Mac版Geminiデスクトップアプリの無料プランにPC操作機能「computer use」を追加。別の仮想ディスプレイ上で動作し自分の画面・カーソルは使い続けられる。日本・米国・インド・韓国の18歳以上の個人アカウント向けで、現時点は英語のみ・段階的展開（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/news/article/2612/16/2000004070/)）
 - 2026-12-15: 「AI & Economy ATLAS 2.0」として、Geminiアプリ・AI Mode・Gemini APIの匿名化対話6000万件（151カ国）を分析。世界の雇用の9割超を占める職種でAIが使われる一方、対話全体の9割は仕事以外の利用。学習目的の対話が全体の約17%を占め仕事目的を上回った。普及格差は全成人で上位2割の国が下位2割の26倍だが、インターネット利用者限定では7倍に縮小し「最大の壁はインターネット接続であって需要ではない」と説明（[daily](../daily/2026-12-16.md) / [出典](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)）
 - 2026-12-15: 新しい「Gemini agent」を米国・カナダ・オーストラリア・韓国の全ユーザー向けに提供開始。Geminiアプリの新「Agent」タブで会話を1スレッドにまとめ、Calendar・Gmail・Driveと連携。価格監視・Universal Commerce Protocol経由の注文・音声での店舗確認や予約に対応、米国ではAndroidのGoogle Messagesとも連携。他国展開は2027年予定（[daily](../daily/2026-12-15.md) / [出典](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)）
 - 2026-12-12: 社員のJeff Klingner氏（在籍14年）が公開の辞職の手紙を発表。2018年の「AI兵器を開発しない」という誓約を2025年のAI原則改定で撤回したこと、AI研究チームへの大規模なリソース投入や「自己改善するAIを作る競争への参加」を理由に挙げ、社内のAI安全チームも実効的な変化を生めなかったと説明。元Anthropic研究者らの離職表明に連なる動きという（[daily](../daily/2026-12-12.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)）

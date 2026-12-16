@@ -3,7 +3,7 @@ type: topic
 title: "NVIDIA（エヌビディア）"
 slug: nvidia
 created: 2026-08-28
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [nvidia, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -30,6 +30,8 @@ AIモデルの学習・推論に使われるGPU（画像処理用半導体）を
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-15: Reuters報道（匿名情報源、真偽未確定）によると、L20・RTX Pro 5000・RTX Pro 6000Dなど4製品の中国向け出荷を一時停止、新型「RTX Pro 5500」の12月出荷も取りやめ。ByteDance・Alibaba・Tencentの3社がRTX Pro 5500向けに合計350億ドル超を用意していたとされる。いずれも現行の米輸出規制では販売可能な製品で、フアンCEOを巡る調査との関連を指摘する見方もある（未確認）（[daily](../daily/2026-12-17.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)）
+- 2026-12-15: 80億パラメータの初のオープンウェイト判断特化モデル「Nemotron 3.5 Decision」を公開。Hugging Faceから無料でダウンロードでき自社データでの追加学習にも対応、自社ハードウェア向けに調整されている。先行する「Jev」に対しオープンウェイト・カスタマイズ可能という点で差別化を図る（[daily](../daily/2026-12-17.md) / [topics/jev](jev.md) / [出典](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)）
 - 2026-12-13: フアンCEОが下院情報委員会の非公開聴取に出席（12/10）。内容は非公開だが、ファロン議員が「犯罪行為かひどい過失か分からないが、良いことは何もない」、クレンショー議員も「懸念が和らぐどころか強まった」とコメント。株価は11/23の復帰発表直後の急伸分をほぼ全て失った（[daily](../daily/2026-12-13.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)）
 - 2026-12-11: データセンター開発企業Nscaleが、ウェストバージニア州の大型施設「Monarch Compute Campus」（総容量8GW）の建設を資金調達難を理由に段階的縮小・一時停止すると発表。初期容量1.38GWの約3分の1をAnthropicに供給予定で、Anthropicは同施設のNVIDIA製GPU利用に最大450億ドルを支払う意向だった。同じ週、NVIDIAは遅れていた四半期報告書（10-Q）でリスク要因を前回の3件から11件に増やして自認し、対中H200販売の不可化による4億ドルの在庫損失、提携「ネオクラウド」の資金難を受けた売れ残り計算能力の買い取り保証義務が11月時点で1,180億ドルに積み上がっていることなどを開示した（[daily](../daily/2026-12-11.md) / [threads/ai-datacenter-energy](../threads/ai-datacenter-energy.md) / [出典1](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) / [出典2](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)）
 - 2026-12-09: ニューヨーク連邦検察が、NVIDIA製GPU（B200・H200含む）を中国Megaspeed社へ転用しようとした3人を輸出管理法違反等3罪で起訴。約25億ドル相当のサーバー機器の購入・転売を計画していたとされ、NVIDIAが2025年2月にMegaspeedをサプライヤー保留にした後も計画は継続し10月のNYT報道後も続いていたという。NVIDIA・Megaspeed自体は不起訴（[daily](../daily/2026-12-09.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)）
