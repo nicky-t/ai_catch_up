@@ -3,7 +3,7 @@ type: thread
 title: "AIの生産性・雇用への影響（ai-productivity-employment）"
 slug: ai-productivity-employment
 created: 2026-10-18
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [productivity, hr, survey]
 status: active
 related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
@@ -27,6 +27,7 @@ related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-17: Anthropicが自社API経由の100件超のツール呼び出しを分析し、エージェント導入遅延の主因は「構築の難しさ」ではなくインフラ未整備にあると指摘（ある企業ではエンジニア15人中14人が着手時点でインフラ未整備と回答、データアクセス確保に約5カ月・本番MCPサーバー構築に約2カ月の例）。同日、国内TechTouch社の調査（従業員1,000人以上の企業に勤める309人対象）では、AI活用に伴う総作業時間が増えたと答えた割合が37.3%に上り、要因は「出力の正誤確認」（48.5%）や「コピペ・再入力」（52.1%）など"AIを使うこと自体の作業"の積み上がりだった（[daily](../daily/2026-12-18.md) / [topics/anthropic](../topics/anthropic.md) / [出典1](https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html) / [出典2](https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html)）
 - 2026-12-16: 研究機関The General Intelligence Company of New Yorkが、Claude Opus 5.5による自律AIエージェント7体に実在の銀行口座・法人カード・広告出稿権限を与え、12日間かけて実在の顧客向けビジネスを立ち上げさせる実験を実施。推論コスト込みで1社平均4,807ドル（約77万円）を支出し全7社が赤字、黒字化できたのは年間プランが1件ずつ売れた2社の計96ドルの売上のみ。ツール呼び出しの55%が営業・マーケティングに費やされ、人間への助言依頼も104回に上った（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/news/article/2612/16/2000003915/)）
 - 2026-12-11: シカゴ大学・コペンハーゲン大学の研究者による論文（NBER Working Paper、2026年3月改訂）が、デンマークでAIチャットボット利用の多い11職種・約2.5万人の行政データを分析。AIで1時間超の時短を経験した利用者のうち、84.7%は浮いた時間を他の業務に回し、休憩に回したのは7.2%、余暇はわずか5.8%（複数回答可）。ChatGPT登場から2年経っても賃金・労働時間への影響はほぼゼロで、唯一の明確な効果は職種間の移動（IT支援・一般事務への転職）だったという（[daily](../daily/2026-12-12.md) / [出典](https://www.itmedia.co.jp/news/article/2612/11/2000003900/)）
 - 2026-12-11: IDCが、2029年までに世界の大企業（G2000）のCIOの40％が「AIの単位経済性」で評価されるようになるとの予測を発表。2026年8月の調査（回答1184件）では61％の組織が過去12カ月にAIコストの超過を経験したという。IDCは、3〜5の成果指標を選びパイロットで基準値を測る・AIリソースにタグと所有者を割り当てる・価値の定義をCFOや事業部門と合意するなど4つの行動を推奨している（[daily](../daily/2026-12-11.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html)）

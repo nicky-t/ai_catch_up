@@ -3,7 +3,7 @@ type: topic
 title: "Anthropic（アンソロピック）"
 slug: anthropic
 created: 2026-08-22
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [anthropic, claude, safety, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,10 @@ related: [topics/claude-code.md, topics/openai.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-17: 分子生物学チームが数千体のClaudeエージェントを2カ月動かしゲノム・タンパク質構造データを解析、数万件の候補から人間が精査した数百件の生物学「予想（未実験の仮説）」を無償公開するカタログ「Claude Conjectures」を発表。外部の学術・非営利研究者が検証実験に進めるよう最大1億ドルの助成（1件あたり現金12万ドル＋Claudeクレジット10万ドル）も開始した（[daily](../daily/2026-12-18.md) / [出典](https://www.anthropic.com/conjectures)）
+- 2026-12-17: 音声モードを拡張し、話しかけるだけで資料作成・文書編集を頼める「音声タスク」、60言語対応の口述筆記、下書きをその場で直す「Quick Write」、同時通訳「Live Translate」（ベータ）を追加。あわせて「Claude for Outlook」を正式提供とし、Word・Excel・PowerPointと合わせOffice4製品のアドインが出そろった（[daily](../daily/2026-12-18.md) / [出典1](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/) / [出典2](https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/)）
+- 2026-12-17（関連）: 自社API経由のツール呼び出し100件超の分析で、エージェント導入遅延の主因が「構築の難しさ」ではなくインフラ未整備（データアクセス確保に5カ月、本番MCPサーバー構築に2カ月の例）にあると指摘（[daily](../daily/2026-12-18.md) / [threads/ai-productivity-employment](../threads/ai-productivity-employment.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html)）
+- 2026-12-16（関連）: 州司法長官4人の訴訟に、元Anthropic研究者Mrinank Sharma氏の宣誓供述書が提出され、Claude Opus 4発売直前に「国家に買収された高度な内部脅威」を防御対象から外す方針変更があったと証言。CEOダリオ・アモデイ氏が安全対策を「ホッチキスと粘着テープで持たせている」と表現したメッセージも引用された（元OpenAI研究者2人も同様の宣誓供述）（[daily](../daily/2026-12-18.md) / [topics/openai](openai.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)）
 - 2026-12-16: AIエージェントが物理機器を安全に操作するための仕様「Model Hardware Standard（MHS）」を、Arm・研究機関HHMI Janeliaと約1年かけて拡張。温度センサーのような低電力チップからUniversal Robotsの協働ロボットアーム、AWS Strands Agents経由のクラウド連携まで対応範囲を広げた。Infineon・NXPも対応チップを準備中で、標準はオープンソース化予定（[daily](../daily/2026-12-17.md) / [出典](https://www.anthropic.com/news/model-hardware-standard-arm)）
 - 2026-12-15: フロンティアAI企業に独立評価者（IVO）を組み込む法制度に向けて7原則を公表。対象リスクの明確化・内部スタッフ並みのアクセス権・企業の編集権のない報告公開・資金面の独立性などを求める。同日、OpenAIの安全評価にも参加する解釈可能性スタートアップGoodfireがシリーズCで2億ドルを調達し評価額21億ドルに達したと判明（[daily](../daily/2026-12-17.md) / [topics/goodfire](goodfire.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.anthropic.com/news/policy-principles-embedded-evaluators)）
 - 2026-12-15: 開発者向けアカウント経由の不正アクセスを受けたモスクワのSkala Technologies（ブランド「ReloCare」）による偽装求人オペレーション（GTG-23003）がClaudeを悪用していたと公表。ジンバブエ・DRC・エクアドル等の求職者を非戦闘職と偽ってロシア軍の前線配備に勧誘し、Claudeは勧誘スクリプトの多言語作成・求人管理CRM・監視アプリ「OneClickVisa」の開発等に使われた一方、偽の銀行残高証明書の捏造などは拒否。9月に自動検知で発見し、関連12アカウント以上を停止した（[daily](../daily/2026-12-16.md) / [出典](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)）

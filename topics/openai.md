@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16: 元OpenAI安全チーム研究者2人（Jasmine Wang氏・Tomek Korbak氏、いずれも10月解雇）が州司法長官4人の訴訟に宣誓供述書を提出。発売チーム自身が自分の安全性の妥当性を承認していたことや、独立評価者METRへのアクセス制限に幹部Mia Glaese氏が介入したことを証言した（元Anthropic研究者も同様の宣誓供述。詳細は[topics/anthropic](anthropic.md)）（[daily](../daily/2026-12-18.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)）
 - 2026-12-15/16: サイバーセキュリティモデル「GPT-6 Cyber」とdynamic weird machine programmingという手法でNGINXのHTTP/2脆弱性を再評価し、従来考えられていたより悪用しやすい欠陥がある可能性を示した。同時期にGoogleも防御特化モデル「Gemini Titanium」を発表しており、AIによるサイバー攻防が本格化している（[daily](../daily/2026-12-17.md) / [topics/google](google.md) / [出典](https://openai.com/index/dynamic-weird-machine-programming)）
 - 2026-12-15: 報告書「AI use is accelerating. So is the gap between companies.」で企業向けAI活用の格差拡大を分析。上位1割の「フロンティア企業」は11月時点で利用者1人あたりの出力トークン数が中央値企業の8.1倍（5月は4.9倍）。エージェント型製品（ChatGPT Work・Codex・Dots）の出力シェアは全業界平均で6カ月前の38%から76%へ急増（1年前は3%）。Asanaは並列Codexエージェントで想定5年の移行作業を約2週間に短縮、BNYの契約審査は年3,000件超で工数75%減（[daily](../daily/2026-12-16.md) / [topics/chatgpt-work](chatgpt-work.md) / [threads/ai-productivity-employment](../threads/ai-productivity-employment.md) / [出典](https://openai.com/index/enterprise-ai-in-2027)）
 - 2026-12-15: Mac向けコンピューター操作エージェント「Skydive」を公開。音声・テキスト指示で画面を見ながらクリック・入力を行い、GPT-6ファミリーのアップデートで既存Computer useより応答が最大26倍速いと主張（OSWorld 2.1では精度ほぼ同等、1タスク所要時間は約11分→約2分）。Proユーザー（EEA・英国・スイス除く）とBusiness Premium向け、Windows版は準備中（[daily](../daily/2026-12-15.md) / [topics/agent-harness](agent-harness.md) / [出典](https://openai.com/index/meet-skydive)）

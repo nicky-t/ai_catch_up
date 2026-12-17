@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,8 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-17（今日の現場ネタ）: tmuxでセッション・ウィンドウ・ペインを分け`send-keys`・`capture-pane`で外部から制御することで、複数のClaude Codeを1つのターミナルから並行管理する手法を紹介するガイドが話題に（HN 174pt）。`claude --worktree --tmux`でgit worktree付きセッションを1コマンド作成できる一方、「承認待ち」と「思考中」の判別はスクリーンスクレイピング頼りで4エージェント程度が実用上の限界という（10/20既報の類似手法から約2カ月ぶりの再言及、商用ツールのベンダーガイド）（[daily](../daily/2026-12-18.md) / [出典](https://crystl.dev/guides/tmux-for-ai-agents/)）
+- 2026-12-17: バージョン2.1.351〜352を公開。2.1.352で分岐したブランチをまとめてレビューする`/code-review --stack`、MCPツールの単一パラメータ単位でのdeny/ask設定、組織を検証済みプラグインへ誘導する`pluginRedirects`管理設定、Google Cloud版Claude ModelsでのFast mode対応などを追加（[daily](../daily/2026-12-18.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-16（今日の現場ネタ）: vibeコーディングから「エージェント・エンジニアリング」へ進むための実践集「claude-code-best-practice」がGitHub Trendingで本日+899スター（累計約7.1万）。サブエージェント・コマンド・Skill・フック・MCP等の概念ごとにベストプラクティスと実装例をまとめたリファレンス集（[daily](../daily/2026-12-17.md) / [出典](https://github.com/shanraisshan/claude-code-best-practice)）
 - 2026-12-16: バージョン2.1.347〜350を公開。2.1.347で過去のPRに対し`/code-review`を試せる`/eval-builder`ベータ・autoモードが止めた操作を許可するプロンプト・`/desktop`コマンド・MCP提供のSkillsとタスク・Artifactツール内検索を追加した一方、`CLAUDE_CONFIG_DIR`設定時に`~/.claude`の指示を読み込まなくなる破壊的変更も。2.1.349でMCPサーバーからのイベント受信ベータ（Pro/Max/Ultra）・同時実行サブエージェント数の既定上限を20から64（メモリ4GB以下は32）に引き上げ（[daily](../daily/2026-12-17.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-13: バージョン2.1.345〜346を公開。失敗・停止したワークフローを完了済みのagent呼び出しを再実行せずに`/workflows`から再開できる機能、OpenTelemetryのトレースへのカスタムシステムプロンプト記録設定（既定オフ）、macOSサンドボックス内でのgitリポジトリのclone・新規作成の許可などを追加（[daily](../daily/2026-12-13.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）

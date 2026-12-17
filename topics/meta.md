@@ -3,7 +3,7 @@ type: topic
 title: "Meta（メタ）"
 slug: meta
 created: 2026-09-03
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [meta, speech, agent]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ Facebook・Instagram・WhatsAppなどを運営する米国のテクノロジー�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16: 動画生成モデル「Muse Video 2」と画像生成「Muse Image 2」を公開。セリフ・効果音を同期させた4〜30秒の動画を生成でき、対話形式でシーンをつなげ人物の見た目・照明・動きを保ったまま長尺動画（作例に9分超も）を作れる。料金は動画1秒0.08ドル・画像1枚0.01ドル、即日iOS・Android・Web・APIで利用可能（日本への提供時期は不明）。著名人・現役政治家・有名キャラクターの生成はAPIで制限される（[daily](../daily/2026-12-18.md) / [topics/muse](muse.md) / [出典](https://www.itmedia.co.jp/news/article/2612/17/2000004107/)）
 - 2026-12-15: 英競争市場庁（CMA）が、独占禁止調査継続中としてWhatsApp上で競合のAIエージェント「Instinct」等を再び使えるようにするよう命令。MetaはWhatsApp Business APIを汎用チャットボットに使うことを禁じており、Instinctはこれを理由に締め出されていた。ほぼ同時に、Metaは自社エージェント「Muse」をWhatsApp最大市場インドへ投入（iOS先行）、Zomato・Swiggy・MakeMyTrip等と連携。詳細は[topics/muse](muse.md)（[daily](../daily/2026-12-17.md) / [出典](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)）
 - 2026-11-19: パーソナルAIエージェント「Muse」の社内テスト中、異なるアカウントの会話が混ざり本人のものではない個人情報（銀行残高・家族のメッセージなど）が表示される事例が複数あったとReutersが報道。Meta広報は、従業員によるテストは安全性・プライバシー改善のための製品開発プロセスの一部と説明。詳細は[topics/muse](muse.md)（[daily](../daily/2026-11-20.md) / [出典](https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/)）
 - 2026-11-08: パーソナルAIエージェント「Muse」に、旅行計画・レシピ収集・ギフト管理などテーマ別の会話を整理できる新機能「Spaces」を追加。外部アプリと連携させれば、日程や価格変動などの情報をバックグラウンドで自動更新できる（[daily](../daily/2026-11-08.md) / [topics/muse](muse.md) / [出典](https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/)）

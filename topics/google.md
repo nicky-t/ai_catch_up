@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,7 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-16: 相手の発言を遮らず相づちを打ちながら話せる同社初の全二重音声AI「Gemini Live Duplex 1」と、ターンベース版「Gemini Live 1」を発表。Artificial AnalysisのSpeech-to-Speech Indexで90.9点の首位を獲得し、カメラ・画面共有の映像を見ながら会話を続けられる。料金は接続時間制（音声のみ1分0.09ドル・映像付き0.105ドル）、開発者向けAPIはベータ公開中（[daily](../daily/2026-12-18.md) / [出典](https://www.itmedia.co.jp/news/article/2612/17/2000004104/)）
 - 2026-12-16: サイバー防御特化のフロンティアモデル「Gemini Titanium」を発表。脆弱性発見・侵入テスト・マルウェア解析など7分野に対応し、SEC-bench Proでpass@1 92.2%、Chromeチームの検証でChromiumコードの未知の脆弱性140件を発見。提携先限定の新プラン「Fairwind Beacon」で提供、料金は入力100万トークン6ドル・出力30ドル。同時期にOpenAIも脆弱性発見手法を公表（[daily](../daily/2026-12-17.md) / [topics/openai](openai.md) / [出典](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)）
 - 2026-12-15: 判断特化モデル「Gemini Decision 2」を発表。先代より判断能力が向上しつつ処理時間は約4割短縮、料金は入力100万トークン0.1ドル・出力無料のまま据え置き。同日NVIDIAも初のオープンウェイト判断モデル「Nemotron 3.5 Decision」を公開し、判定特化型AIの競争が一段と具体化した（[daily](../daily/2026-12-17.md) / [topics/nvidia](nvidia.md) / [topics/jev](jev.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/)）
 - 2026-12-15: Mac版Geminiデスクトップアプリの無料プランにPC操作機能「computer use」を追加。別の仮想ディスプレイ上で動作し自分の画面・カーソルは使い続けられる。日本・米国・インド・韓国の18歳以上の個人アカウント向けで、現時点は英語のみ・段階的展開（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/news/article/2612/16/2000004070/)）

@@ -1095,3 +1095,15 @@ https://www.itmedia.co.jp/news/article/2612/16/2000004070/
 https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html
 https://www.itmedia.co.jp/news/article/2612/16/2000003915/
 https://github.com/shanraisshan/claude-code-best-practice
+https://www.anthropic.com/conjectures
+https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+https://www.itmedia.co.jp/news/article/2612/17/2000004104/
+https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/
+https://www.itmedia.co.jp/news/article/2612/17/2000004107/
+https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html
+https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html
+https://crystl.dev/guides/tmux-for-ai-agents/
