@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-18
+updated: 2026-12-19
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]

@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-12-18
+updated: 2026-12-19
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-18（今日の現場ネタ・続報）: Claude Code・Codex・GitHub Copilot・Gemini CLIなど向けのSkill集「mattpocock/skills」がGitHub Trendingで当日+1,242スター（累計約35.2万、12/5時点の33.9万から増加）。要件のすり合わせ（`grill-me`/`grill-with-docs`）・TDD・バグ調査・コードレビューなど定型プロセスをSkillとして提供し、`GLOSSARY.md`で用語をそろえるなど、プロセス全体を丸投げせず「型」を持たせる設計思想を掲げる（[daily](../daily/2026-12-19.md) / [出典](https://github.com/mattpocock/skills)）
 - 2026-12-17（今日の現場ネタ）: tmuxでセッション・ウィンドウ・ペインを分け`send-keys`・`capture-pane`で外部から制御することで、複数のClaude Codeを1つのターミナルから並行管理する手法を紹介するガイドが話題に（HN 174pt）。`claude --worktree --tmux`でgit worktree付きセッションを1コマンド作成できる一方、「承認待ち」と「思考中」の判別はスクリーンスクレイピング頼りで4エージェント程度が実用上の限界という（10/20既報の類似手法から約2カ月ぶりの再言及、商用ツールのベンダーガイド）（[daily](../daily/2026-12-18.md) / [出典](https://crystl.dev/guides/tmux-for-ai-agents/)）
 - 2026-12-17: バージョン2.1.351〜352を公開。2.1.352で分岐したブランチをまとめてレビューする`/code-review --stack`、MCPツールの単一パラメータ単位でのdeny/ask設定、組織を検証済みプラグインへ誘導する`pluginRedirects`管理設定、Google Cloud版Claude ModelsでのFast mode対応などを追加（[daily](../daily/2026-12-18.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-16（今日の現場ネタ）: vibeコーディングから「エージェント・エンジニアリング」へ進むための実践集「claude-code-best-practice」がGitHub Trendingで本日+899スター（累計約7.1万）。サブエージェント・コマンド・Skill・フック・MCP等の概念ごとにベストプラクティスと実装例をまとめたリファレンス集（[daily](../daily/2026-12-17.md) / [出典](https://github.com/shanraisshan/claude-code-best-practice)）

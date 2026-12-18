@@ -1107,3 +1107,12 @@ https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-
 https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html
 https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html
 https://crystl.dev/guides/tmux-for-ai-agents/
+https://openai.com/index/introducing-gpt-live-1-2
+https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/
+https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html
+https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html
+https://www.itmedia.co.jp/news/article/2612/18/2000004079/
+https://github.com/mattpocock/skills
