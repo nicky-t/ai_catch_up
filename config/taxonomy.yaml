@@ -34,6 +34,7 @@ categories:
     - crowdstrike
     - tsmc
     - jetbrains
+    - perplexity
     - japan-company   # 国内企業全般
   tool:
     - claude-code
@@ -88,6 +89,8 @@ importance_levels:
   medium: "注目。文脈として知っておくべき"
   low:    "参考。記録として残す"
 
+# 2026-12-20（2026-W51）: 採用済みの提案
+# - perplexity（2026-12-15提案、category: company）: AI検索企業PerplexityがNvidia参加・評価額350億ドルで資金調達（12/15）。10/20・10/21・11/3・12/4・12/5・12/9・12/15と約2カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（replit/cloudflare等）と同様の粒度でtopics/perplexity.mdを新規作成するとともに採用
 # 2026-12-13（2026-W50）: 週次整理で新規トピック作成に伴い採用
 # - jetbrains（category: company）: AIコーディングエージェント「Junie」・ローカル実行版「Junie Local」・エージェント型IDE「ThinkRail」を展開し、トークン消費量の実測調査（08-19・12-10）も継続的に発信。08-19・08-31・10-21・10-28・12-10と約4カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（replit/cloudflare等）と同様の粒度で新規トピック作成とともに採用
 # 2026-12-06（2026-W49）: 採用済みの提案
@@ -102,10 +105,6 @@ importance_levels:
 # 2026-09-27（2026-W39）: 採用済みの提案
 # - grok（2026-09-23提案、category: model）: 既存のmodelカテゴリ（gpt/claude/gemini/llama等）が企業タグと別に用意されている慣例に合わせ採用。company:xaiタグと併用する
 _proposed_tags:
-  - tag: perplexity
-    category: company
-    proposed: 2026-12-15
-    reason: AI検索企業PerplexityがNvidia参加・評価額350億ドルで資金調達（12/15）。10/20・10/21・11/3・11/23・12/4・12/5・12/9・12/15と約2カ月にわたり繰り返し言及されており、既存のcompanyカテゴリ（replit/cloudflare等）と同様の粒度でのtopic化・タグ採用を提案
 # 2026-09-13（2026-W37）: 却下・取り下げ済みの提案（理由は weekly/2026-W37.md 参照）
 # - japanese-llm（2026-08-19提案、category: model）: W34〜W37の4週連続で新規登場・展開なしのため取り下げ
 # - privacy-processing（2026-08-20提案、category: technique）: 提案者も様子見と明言、W34〜W37の4週連続で新展開なしのため取り下げ

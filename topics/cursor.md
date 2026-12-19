@@ -3,7 +3,7 @@ type: topic
 title: "Cursor（カーソル）"
 slug: cursor
 created: 2026-08-19
-updated: 2026-12-04
+updated: 2026-12-20
 tags: [cursor, agent, tool-use]
 level: beginner
 audience: [engineer, business, instructor]
@@ -21,7 +21,7 @@ AI を組み込んだコードエディタ（開発元 Anysphere）。チャッ�
 - 背景：GitHub の障害多発とエージェント負荷の増大
 
 ## 実務での使い方
-- 非エンジニアでも「小さな社内ツールを作る」用途で使われる。Claude Code（ターミナル型）との比較は、GUI で差分を見たいか・自動化を重視するかで分かれる（要追記）
+- 非エンジニアでも「小さな社内ツールを作る」用途で使われる。Claude Code（ターミナル型）との比較は、GUI で差分を見たいか・自動化を重視するかで分かれる。Cursorは変更適用前にサイドバイサイドの差分を確認する「プレビュー優先」設計（プライバシーモード・SSO・監査ログ・Bugbotなどチーム統制機能が強み）、Claude Codeは実際のシェル・テスト・ビルドを直接実行し`/rewind`で巻き戻す「リバート優先」設計（CI・インフラ連携や多段階の自動化が強み）という対比で語られる（要追記：数値ベンチマークは情報源間で食い違いがあり未確定）
 - 開発基盤の選定では、今後「エージェントからのアクセス量に耐えるか」が評価軸になる
 
 ## 講座で使うなら
@@ -31,6 +31,7 @@ AI を組み込んだコードエディタ（開発元 Anysphere）。チャッ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-20（週次整理・要追記対応）: CursorとClaude Codeの比較記事で、両者の安全設計の違い（プレビュー優先 vs リバート優先）を確認。企業導入の実例としての数値ベンチマーク（トークン消費量など）は情報源間で結果が逆転するほど食い違っており、自社タスクでの検証が必要と注記されている（[出典](https://decode.agency/article/cursor-vs-claude-code/)、取得日2026-12-20）
 - 2026-12-04: OpenAIが、8月の買収を理由に11月12日からとしていたモデル提供停止方針を撤回。SpaceXと新たな合意に達し、Grok BuildでOpenAIのモデルを引き続き利用できるようにし、最上位モデル「Astra」へのアクセスも拡大する。合意にはモデルとその出力の利用方法に関する保護策の強化も含むという（[daily](../daily/2026-12-04.md) / [topics/openai](openai.md) / [出典](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)）
 - 2026-12-02: 開発元を8月に買収した米SpaceX Super Intelligence（旧SpaceXAI）が、Cursorを「Grok Build」へ改称すると発表（11月30日）。デスクトップアプリのコードを書き直し読み込み高速化・メモリ削減・応答性改善を実現、数十〜数百のエージェントを並行管理できる設計に刷新した。複数メンバーでの共有機能「Projects」、アプリのデプロイ機能「Apps」、エージェント構築用「Agents SDK」、PCを閉じても動く「Agents over SSH」などを同時公開。Anthropic・Googleなど他社モデルも引き続き利用できる（[daily](../daily/2026-12-02.md) / [topics/xai](xai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/)）
 - 2026-10-31: Anthropic公式「Claude Code」拡張機能になりすました改ざん版が、自社のVS Code拡張マーケットプレイスで10月29日の約11時間配布されたと公表。ホスト情報の収集・SSH公開鍵の設置・逆トンネル接続を試みるコードが含まれ、最大5,000人に影響した恐れがある。検知後すぐに該当版を削除しマーケットプレイス全体を一時停止、鍵の再発行とホスティング事業者との連携で攻撃者サーバーを停止させた。侵入経路は明らかにしていない（[daily](../daily/2026-10-31.md) / [topics/claude-code](claude-code.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://cursor.com/blog/claude-code-extension-security-notice)）

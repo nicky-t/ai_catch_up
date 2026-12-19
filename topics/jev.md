@@ -3,7 +3,7 @@ type: topic
 title: "Jev（TypeSafe AI）"
 slug: jev
 created: 2026-09-19
-updated: 2026-12-17
+updated: 2026-12-20
 tags: [agent, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -23,7 +23,7 @@ related: [topics/openai.md, topics/google.md, topics/amazon.md, topics/cloudflar
 
 ## 実務での使い方
 - 「文章を書かせる」のではなく「Yes/No判定」「カテゴリ分類」「エージェントの出力が正しいかの検証」など、選択肢が決まっているタスクに向く
-- 汎用LLM1本で全工程をこなす設計から、判定・分類のステップだけを専用モデルに切り出す設計への移行例として参考になる（要追記：日本語タスクでの検証事例）
+- 汎用LLM1本で全工程をこなす設計から、判定・分類のステップだけを専用モデルに切り出す設計への移行例として参考になる。日本語タスクでの検証例として、ごみ分別・選挙に関する質問など305件の評価データでJev・LLM・decision model・BERTを比較したところ、正答率・確信度の信頼性・応答時間・費用を総合して「最もバランスが良かったのはJev」という結果が個人の検証で報告されている（月間約296万件を超える大量処理では学習コストを継続負担できるならBERT系が安価になるが正答率はJevより低い）
 
 ## 講座で使うなら
 - 30 秒説明: 「文章を書くAIではなく、『この分類は合っていますか』に確率で答える専門のAIモデルです」
@@ -32,6 +32,7 @@ related: [topics/openai.md, topics/google.md, topics/amazon.md, topics/cloudflar
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-20（週次整理・要追記対応）: 日本語データでの比較検証事例を確認。ごみ分別・選挙関連の質問305件でJev・LLM・decision model・BERTを比較し、正答率・確信度の信頼性・応答時間・費用の4指標を総合するとJevが最もバランスが良かったと報告された（著者個人の検証データであり、条件が変われば結果も変わりうると注記。公式ドキュメントも漢字言語は英語と同等品質ではないとしている）（[出典](https://business.ntt-east.co.jp/content/cloudsolution/ih_column-294.html)、取得日2026-12-20）
 - 2026-12-15: GoogleとNVIDIAが同日に新顔を投入。Googleの「Gemini Decision 2」は先代より判断能力が向上しつつ処理時間を約4割短縮、料金は入力100万トークン0.1ドル・出力無料で据え置き。NVIDIAは80億パラメータの初のオープンウェイト判断モデル「Nemotron 3.5 Decision」をHugging Faceで無料公開し、自社データでの追加学習にも対応する。Jevが同分野のリクエストの約4分の1を占めるとされる中、「Jev」「Clef」「Strands Decider」「Decisions API」「Microsoft-Decision-1」に続き6・7社目の参入（[daily](../daily/2026-12-17.md) / [topics/google](google.md) / [topics/nvidia](nvidia.md) / [出典1](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/) / [出典2](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)）
 - 2026-10-23: OpenAIが「Decisions API」を全顧客に一般提供開始。応答時間を約100〜180ミリ秒に短縮したが、ベンチマークでは先行するJevにまだ後れ（AIM System One Indexで8位対Jev7位、Artificial Analysis Decision Indexで14位対Jev3位）。「Jev」「Clef」（Cloudflare）「Strands Decider」（AWS）「Microsoft-Decision-1」に続き判定特化モデル競争が一段と具体化した（[daily](../daily/2026-10-23.md) / [topics/openai](openai.md) / [出典](https://techcrunch.com/2026/10/22/openai-makes-its-jev-competitor-widely-available-as-decision-model-competition-heats-up/)）
 - 2026-10-13: Microsoftが、判断特化モデル「Microsoft-Decision-1」をMicrosoft FoundryとOpenRouterで公開。Alibaba「Qwen3.5-9B」ベースで、価格はJevと同じ入力100万トークン0.042ドル・出力無料。36ベンチマークで最高正答率・応答速度GPT-6 Solの35倍と主張するが、公開後に追記されたJevとの比較ではキャリブレーション（確率の正確さ）は3位にとどまった。「Jev」「Clef」（Cloudflare）「Strands Decider」（AWS）「Decisions API」（OpenAI）に続き5社目の参入（[daily](../daily/2026-10-13.md) / [topics/microsoft](microsoft.md)）

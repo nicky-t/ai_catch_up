@@ -3,7 +3,7 @@ type: topic
 title: "DeepSeek（ディープシーク）"
 slug: deepseek
 created: 2026-09-11
-updated: 2026-12-16
+updated: 2026-12-20
 tags: [deepseek, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -21,7 +21,7 @@ related: [topics/openrouter.md, topics/qwen.md, topics/glm.md, topics/moonshot-a
 - モデル・重み（ウェイト）を公開するオープンウェイト路線を取り、OpenRouterなど他社サービス経由でも広く使われている（[topics/openrouter](openrouter.md)）
 
 ## 実務での使い方
-- 低コストでフラッグシップ級の性能をうたうモデルは、コスト重視のバッチ処理・大量トークンを消費する用途で検討価値がある（要追記：日本語性能・実務での比較検証）
+- 低コストでフラッグシップ級の性能をうたうモデルは、コスト重視のバッチ処理・大量トークンを消費する用途で検討価値がある。日本語対応は2024年12月の「V3」以降、2025年1月の「R1」で改善されたとされ、要約・箇条書き・定型のビジネス文書では高精度・低コストと評される一方、長文での敬語レベル・表記統一の不安定さや、専門法令・最新固有名詞の誤認識リスクが指摘されている（出典の数値には食い違いがあり、厳密な日本語ベンチマークは限定的。要追記：第三者機関による定量的な検証）
 - 料金改定が頻繁なため、コスト試算は契約時点の料金表を都度確認する必要がある
 
 ## 講座で使うなら
@@ -31,6 +31,7 @@ related: [topics/openrouter.md, topics/qwen.md, topics/glm.md, topics/moonshot-a
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-20（週次整理・要追記対応）: 日本語対応の経緯と弱点を確認。2024年12月「V3」以降対応、2025年1月「R1」で敬語・自然さが改善。長文での敬語レベル・表記統一の不安定さ、専門法令や希少な固有名詞の誤認識リスクが残るとされる。ただし出典記事は価格表記に内部矛盾があり第三者検証ではないため参考情報にとどまる（[出典](https://craftai.jp/deepseek-japanese-support-guide/)、取得日2026-12-20）
 - 2026-12-14（続報）: 「DeepSeek-V4.1-Flash-1017」の後継「DeepSeek-V4.1-Flash-1214」をMITライセンス（商用可）で公開。総パラメータ763億。コンピューター操作タスクの自律遂行能力向上に加え、Huawei製「Ascend 950DT」チップ向けカーネル記述など「AIシステム自体の改善」能力を強化。学習にはNVIDIA製GPUに加えAscend 950DTも併用し、「再帰的自己改善（RSI）に向けて構築を進めている」とコメント（[daily](../daily/2026-12-16.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/)）
 - 2026-11-07: 国内ソフトウェア開発企業フィックスターズが、国内GPUサーバ上でオープンウェイトモデルを使えるサービスを発表。入出力データは国内GPUサーバのみで処理・保存しないとし、最初に提供するのは「DeepSeek-V4.1-Flash-1017」。価格は100万トークンあたり入力48円・出力192円・キャッシュ読み取り0.96円（[daily](../daily/2026-11-07.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/06/2000002955/)）
 - 2026-10-23: Bloomberg報道によると約150億ドル（約100億人民元）規模の資金調達を実施したとみられ、CATL・Tencent等が出資先候補に挙がる。10/21既報の米国土安全保障省によるDeepSeek排除命令からわずか数日後の報道で、6月の500億ドル評価・7月の約710億ドル評価からさらに評価額が上昇した可能性がある（[daily](../daily/2026-10-23.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/)）
