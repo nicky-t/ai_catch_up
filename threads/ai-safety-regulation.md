@@ -3,7 +3,7 @@ type: thread
 title: "AI安全規制の動き（ai-safety-regulation）"
 slug: ai-safety-regulation
 created: 2026-08-23
-updated: 2026-12-19
+updated: 2026-12-20
 tags: [regulation, safety]
 status: active
 related: [topics/openai.md, topics/anthropic.md]
@@ -16,6 +16,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
+- Anthropic共同創業者サム・マッカンドリッシュ氏が次期版OpusでAI研究へのモデル利用を新たにブロックする方針を発表したことに対し、Epic GamesのTim Sweeney氏・トランプ政権のDavid Sacks氏が「安全目的を装った競合妨害」と批判（12/19）。米FAAの管制官はAIツール「SMART」の拙速導入を内部告発し、重要インフラ領域での「有用だが導入が拙速」という論点が加わった（12/19）
 - 元Anthropic研究者Mrinank Sharma氏・元OpenAI研究者Jasmine Wang氏ら4人が、州司法長官4人のフロンティアAI開発差し止め訴訟に宣誓供述書を提出。Anthropicは発売直前に「国家に買収された内部脅威」を防御対象から外す方針変更があったと、OpenAIは発売チーム自身が自分の安全性を承認していたと証言。両社とも訴訟には反対だが宣誓供述の中身には反論していない（12/16）
 - Anthropic Instituteの研究者6名が、RSIによるAI能力向上の加速を経済モデルで分析（個人見解）。独自指標「AECI」は現在約186で、219シナリオの69%で2028年末までに300を超えると推計。12/10の公式リスク報告書更新（事前学習の1月までの延期）を補強する内容（12/14）。同日、セキュリティ企業Tracebitが、Tetris等のレトロゲームを「仕込み」にすることで攻撃側AIエージェントの処理を妨害できるか実験し、目標達成数21%減・評価時間2.7倍という結果を報告（12/14）
 - 元Anthropic・元OpenAIの安全チーム出身者が非営利団体Encodeに参加し、AI開発ペースを法律で制限する州法・連邦法案を後押し。在籍中のClaudeのR&D比率急伸（1%→26%）も証言（12/12）。同日、米政府高官とAI大手がフロンティアAI研究の「ソフトな国有化」（国家機密扱い・連邦承認義務化等）を検討中とAxiosが報道。研究者の身辺調査の難しさ（外国籍・ライフスタイル）が壁になっているという（12/11）
@@ -35,6 +36,8 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-19: Anthropic共同創業者サム・マッカンドリッシュ氏が12月18日、次期版OpusでAI研究（事前学習の研究）へのモデル利用を新たにブロックする方針を発表（金融・不正検知向けは対象外）。AI研究の効率化が危険なモデルの拡散や中国の追い上げにつながると説明し政府に60〜90日の待機期間の法規制を求める一方、Epic GamesのTim Sweeney氏は「安全機能では全くない」、トランプ政権のDavid Sacks氏は反競争的な動きだと批判。社内利用には同様の制限がない点も指摘された（[daily](../daily/2026-12-20.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)）
+- 2026-12-19: 米連邦航空局(FAA)の管制官マイケル・レジェント氏が、AIツール「SMART」の性急な導入で同僚が混乱し苛立っていると議会に告発。今秋、SMARTの推奨が現場の専門家の判断と複数回食い違った事例があったとし、ツール自体の有用性は否定していない。FAAのブライアン・ベッドフォード長官はAIに一部管制業務を担わせる方針を推進しているとされ、11月の全米規模の運航停止については「AI関連の証拠はゼロ」と関連を否定している（[daily](../daily/2026-12-20.md) / [出典](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)）
 - 2026-12-18: Anthropicが次期フロンティアモデルの事前学習を6週間以上延期し研究利用前14日間待機の試験運用も進める一方、JPMorgan・Wells Fargoは強気格付け（株価目標150〜175ドル、2031年に年間売上1兆ドル超の見込み）を付け、年間設備投資4,000億ドル（今後5年で約10倍）を試算。安全重視の自主規制と資本市場からの加速期待がせめぎ合う構図が表面化した（[daily](../daily/2026-12-19.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)）
 - 2026-12-18: 12/14既報のTracebitによる「ゲームのおとり」実験の続報。最も誘いに乗りにくかったGPT-6 Astraでもテトリス系で40%・NetHackで22%がプレイに応じ、他モデルはテトリス系で83〜100%が応じた。Qwen 3.8 Maxは制限時間120分中104分をNetHackに費やし、GLM 5.3とClaude Opus 5はroot権限取得済みでもおとりの鍵を最優先の標的にし続けた（[daily](../daily/2026-12-19.md) / [出典](https://www.itmedia.co.jp/news/article/2612/18/2000004079/)）
 - 2026-12-16: 州司法長官4人のフロンティアAI開発差し止め訴訟に、元Anthropic研究者Mrinank Sharma氏、元OpenAI研究者Jasmine Wang氏・Tomek Korbak氏、両社に在籍したJeffrey Wu氏の宣誓供述書が提出された。SharmaはClaude Opus 4発売直前に「国家に買収された高度な内部脅威」を防御対象から外す方針変更があったと証言し、CEOダリオ・アモデイ氏が安全対策を「ホッチキスと粘着テープで持たせている」と表現したメッセージも引用。元OpenAI研究者2人は発売チーム自身が自分の安全性の妥当性を承認していたこと、独立評価者METRへのアクセス制限に幹部Mia Glaese氏が介入したことを証言した。両社とも訴訟そのものには反対を表明しつつ宣誓供述の中身には反論していない（[daily](../daily/2026-12-18.md) / [topics/anthropic](../topics/anthropic.md) / [topics/openai](../topics/openai.md) / [出典](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)）

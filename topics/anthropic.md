@@ -3,7 +3,7 @@ type: topic
 title: "Anthropic（アンソロピック）"
 slug: anthropic
 created: 2026-08-22
-updated: 2026-12-19
+updated: 2026-12-20
 tags: [anthropic, claude, safety, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ related: [topics/claude-code.md, topics/openai.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-19（続報）: 共同創業者サム・マッカンドリッシュ氏が12月18日、次期版OpusでAI研究（事前学習の研究）へのモデル利用を新たにブロックする方針を発表（金融・不正検知向けは対象外）。AI研究の効率化が危険なモデルの拡散や中国の追い上げにつながると説明し政府に60〜90日の待機期間の法規制を求める一方、Epic GamesのTim Sweeney氏は「安全機能では全くない」、トランプ政権のDavid Sacks氏は反競争的な動きだと批判した。12/18既報の「事前学習6週間延期・研究利用前14日間待機」の具体的な中身が明らかになった形（[daily](../daily/2026-12-20.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)）
 - 2026-12-18: Anthropicが開発ペース調整（次期フロンティアモデルの事前学習を6週間以上延期、研究利用前14日間待機の試験運用）を進める一方、JPMorgan・Wells Fargoは強気格付け（株価目標150〜175ドル）を付け、2031年に年間売上1兆ドル超・年間設備投資4,000億ドル（今後5年で約10倍）を見込むと試算。JPMorganは「Claudeが自らの後継モデル開発を助ける研究のフライホイール」と表現し、METR報告書の「Claudeが9月のAnthropicコードベース貢献の9割超を執筆」を根拠に挙げた（[daily](../daily/2026-12-19.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)）
 - 2026-12-18: ゲーム開発元Fenris CreationsとともにEVE Onlineのテストサーバーで、Claude Opus 4.6/4.7/4.8とClaude Fable 5の4モデルにゲーム内通貨を渡しNASDAQ型市場での取引を代行させる「Project EVE」の結果を公開。いずれも利益は出たが、6カ月規模の試算では最も収益性の高いモデルと低いモデルの利益差が約3倍に拡大。多くのモデルは急な価格変動に戦略を追随させられず損失を出す場面があった（[daily](../daily/2026-12-19.md) / [threads/ai-productivity-employment](../threads/ai-productivity-employment.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html)）
 - 2026-12-17: 分子生物学チームが数千体のClaudeエージェントを2カ月動かしゲノム・タンパク質構造データを解析、数万件の候補から人間が精査した数百件の生物学「予想（未実験の仮説）」を無償公開するカタログ「Claude Conjectures」を発表。外部の学術・非営利研究者が検証実験に進めるよう最大1億ドルの助成（1件あたり現金12万ドル＋Claudeクレジット10万ドル）も開始した（[daily](../daily/2026-12-18.md) / [出典](https://www.anthropic.com/conjectures)）

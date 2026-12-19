@@ -1116,3 +1116,10 @@ https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html
 https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html
 https://www.itmedia.co.jp/news/article/2612/18/2000004079/
 https://github.com/mattpocock/skills
+https://www.itmedia.co.jp/news/article/2612/19/2000004199/
+https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/
+https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+https://huggingface.co/blog/qwen4-harness-adapters
+https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+https://github.com/Leonxlnx/cinetic

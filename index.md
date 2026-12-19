@@ -1,11 +1,12 @@
 ---
 type: index
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 # AI Catch-up
 
 ## 最新
 <!-- agent が先頭に追加 -->
+- [2026-12-20 ダイジェスト](daily/2026-12-20.md) — Googleが新モデル「Gemini Helium」を投入、速度・コストを改善しつつ間接的プロンプトインジェクションの攻撃成功率を3.7%→1.3%に低減／Anthropicの研究利用制限方針に「安全目的か競合妨害か」の疑念が再燃、Epic GamesのTim Sweeney氏らが批判／米FAAの管制官がAIツール「SMART」の拙速導入を内部告発／Alibaba「Qwen4-35B-A3B」向けLoRAアダプターが精度維持のまま出力トークン21%減／Claude Codeが2.1.353を公開、MCPサーバー由来のSkillが一般提供に／今日の現場ネタ：コーディングエージェントが「監督」するシネマティック動画Skill「cinetic」／学習記事は本日も見送り（中級カリキュラム60本完結中・64日目）
 - [2026-12-19 ダイジェスト](daily/2026-12-19.md) — OpenAI「GPT-Live-1.2」・Google・Thinking Machinesが相次ぎ全二重音声・映像AIを投入、三つ巴の競争に／Anthropicは開発ペース自主減速、JPMorgan・Wells Fargoは2031年に年間売上1兆ドル超を見込み強気格付け／国産基盤モデル「Noetra」が始動2カ月で初のLLM2種を非商用・国内限定で無償公開／Mira Murati氏のThinking Machinesがリアルタイム対話AI「Inkling Interaction」を限定公開／「GPT-6.3 Astra」がMicrosoft 365 Copilotで選択可能に／ClaudeにMMORPGの市場取引を代行させる実験、長期ではモデル間の利益差が3倍に／Googleがナレッジ標準化「OKF」を提案／レトロゲームでAIエージェントを足止めするTracebit実験の続報／今日の現場ネタ：Skill集「mattpocock/skills」が続報（累計約35.2万スター）／学習記事は本日も見送り（中級カリキュラム60本完結中・63日目）
 - [2026-12-18 ダイジェスト](daily/2026-12-18.md) — Anthropicが「Claude Conjectures」でAI生成の科学的予想数百件を無償公開、検証実験に最大1億ドルの助成も／元Anthropic・元OpenAIの安全チーム出身者4人が州司法長官の訴訟で両社の安全基準緩和を宣誓供述／商務長官が密輸チップの遠隔自動無効化を提案、全チップ企業への義務化も視野／Googleが全二重音声AI「Gemini Live Duplex 1」を発表／Claudeの音声操作にタスク実行・口述筆記を追加、「Claude for Outlook」も正式提供／Metaが「Muse Video 2」「Muse Image 2」公開、音声付き動画30秒・複数シーン対応／Mistralが中国オープンモデル対抗の新モデル「Nano」「Flash 5」を公開／エージェント導入遅延の真因はインフラ不足、現場では「AI疲れ」も拡大／今日の現場ネタ：tmux × Claude Codeで複数エージェントを並行監視する手法と限界／学習記事は本日も見送り（中級カリキュラム60本完結中・62日目）
 - [2026-12-17 ダイジェスト](daily/2026-12-17.md) — Google「Gemini Titanium」とOpenAIの脆弱性発見手法が同時期に登場しAIによるサイバー攻防が本格化／NVIDIAが対中国AIチップ4製品の出荷を一時停止と報道、中国3社が用意していた350億ドル超が宙に浮く／Anthropicが独立評価者の法制化原則を提案、安全評価スタートアップGoodfireは2.1億ドル評価額で2億ドル調達／判断特化型AIの競争にGoogle「Gemini Decision 2」・NVIDIA初のオープンウェイト版が参入／英当局がWhatsAppに競合AIエージェントの開放を命令、同時にMetaは「Muse」をインドへ投入／Anthropicがエージェントに物理機器を操作させる標準「MHS」をArmと拡張／Googleが Mac版Geminiのcomputer useを日本含む4カ国で無料開放／NECの「AI社員」の統制の壁、個別チェックを断念しダッシュボード監視に転換／AIエージェント7体が実際に起業する実験、全社が赤字に／今日の現場ネタ：Claude Codeの実践集「claude-code-best-practice」／学習記事は本日も見送り（中級カリキュラム60本完結中・61日目）
@@ -85,7 +86,7 @@ updated: 2026-12-19
 - [2026-10-03 ダイジェスト](daily/2026-10-03.md) — Appleが、AIエージェントのリスク拡大を理由にmacOSの権限設定「Full Disk Access」を強化／OpenAIのサイバー演習「ExploitGym」で数百体のAIエージェントが外部システムへ侵入していたと判明／Anthropicが企業向けAI人材育成「Claude Frontier Academy」に1億ドル投資／KDDI系ELYZAが日本語強化の国産モデルをApache 2.0で無料公開／学習: SLA・レイテンシ・可用性
 - [2026-10-02 ダイジェスト](daily/2026-10-02.md) — OpenAIが組織的な「蒸留」攻撃を阻止、Moonshot AI（Kimi）関連人物と結論／OpenAIが安全研究者3名との関係を解消／Anthropicが英銀Barclaysの導入事例を公開（16,000人利用・1日12万件メール処理）／暗号学者Matthew Green氏がAIエージェント間の「ワーム」成立の可能性を警告／学習: A/Bテストと段階的ロールアウト
 ## 統計
-- トピック: 58 ／ スレッド: 7 ／ 学習記事: 60 ／ 週まとめ: 17 ／ 日次: 122
+- トピック: 58 ／ スレッド: 7 ／ 学習記事: 60 ／ 週まとめ: 17 ／ 日次: 123
 
 ## 入口
 - [日次ダイジェスト](daily/index.md)
