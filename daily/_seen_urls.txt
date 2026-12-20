@@ -1123,3 +1123,10 @@ https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-a
 https://huggingface.co/blog/qwen4-harness-adapters
 https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
 https://github.com/Leonxlnx/cinetic
+https://www.itmedia.co.jp/news/article/2612/20/2000004210/
+https://openai.com/index/human-oversight-of-ai-research
+https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+https://openai.com/business/customer-stories/qodo
+https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html
+https://github.com/sickn33/agentic-awesome-skills
+https://github.com/HiveForensics-AI/knolo-core

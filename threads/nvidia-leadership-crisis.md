@@ -3,7 +3,7 @@ type: thread
 title: "NVIDIAのトップ人事危機（nvidia-leadership-crisis）"
 slug: nvidia-leadership-crisis
 created: 2026-11-16
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [nvidia, safety]
 status: active
 related: [topics/nvidia.md]
@@ -15,6 +15,7 @@ related: [topics/nvidia.md]
 2026年11月上旬、NVIDIAのジェンスン・フアンCEOが「中国のスパイと疑われる人物との不倫関係」を発端とする調査を経て辞任するに至った一連の経緯を追うストーリーライン。AI業界最大の発信者であり続けたフアン氏の退場が、サプライチェーン・資金調達・AI安全性論争・企業統治のそれぞれにどう波及するかを講座の材料として索引化する。
 
 ## 現在地（最新の要約）
+- 米上院が、最先端AIチップの対中輸出禁止・チップ製造装置の規制・企業によるチップ所在地追跡義務化を盛り込んだ法案を全会一致で可決し下院へ送付（12/20）。NVIDIAの自主的な稼働監視策（Fleet Intelligence）が法的義務へ格上げされうる局面に入った
 - 商務長官ハワード・ラトニック氏が上院銀行委員会証言で、位置追跡ソフトを使い中国国内に入った輸出規制対象チップを自動無効化する規則を「1カ月以内」に導入する方針を表明。NVIDIAに限らずチップ企業全般を対象とする考えも示した。同じ週、フアンCEOの非公開聴取で新たな交際関係の開示があったとNYTが報道し、側近幹部Kimberly Powell氏は休職中（12/17）
 - フアンCEОが下院情報委員会の非公開聴取に出席（12/10）。内容は非公開だが、議員からは「犯罪行為かひどい過失か分からないが良いことは何もない」（ファロン議員）「懸念が和らぐどころか強まった」（クレンショー議員）との反応。株価は11/23の復帰発表直後の急伸分をほぼ全て失った
 - 下院外交委員会が12月2日の非公開証言全文を公開。フアン氏は「記憶にない」138回・「知らない」122回を使用し、委員長は「意図的な無視」と批判。同時にNVIDIAはSEC提出書類で、経営陣が関係開示の社内規定を守らず内部通報も適切に扱われなかったとして「財務報告の内部統制に重大な欠陥」を自認した（12/5〜12/6）
@@ -31,6 +32,7 @@ related: [topics/nvidia.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-20: 米上院が、最先端AIチップの対中輸出禁止・チップ製造装置の対象国企業への販売禁止・企業によるチップ所在地追跡義務化を盛り込んだ法案（AI Overwatch Act・Chip Security Act・Match Actを統合、元は不成立に終わった国防予算法案の一部）を全会一致で可決。上院銀行委員会の次期委員長ウォーレン議員は「先端技術を中国の手に渡さないための重要な一歩」と評価。法案は下院に送られ早ければ月曜日に審議入りの見通し（[daily](../daily/2026-12-21.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)）
 - 2026-12-17: 商務長官ハワード・ラトニック氏が上院銀行委員会の証言で、位置追跡ソフトにより中国国内に入った輸出規制対象チップを自動的に無効化する規則を「1カ月以内」に導入する方針を表明。NVIDIAだけでなくチップ企業全般を対象とする考えも示した。NVIDIAは11月末に海外「ネオクラウド」顧客への稼働監視ソフト「Fleet Intelligence」の利用義務化を発表済みだが、位置の追跡にとどまり遠隔無効化の機能は持たない。同じ週、NYTがフアンCEOの非公開聴取で新たな交際関係の開示があったと報道し、側近幹部Kimberly Powell氏は休職中で業務をRory Kelleher氏が代行している（[daily](../daily/2026-12-18.md) / [topics/nvidia](../topics/nvidia.md) / [出典1](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/) / [出典2](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)）
 - 2026-12-10: フアンCEОが下院情報委員会の非公開（classified）聴取に出席。内容自体は非公開だが、共和党のパット・ファロン議員は「犯罪行為か、ひどい過失なのか分からないが、良いことは何もない」と述べ、ダン・クレンショー議員も「懸念が和らぐどころか強まった」とコメント。NVIDIAは聴取前にチップの密輸・転売対策の詳細な計画を公表していたが議員らの納得は得られなかった様子。株価は11月23日の復帰発表直後の急伸分をほぼ全て失い、元の水準に戻った（[daily](../daily/2026-12-13.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)）
 - 2026-12-09: ニューヨーク連邦検察が、NVIDIA製GPU（B200・H200含む）を中国Megaspeed社へ転用しようとした3人（Shuwei "Sam" Shao、Yih-Shyan "Wally" Liaw、Ruei-Tsang "Steven" Chang）を輸出管理法違反等3罪で起訴。約25億ドル相当のサーバー機器の購入・転売を計画していたとされ、NVIDIAが2025年2月にMegaspeedをサプライヤー保留にした後も計画は継続し10月のNYT報道後も続いていたという。NVIDIA・Megaspeed自体は不起訴（[daily](../daily/2026-12-09.md) / [topics/nvidia](../topics/nvidia.md) / [出典](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)）

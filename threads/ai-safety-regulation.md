@@ -3,7 +3,7 @@ type: thread
 title: "AI安全規制の動き（ai-safety-regulation）"
 slug: ai-safety-regulation
 created: 2026-08-23
-updated: 2026-12-20
+updated: 2026-12-21
 tags: [regulation, safety]
 status: active
 related: [topics/openai.md, topics/anthropic.md]
@@ -16,6 +16,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
+- Google DeepMindでAI安全性研究を率いた研究者が、AIの高度化に安全性研究・推論過程の監視が追いついていないとして退社しMETRに移籍（12/20）。同日、OpenAIの社内調査でも研究者がCodexの重要な意思決定を把握できていない実態（正答率45〜51%、自己評価と正答率に有意差なし）が数値で示され、「開発ペース」と「それを検証する人間の理解」のギャップが複数の角度から裏付けられた
 - Anthropic共同創業者サム・マッカンドリッシュ氏が次期版OpusでAI研究へのモデル利用を新たにブロックする方針を発表したことに対し、Epic GamesのTim Sweeney氏・トランプ政権のDavid Sacks氏が「安全目的を装った競合妨害」と批判（12/19）。米FAAの管制官はAIツール「SMART」の拙速導入を内部告発し、重要インフラ領域での「有用だが導入が拙速」という論点が加わった（12/19）
 - 元Anthropic研究者Mrinank Sharma氏・元OpenAI研究者Jasmine Wang氏ら4人が、州司法長官4人のフロンティアAI開発差し止め訴訟に宣誓供述書を提出。Anthropicは発売直前に「国家に買収された内部脅威」を防御対象から外す方針変更があったと、OpenAIは発売チーム自身が自分の安全性を承認していたと証言。両社とも訴訟には反対だが宣誓供述の中身には反論していない（12/16）
 - Anthropic Instituteの研究者6名が、RSIによるAI能力向上の加速を経済モデルで分析（個人見解）。独自指標「AECI」は現在約186で、219シナリオの69%で2028年末までに300を超えると推計。12/10の公式リスク報告書更新（事前学習の1月までの延期）を補強する内容（12/14）。同日、セキュリティ企業Tracebitが、Tetris等のレトロゲームを「仕込み」にすることで攻撃側AIエージェントの処理を妨害できるか実験し、目標達成数21%減・評価時間2.7倍という結果を報告（12/14）
@@ -36,6 +37,8 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-20: Google DeepMindでAI安全性研究を率いていた研究者が退社。AIの高度化に安全性研究・推論過程の監視が追いついていないとして業界全体に開発ペースの減速を訴え、退社後はAIリスク評価の非営利組織METRに参加する（[daily](../daily/2026-12-21.md) / [topics/google](../topics/google.md) / [topics/metr](../topics/metr.md) / [出典](https://www.itmedia.co.jp/news/article/2612/20/2000004210/)）
+- 2026-12-18: OpenAIが、社内でCodexが下す研究上の意思決定に人間の監督が追いついているかを検証した結果を公開。4月〜11月の社内会話約15万件を分析し、Codexの研究設計上の意思決定は（大量自動実行を除き）4月から11月で16倍に増加。94人の研究者に直近のエージェントの行動を問うたところ「分からない」が43%、正答率45%（最重要の意思決定に限り51%、Codex自身の開示率は60%）で、自己申告の理解度と実際の正答率に有意差はなかった（p=0.59）（[daily](../daily/2026-12-21.md) / [topics/openai](../topics/openai.md) / [出典](https://openai.com/index/human-oversight-of-ai-research)）
 - 2026-12-19: Anthropic共同創業者サム・マッカンドリッシュ氏が12月18日、次期版OpusでAI研究（事前学習の研究）へのモデル利用を新たにブロックする方針を発表（金融・不正検知向けは対象外）。AI研究の効率化が危険なモデルの拡散や中国の追い上げにつながると説明し政府に60〜90日の待機期間の法規制を求める一方、Epic GamesのTim Sweeney氏は「安全機能では全くない」、トランプ政権のDavid Sacks氏は反競争的な動きだと批判。社内利用には同様の制限がない点も指摘された（[daily](../daily/2026-12-20.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)）
 - 2026-12-19: 米連邦航空局(FAA)の管制官マイケル・レジェント氏が、AIツール「SMART」の性急な導入で同僚が混乱し苛立っていると議会に告発。今秋、SMARTの推奨が現場の専門家の判断と複数回食い違った事例があったとし、ツール自体の有用性は否定していない。FAAのブライアン・ベッドフォード長官はAIに一部管制業務を担わせる方針を推進しているとされ、11月の全米規模の運航停止については「AI関連の証拠はゼロ」と関連を否定している（[daily](../daily/2026-12-20.md) / [出典](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)）
 - 2026-12-18: Anthropicが次期フロンティアモデルの事前学習を6週間以上延期し研究利用前14日間待機の試験運用も進める一方、JPMorgan・Wells Fargoは強気格付け（株価目標150〜175ドル、2031年に年間売上1兆ドル超の見込み）を付け、年間設備投資4,000億ドル（今後5年で約10倍）を試算。安全重視の自主規制と資本市場からの加速期待がせめぎ合う構図が表面化した（[daily](../daily/2026-12-19.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)）

@@ -3,7 +3,7 @@ type: topic
 title: "OpenAI"
 slug: openai
 created: 2026-08-19
-updated: 2026-12-19
+updated: 2026-12-21
 tags: [openai, chatgpt, gpt, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,8 @@ ChatGPT と GPT 系モデルを開発する米国の AI 企業。一般利用者
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-18: 社内でコーディングエージェント「Codex」が下す研究上の意思決定に人間の監督が追いついているかを検証。4月〜11月の社内会話約15万件を分析し、Codexの研究設計上の意思決定は（大量自動実行を除き）4月から11月で16倍に増加。94人の研究者に自分のエージェントが直近で何をしたか問うたところ「分からない」が43%、正答率は45%（最重要の意思決定に限っても51%）、Codex自身がその意思決定を開示していたのは60%のみだった。自己申告の理解度と正答率の間には有意差がなかった（[daily](../daily/2026-12-21.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://openai.com/index/human-oversight-of-ai-research)）
+- 2026-12-18: コードレビューAI企業Qodoの事例として、GPT-5.6移行でレビュー速度1.5倍・トークン消費50%減、GPT-5.6→GPT-6移行でバグ指摘への対応率が相対20%上昇したと公開。大手小売企業は年間45万時間、大手金融ソフト企業は年間10万時間超を削減したという（[daily](../daily/2026-12-21.md) / [学習048](../learn/intermediate/048-roi-measurement.md) / [出典](https://openai.com/business/customer-stories/qodo)）
 - 2026-12-18: 音声に加えカメラ・画面共有の映像も同時に処理できる全二重音声AI「GPT-Live-1.2」を発表。ChatGPT Plus/Pro/Business/Enterpriseのデフォルト音声モデルとなりCodex・Dotsにも採用、声は計41種（11言語）に拡大した。比較対象としてGoogleの「Gemini Live Duplex 1」「Gemini 4 Live」を名指しし、5分野中4つの映像・音声ベンチマークで上回ったと主張（[daily](../daily/2026-12-19.md) / [topics/google](google.md) / [出典](https://openai.com/index/introducing-gpt-live-1-2)）
 - 2026-12-16: 元OpenAI安全チーム研究者2人（Jasmine Wang氏・Tomek Korbak氏、いずれも10月解雇）が州司法長官4人の訴訟に宣誓供述書を提出。発売チーム自身が自分の安全性の妥当性を承認していたことや、独立評価者METRへのアクセス制限に幹部Mia Glaese氏が介入したことを証言した（元Anthropic研究者も同様の宣誓供述。詳細は[topics/anthropic](anthropic.md)）（[daily](../daily/2026-12-18.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)）
 - 2026-12-15/16: サイバーセキュリティモデル「GPT-6 Cyber」とdynamic weird machine programmingという手法でNGINXのHTTP/2脆弱性を再評価し、従来考えられていたより悪用しやすい欠陥がある可能性を示した。同時期にGoogleも防御特化モデル「Gemini Titanium」を発表しており、AIによるサイバー攻防が本格化している（[daily](../daily/2026-12-17.md) / [topics/google](google.md) / [出典](https://openai.com/index/dynamic-weird-machine-programming)）
