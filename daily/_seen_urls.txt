@@ -1130,3 +1130,15 @@ https://openai.com/business/customer-stories/qodo
 https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html
 https://github.com/sickn33/agentic-awesome-skills
 https://github.com/HiveForensics-AI/knolo-core
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+https://www.itmedia.co.jp/news/article/2612/21/2000004217/
+https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+https://www.anthropic.com/research/aligning-claude
+https://www.anthropic.com/news/updating-claudes-constitution
+https://www.itmedia.co.jp/news/article/2612/21/2000004214/
+https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html
+https://www.itmedia.co.jp/news/article/2612/21/2000003799/
+https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
+https://github.com/NVIDIA/garak
+https://github.com/MengTo/Skills

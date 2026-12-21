@@ -3,7 +3,7 @@ type: topic
 title: "JetBrains（ジェットブレインズ）"
 slug: jetbrains
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-22
 tags: [jetbrains, agent, tool-use]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ IntelliJ IDEAなど開発者向けIDEで知られるソフトウェア企業。�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-21: 既存IDE製品群の後継となる新製品「JetBrains Focus」を発表。基本構成は無料で、AIエージェントで開発フローを構築する「JetBrains Air」とバージョン管理機能を組み込んだコードエディターを含み、高度機能はプラグインで提供。あらゆるプログラミング言語に対応し既存プロジェクト・プラグイン・ライセンスとの完全互換を維持。開発中の「IDE CLI」はコード解析結果を任意のAIエージェントに正確に渡せる仕組みで、2027年初頭からアーリーアクセス開始（[daily](../daily/2026-12-22.md) / [出典](https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html)）
 - 2026-12-13（週次整理・新規作成）: 2026-08-19（Cavemanスキルの実測検証）・08-31（Junie Local提供開始）・10-21（インフォスティーラー「Aoki」の標的として言及）・10-28（ThinkRail公開）・12-10（トークン消費量と生産性の相関調査）と約4カ月にわたり繰り返し言及されており、AIコーディング分野の実務的な実測データの発信元として一般化できるため新規トピックとして作成（[daily](../daily/2026-12-10.md)）
 
 ## 関連

@@ -3,7 +3,7 @@ type: topic
 title: "Muse（ミューズ）"
 slug: muse
 created: 2026-09-27
-updated: 2026-12-17
+updated: 2026-12-22
 tags: [meta, agent, multimodal]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ Metaが2026年9月に米国限定で提供を始めたパーソナルAIエージ
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-18: 新機能「Interests Connector」を追加。Museとの会話から抽出した興味・関心（センシティブ情報は対象外）を同じMetaアカウントのInstagram・Facebookのプロフィールと共有し、広告のパーソナライズへの活用は早ければ2027年3月31日から。既存ユーザーはオプトインだが他サービスのプロフィール登録済みの新規ユーザーは初期設定で有効、無効化しても取得済み情報の利用は止まらない可能性がある。提供開始時の「広告システムと共有しない」方針からの転換（[daily](../daily/2026-12-22.md) / [topics/meta](meta.md) / [出典](https://www.itmedia.co.jp/news/article/2612/21/2000004214/)）
 - 2026-12-15: WhatsApp最大市場のインドへMuseを投入（米国デビューから3カ月超、iOS先行）。Zomato・Swiggy（フード）・Blinkit・BigBasket（食料品）・MakeMyTrip・BookMyShow（旅行）・Practo・cult.fit（健康）等の現地サービスと連携し、UPI決済にも対応。料金はPowerプラン月1,599ルピー・Maximumプラン月8,999ルピー（基本は無料）。直前にWhatsAppから締め出されていた競合エージェント「Instinct」は英当局の命令を受けており、詳細は[topics/meta](meta.md)（[daily](../daily/2026-12-17.md) / [出典](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)）
 - 2026-11-26: Amazonが約2カ月ブロックしていたMuseによる購入について、両社が直接連携を認める方向で交渉中と報道（Fortune）。検索結果の表示方法と広告の扱いが論点（[daily](../daily/2026-11-26.md) / [topics/amazon](amazon.md) / [出典](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/)）
 - 2026-11-20: Museのメール送受信代行機能で使う専用メールアドレスを、無料ユーザーを含む全ユーザーが取得できるように拡大（[daily](../daily/2026-11-22.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/20/2000003372/)）
