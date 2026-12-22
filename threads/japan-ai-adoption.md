@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-19
+updated: 2026-12-23
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -31,6 +31,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-22: Andotが8月4日〜9月11日、インターネットと自治体の閉域網LGWANの両方につながる仮想Windows環境を用意し、全国12自治体の業務でClaudeを検証。議事録の一括収集・要約、オフライン会議ツールの開発、ハザード3Dマップ作成、廃止システムの機能再現、庁内サイトのリンク切れ点検、地域防災計画の担当部署整理、複数AIサービスのログ分析による高リスク抽出など9業務を実施し、安定性・運用コスト・入力してよいデータの範囲・AI回答の人手確認の必要性が共通の課題として挙がった（[daily](../daily/2026-12-23.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html)）
 - 2026-12-18: 経済産業省「FRONTiaプロジェクト」の初成果として、Noetraが大規模言語モデル2種（1,100億パラメータの「Noetra-110B」、MoE構成2,260億パラメータの「Noetra-226B-A20B」）を発表。後者はベンチマーク総合スコアで同サイズ帯のOpenAI「gpt-oss-120b」・Alibaba「Qwen3-235B-A22B-Thinking-2507」を上回ったと主張し、国内法人・団体向けに非商用限定・申請制で無償提供する（10/6既報の始動から約2カ月、出資はソニーグループ・ソフトバンク・NEC・本田技研工業など）（[daily](../daily/2026-12-19.md) / [topics/noetra](../topics/noetra.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/)）
 - 2026-12-16（続報）: NECの「AI-Workforce Intelligence Operations Center（AIOC）」が、拡大を続ける「AI社員」（237体、12/14既報）の運用を人間主導で統括。営業向けサマリーレポートの作成時間は約40時間から約30分に短縮された一方、AI社員の増加で個々の成果・品質・コストを人手で逐一確認するのは非現実的になり、ダッシュボードでの一括監視・緊急停止・配属前承認という3つの役割に人間の関与を絞り込んだ（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html)）
 - 2026-12-15: Sakana AIが、自社モデル「Sakana Fugu」に最適化したOSSコーディングエージェント「Sakana Code」を発表。コアエンジン・CLIはApache 2.0ライセンスでGitHub公開、初期提供はmacOS向けアプリとmacOS／Linux向けCLI。2027年1月31日まで先着5,000アカウントに10ドル分のクレジットを無料提供する（[daily](../daily/2026-12-16.md) / [topics/sakana-ai](../topics/sakana-ai.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/)）

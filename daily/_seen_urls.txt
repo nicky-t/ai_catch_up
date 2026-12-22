@@ -1142,3 +1142,15 @@ https://www.itmedia.co.jp/news/article/2612/21/2000003799/
 https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
 https://github.com/NVIDIA/garak
 https://github.com/MengTo/Skills
+https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
+https://www.itmedia.co.jp/news/article/2612/22/2000004273/
+https://www.itmedia.co.jp/news/article/2612/22/2000004269/
+https://www.itmedia.co.jp/news/article/2612/22/2000004000/
+https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html
+https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html
+https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/
+https://github.com/kalil0321/reverse-api-engineer
+https://github.com/NVIDIA/NOCA

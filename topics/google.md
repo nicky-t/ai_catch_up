@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-22
+updated: 2026-12-23
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,7 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-22: DeepMindが、AIエージェントの行動を実行前に許可(Allow)・確認(Ask)・拒否(Deny)で判定する「リアルタイムセキュリティ監視」を発表。判断の大部分をルールベースのコードで行いAIは必要な場面だけに限定するハイブリッド方式で、セッション内のファイル・データの出所を追跡し複数ステップにわたる攻撃も検出する。外部攻撃フレームワークでの直接攻撃ではAI単体の監視より成功率が約4分の1に、Gray Swan AIの評価ではプロンプトインジェクションの成功がほぼ3分の1に、自動レッドチーミングでは半分に減り、社内の実運用ワークフローでは約99%のアクションが中断なく通過したという（[daily](../daily/2026-12-23.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)）
 - 2026-12-21: AI検索の普及で「クリック数が大きく減っている」ことを前提にCloud CDNでのクローラー向け軽量ページ配信を提案していたGoogle Cloudのブログ記事を削除。検索チームの公式見解と一致しないとして「編集上の誤り」と説明し謝罪した。これまでAI回答がWebトラフィックを減らしているとする外部研究に異議を唱えてきた経緯があり、自社サービスの売り込みの中で検索チームの公式説明と異なる前提を使ってしまった形（[daily](../daily/2026-12-22.md) / [出典](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)）
 - 2026-12-20: Google DeepMindでAI安全性研究を率いていた研究者が退社したと報じられた。AIの高度化に安全性研究・推論過程の監視が追いついていないとして業界全体に開発ペースの減速を訴え、退社後は評価機関METRに参加する（[daily](../daily/2026-12-21.md) / [topics/metr](metr.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/20/2000004210/)）
 - 2026-12-19: 処理速度とコスト効率に振った新モデル「Gemini Helium」を発表し、無料ユーザーも含め世界で順次展開を開始。Artificial Analysisの指数で思考レベルxhigh時55ポイント（同クラス首位）、標準のhigh設定でも前モデルHydrogenと同じ50ポイントを保ちつつ出力トークンを40%以上削減。間接的プロンプトインジェクションの攻撃成功率はHydrogenの3.7%から1.3%に低下。料金はHydrogenと同じ（入力1.5ドル・出力7.5ドル/百万トークン）。ロボティクス向け拡張「Google Antigravity」との組み合わせでは対話型制御が最大55%高速化・トークン58%減（[daily](../daily/2026-12-20.md) / [出典1](https://www.itmedia.co.jp/news/article/2612/19/2000004199/) / [出典2](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)）

@@ -3,7 +3,7 @@ type: topic
 title: "Meta（メタ）"
 slug: meta
 created: 2026-09-03
-updated: 2026-12-22
+updated: 2026-12-23
 tags: [meta, speech, agent]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ Facebook・Instagram・WhatsAppなどを運営する米国のテクノロジー�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-21: 自分のMuseを家族・友人・同僚のMuseとつなぎ日程調整・共同プロジェクトの進行・フォローアップを任せられる「Muse Network」を発表。接続相手はFacebookの友達かInstagramの相互フォロー相手に限られ双方の承認が必要で、相手ごとに共有範囲を設定できる。Muse同士は利用者ごとの暗号化チャンネルで直接やり取りし、接続ページで会話全体をリアルタイムに確認・指示できる。会話ごとに実行環境を隔離し送信権限を与えないなどプロンプトインジェクション対策も組み込んだ（ITmedia報道）。12/18既報の広告活用方針との関係は今回の発表では言及されていない（[daily](../daily/2026-12-23.md) / [topics/muse](muse.md) / [出典1](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) / [出典2](https://www.itmedia.co.jp/news/article/2612/22/2000004273/)）
 - 2026-12-18: パーソナルAIエージェント「Muse」に新機能「Interests Connector」を追加すると発表。Museとの会話から抽出した興味・関心（センシティブ情報は対象外）を同じMetaアカウントのInstagram・Facebookのプロフィールと共有する仕組みで、広告のパーソナライズへの活用は早ければ2027年3月31日から。既存ユーザーはオプトインだが他サービスのプロフィール登録済みの新規ユーザーは初期設定で有効、無効化しても取得済み情報の利用は止まらない可能性がある。提供開始時の「広告システムと共有しない」方針からの転換（[daily](../daily/2026-12-22.md) / [topics/muse](muse.md) / [出典](https://www.itmedia.co.jp/news/article/2612/21/2000004214/)）
 - 2026-12-16: 動画生成モデル「Muse Video 2」と画像生成「Muse Image 2」を公開。セリフ・効果音を同期させた4〜30秒の動画を生成でき、対話形式でシーンをつなげ人物の見た目・照明・動きを保ったまま長尺動画（作例に9分超も）を作れる。料金は動画1秒0.08ドル・画像1枚0.01ドル、即日iOS・Android・Web・APIで利用可能（日本への提供時期は不明）。著名人・現役政治家・有名キャラクターの生成はAPIで制限される（[daily](../daily/2026-12-18.md) / [topics/muse](muse.md) / [出典](https://www.itmedia.co.jp/news/article/2612/17/2000004107/)）
 - 2026-12-15: 英競争市場庁（CMA）が、独占禁止調査継続中としてWhatsApp上で競合のAIエージェント「Instinct」等を再び使えるようにするよう命令。MetaはWhatsApp Business APIを汎用チャットボットに使うことを禁じており、Instinctはこれを理由に締め出されていた。ほぼ同時に、Metaは自社エージェント「Muse」をWhatsApp最大市場インドへ投入（iOS先行）、Zomato・Swiggy・MakeMyTrip等と連携。詳細は[topics/muse](muse.md)（[daily](../daily/2026-12-17.md) / [出典](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)）

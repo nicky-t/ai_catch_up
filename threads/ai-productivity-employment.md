@@ -3,7 +3,7 @@ type: thread
 title: "AIの生産性・雇用への影響（ai-productivity-employment）"
 slug: ai-productivity-employment
 created: 2026-10-18
-updated: 2026-12-19
+updated: 2026-12-23
 tags: [productivity, hr, survey]
 status: active
 related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
@@ -27,6 +27,8 @@ related: [topics/anthropic.md, topics/microsoft.md, topics/apple.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-22（続報）: IDCが12月16日のウェビナーで発表した調査によると、過去12カ月にエージェンティックAIへの支出を見積もった組織の72%が予算を超過し、26%は25%以上超過。世界平均の年間支出は1組織あたり約260万ドルで、入出力データ処理・レッドチーミング・ガードレール/フィルター・人によるエスカレーション対応・運用人材の確保と育成の5つが予算に含め忘れられがちと指摘。12/11既報の別のIDC調査（AI全般のコスト超過61%）から対象を絞ってもなお高い超過率が示された形（[daily](../daily/2026-12-23.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html)）
+- 2026-12-22: 英ロンドン市場向け保険・再保険プラットフォーム「Broker WorkBench」を運営するMarshが、コード生成・進捗可視化・仕様書作成・変更検証を役割分担するAIエージェント群を導入し、当初計画より約1年前倒しで本番稼働。開発チーム費用は約60%削減され、要件整理・テスト専任者を抱えていた従来体制から規模が半分になり製品責任者と少数のエンジニアが現場担当者と直接やり取りする体制に変わった（[daily](../daily/2026-12-23.md) / [出典](https://www.itmedia.co.jp/news/article/2612/22/2000004000/)）
 - 2026-12-18: Anthropicが、Claude Opus 4.6/4.7/4.8とClaude Fable 5にEVE Online内の市場取引を代行させる「Project EVE」の結果を公開。いずれも利益は出たが、6カ月規模の試算では最も収益性の高いモデルと低いモデルの利益差が約3倍に拡大し、急な価格変動に戦略を追随させられず損失を出す場面もあった。同じ指示・市場でもモデル次第で収益性に大きな差が出ることが示された（[daily](../daily/2026-12-19.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html)）
 - 2026-12-17: Anthropicが自社API経由の100件超のツール呼び出しを分析し、エージェント導入遅延の主因は「構築の難しさ」ではなくインフラ未整備にあると指摘（ある企業ではエンジニア15人中14人が着手時点でインフラ未整備と回答、データアクセス確保に約5カ月・本番MCPサーバー構築に約2カ月の例）。同日、国内TechTouch社の調査（従業員1,000人以上の企業に勤める309人対象）では、AI活用に伴う総作業時間が増えたと答えた割合が37.3%に上り、要因は「出力の正誤確認」（48.5%）や「コピペ・再入力」（52.1%）など"AIを使うこと自体の作業"の積み上がりだった（[daily](../daily/2026-12-18.md) / [topics/anthropic](../topics/anthropic.md) / [出典1](https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html) / [出典2](https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html)）
 - 2026-12-16: 研究機関The General Intelligence Company of New Yorkが、Claude Opus 5.5による自律AIエージェント7体に実在の銀行口座・法人カード・広告出稿権限を与え、12日間かけて実在の顧客向けビジネスを立ち上げさせる実験を実施。推論コスト込みで1社平均4,807ドル（約77万円）を支出し全7社が赤字、黒字化できたのは年間プランが1件ずつ売れた2社の計96ドルの売上のみ。ツール呼び出しの55%が営業・マーケティングに費やされ、人間への助言依頼も104回に上った（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/news/article/2612/16/2000003915/)）
