@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-23
+updated: 2026-12-24
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -31,6 +31,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-23: Meta日本法人Facebook Japanが、個人向けAIエージェント「Muse」の日本提供開始から約2カ月の状況を説明。freee・HIS・一休.com・NEWT・アソビュー！・STORES・TimeTreeの7社と新たに連携しB2B展開に注力する方針を示した。利用用途の上位3つはクリエイティビティー・ショッピング・個人の生産性向上で、利用者数はMetaが手がけた中で最速ペースで伸びているという（[daily](../daily/2026-12-24.md) / [topics/muse](../topics/muse.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/)）
 - 2026-12-22: Andotが8月4日〜9月11日、インターネットと自治体の閉域網LGWANの両方につながる仮想Windows環境を用意し、全国12自治体の業務でClaudeを検証。議事録の一括収集・要約、オフライン会議ツールの開発、ハザード3Dマップ作成、廃止システムの機能再現、庁内サイトのリンク切れ点検、地域防災計画の担当部署整理、複数AIサービスのログ分析による高リスク抽出など9業務を実施し、安定性・運用コスト・入力してよいデータの範囲・AI回答の人手確認の必要性が共通の課題として挙がった（[daily](../daily/2026-12-23.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html)）
 - 2026-12-18: 経済産業省「FRONTiaプロジェクト」の初成果として、Noetraが大規模言語モデル2種（1,100億パラメータの「Noetra-110B」、MoE構成2,260億パラメータの「Noetra-226B-A20B」）を発表。後者はベンチマーク総合スコアで同サイズ帯のOpenAI「gpt-oss-120b」・Alibaba「Qwen3-235B-A22B-Thinking-2507」を上回ったと主張し、国内法人・団体向けに非商用限定・申請制で無償提供する（10/6既報の始動から約2カ月、出資はソニーグループ・ソフトバンク・NEC・本田技研工業など）（[daily](../daily/2026-12-19.md) / [topics/noetra](../topics/noetra.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/)）
 - 2026-12-16（続報）: NECの「AI-Workforce Intelligence Operations Center（AIOC）」が、拡大を続ける「AI社員」（237体、12/14既報）の運用を人間主導で統括。営業向けサマリーレポートの作成時間は約40時間から約30分に短縮された一方、AI社員の増加で個々の成果・品質・コストを人手で逐一確認するのは非現実的になり、ダッシュボードでの一括監視・緊急停止・配属前承認という3つの役割に人間の関与を絞り込んだ（[daily](../daily/2026-12-17.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html)）

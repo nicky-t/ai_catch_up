@@ -3,7 +3,7 @@ type: topic
 title: "Cloudflare（クラウドフレア）"
 slug: cloudflare
 created: 2026-10-04
-updated: 2026-12-13
+updated: 2026-12-24
 tags: [cloudflare, agent, cost]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ Webサイトの高速化・保護（CDN・セキュリティ）を主力とす�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-23: インシデント対応チーム「REACT」への依頼件数が12月1日以降3,000%増加したと公表。攻撃者が自律的に手法を切り替えたり大量の認証情報リストを試行したりする「エージェント型攻撃フレームワーク（AOF）」の利用拡大が背景で、国家主体を含む攻撃者が政府システムを狙う例もあるという。AI駆動の攻撃は本番環境より監視・パッチ適用が手薄なステージング・開発・テスト環境を優先的に狙う傾向があるとし、ドメイン・サブドメイン・APIエンドポイントの棚卸しを呼びかけた（[daily](../daily/2026-12-24.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)）
 - 2026-12-13（今日の現場ネタ・続報）: 公式Skill「security-audit-skill」が約3カ月ぶりにGitHub Trendingで再急上昇（本日+1,418スター、10/24既報時点は+2,706スター）（[daily](../daily/2026-12-13.md)）
 - 2026-12-05: 全製品・社内インフラの耐量子暗号（PQC）への完全移行を、従来計画より2年早い2027年末までに完了すると発表。前日の米NSA・CISA・ONCD共同声明と、同日のOpenAI・Anthropic・Google等8社の共同声明（12/4既報）を理由に挙げる。2026年末に主要システム・2027年Q1にPQC証明書「MTC」発行体制・Q2にPQC対応・2027年末に全体完了という段取りで、現在ブラウザからの接続の73%がPQCで保護されているという（[daily](../daily/2026-12-05.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/)）
 - 2026-11-16: AIエージェント専用の軽量ヘッドレスブラウザ「Kitesurf」（2026年8月発表）をApache 2.0でオープンソース公開。タブ・拡張機能など人間向け機能を省き、Chromiumを使わずRust（WebAssembly）で実装。Cloudflare Workers上またはローカルのWranglerで動作し、Chrome DevTools Protocolに対応。CPU・メモリ消費はChromium比で約3〜7倍効率的という（[daily](../daily/2026-11-16.md) / [出典](https://www.publickey1.jp/blog/26/cloudflareaikitesurf.html)）

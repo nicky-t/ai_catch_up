@@ -3,7 +3,7 @@ type: topic
 title: "Muse（ミューズ）"
 slug: muse
 created: 2026-09-27
-updated: 2026-12-23
+updated: 2026-12-24
 tags: [meta, agent, multimodal]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ Metaが2026年9月に米国限定で提供を始めたパーソナルAIエージ
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-23: 日本でfreee・HIS・一休.com・NEWT・アソビュー！・STORES・TimeTreeの7社と新たに連携すると発表（既存はメルカリ・マネーフォワード ME・チケットぴあ）。代表の味澤将宏氏はfreeeとの提携を例にB2B展開への注力を表明。同日の説明会では日本での利用用途の上位3つがクリエイティビティー・ショッピング・個人の生産性向上と紹介され、利用者数はMetaが手がけた中で最速ペースで伸びApp Store無料アプリランキングでほぼ首位を維持しているという（[daily](../daily/2026-12-24.md) / [topics/meta](meta.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典1](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/) / [出典2](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/)）
 - 2026-12-21: 自分のMuseを家族・友人・同僚のMuseとつなぎ日程調整・共同プロジェクトの進行・フォローアップを任せられる新機能「Muse Network」を発表。接続相手はFacebookの友達かInstagramの相互フォロー相手に限られ双方の承認が必要で、相手ごとに共有範囲を設定できる。通信は利用者ごとの暗号化チャンネルで直接結び、接続ページで会話全体をリアルタイムに確認・指示できる。会話ごとに実行環境を隔離し送信権限を与えないなどプロンプトインジェクション対策も組み込んだ（ITmedia報道）。既存機能「スペース」も相手と共有でき、WhatsApp対応も予定（[daily](../daily/2026-12-23.md) / [topics/meta](meta.md) / [出典1](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) / [出典2](https://www.itmedia.co.jp/news/article/2612/22/2000004273/)）
 - 2026-12-18: 新機能「Interests Connector」を追加。Museとの会話から抽出した興味・関心（センシティブ情報は対象外）を同じMetaアカウントのInstagram・Facebookのプロフィールと共有し、広告のパーソナライズへの活用は早ければ2027年3月31日から。既存ユーザーはオプトインだが他サービスのプロフィール登録済みの新規ユーザーは初期設定で有効、無効化しても取得済み情報の利用は止まらない可能性がある。提供開始時の「広告システムと共有しない」方針からの転換（[daily](../daily/2026-12-22.md) / [topics/meta](meta.md) / [出典](https://www.itmedia.co.jp/news/article/2612/21/2000004214/)）
 - 2026-12-15: WhatsApp最大市場のインドへMuseを投入（米国デビューから3カ月超、iOS先行）。Zomato・Swiggy（フード）・Blinkit・BigBasket（食料品）・MakeMyTrip・BookMyShow（旅行）・Practo・cult.fit（健康）等の現地サービスと連携し、UPI決済にも対応。料金はPowerプラン月1,599ルピー・Maximumプラン月8,999ルピー（基本は無料）。直前にWhatsAppから締め出されていた競合エージェント「Instinct」は英当局の命令を受けており、詳細は[topics/meta](meta.md)（[daily](../daily/2026-12-17.md) / [出典](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)）
