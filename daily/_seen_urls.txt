@@ -1166,3 +1166,11 @@ https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/
 https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/
 https://github.com/google/skills
 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+https://www.itmedia.co.jp/news/article/2612/24/2000004364/
+https://openai.com/index/surprising-agent-behavior-in-eim1
+https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/
+https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/
+https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/
+https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+https://github.com/pingdotgg/t3code
+https://github.com/earendil-works/pi
