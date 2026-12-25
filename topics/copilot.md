@@ -29,6 +29,7 @@ MicrosoftとGitHubが提供するAIアシスタント群の総称。GitHub Copil
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-26: 九州電力が、ユーザーがCopilotエージェントを作成できる「Copilot Agent Builder」を全社展開（Microsoft 365利用者約1万6000人）。開始から約1カ月半で約2000個のエージェントが作成された一方、エージェント共有時に知識源SharePointサイトへのアクセス権限まで拡大してしまうリスクが判明。AvePoint Cloud Governance／Policiesの導入でTeams・SharePointの申請一本化・権限の定期レビュー・設定変更の自動検知/復元を仕組み化し、管理者の月間作業時間は80時間→20時間、利用開始までの期間は最大11日→即時に短縮（[daily](../daily/2026-12-26.md) / [出典](https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/)）
 - 2026-12-20（週次整理・要追記対応）: 導入事例としてAT&Tを確認。プリンシパル・ソフトウェア・エンジニアのハリ・ポクレル氏が、Copilot Fusion Standardがタスクに合ったモデルを自動で選ぶことで全社的なトークン効率が高まったとコメント。コスト削減率・開発速度などの数値はAT&T固有の成果として示されていない（[出典](https://www.sbbit.jp/article/cont1/187891)、取得日2026-12-20）
 - 2026-11-22（週次整理・要追記対応）: GitHub公式ドキュメントで「Copilot Fusion」のCascade・Critique方式の判定ロジックを確認。Cascadeは効率的なモデルの下書きを判定役モデルが検査し承認かエスカレーションを判断、Critiqueは複数モデルが下書きを独立・並列に批評しフィードバックを集約して元のモデルが修正する。具体的な導入企業名は文書に記載なし（[出典](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)、取得日2026-11-22）
 - 2026-11-05: GitHub Universe 2026で「Copilot Dreaming」をパブリックプレビュー公開。コードや環境の変化で陳腐化する「AIへの指示」とCopilot Memoryが保持するリポジトリ固有ルールを、対話・PRレビューの分析結果に基づきバックグラウンドで自動整理・更新する。基調講演ではJavaアプリをSvelte/JavaScriptに書き直した例で、指示ファイルを新言語向けに書き換えるPRを自動提案した様子を紹介（[daily](../daily/2026-11-05.md) / [出典](https://www.publickey1.jp/blog/26/github_copilot_dreaminggithub_universe_2026.html)）

@@ -1174,3 +1174,11 @@ https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/
 https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
 https://github.com/pingdotgg/t3code
 https://github.com/earendil-works/pi
+https://www.itmedia.co.jp/news/article/2612/25/2000004400/
+https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/
+https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/
+https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html
+https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html
+https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/
+https://github.com/pydantic/monty
+https://github.com/Thysrael/Horizon

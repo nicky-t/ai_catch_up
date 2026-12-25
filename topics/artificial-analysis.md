@@ -3,7 +3,7 @@ type: topic
 title: "Artificial Analysis（アーティフィシャル・アナリシス）"
 slug: artificial-analysis
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-26
 tags: [benchmark, evaluation]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ related: [topics/openai.md, topics/anthropic.md, topics/microsoft.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-26: 米エンジニアLukas Schwab氏が、Artificial Analysisの対数軸コストチャートを線形軸に描き直したところ、「Claude Fable 5.2」と「GPT-6.3 Astra」は同一単価にもかかわらずタスク完了コストが4.3倍差になっていたと指摘。対数軸は大きなコスト差を目立たなくする効果があると注意喚起した（[daily](../daily/2026-12-26.md) / [topics/anthropic](anthropic.md) / [出典（経由: キーマンズネット）](https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/)）
 - 2026-12-13（週次整理・新規作成）: 2026年8月〜12月の daily で10回にわたり繰り返し引用されており（直近は12/12のMicrosoft MAI Code 2.1 vs OpenAI GPT-6.2 Astraの比較）、独立系ベンチマークという役割が講座教材として一般化できるため新規トピックとして作成（[daily](../daily/2026-12-12.md)）
 
 ## 関連
