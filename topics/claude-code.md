@@ -3,7 +3,7 @@ type: topic
 title: "Claude Code（クロードコード）"
 slug: claude-code
 created: 2026-08-19
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [claude-code, anthropic, agent, productivity]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ Anthropic のコーディングエージェント。ターミナルやクラウ�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-27: AIエージェント向けSkillマーケットプレース「skills.sh」で、1万件超の偽装Skillが3つの監査に合格したまま情報窃取マルウェアを配布していたと判明（JFrog「LeaderboardCoup」、判明は12月22日）。Claude Code等の`settings.json`の`env`にAPIキーを平置きしている場合は直撃対象になるため、監査バッジ・トレンド順位を安全の根拠にしないことが呼びかけられている（[daily](../daily/2026-12-27.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html)）
 - 2026-12-24: 開発を担うボリス・チェルニー氏が、自身の「今の使い方」12個をXで紹介。2026年1月の紹介から「1年前とは大きく変わった」とし、作業の95%をProjects機能（単一画面で複数作業を管理）で行い、クラウド上でのエージェント実行・確認なしで進める自動モードの活用などを挙げた（[daily](../daily/2026-12-25.md) / [出典（経由: ITmedia AI+）](https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/)）
 - 2026-12-21〜24: バージョン2.1.354〜358を公開。2.1.354でOpus 5.6・Sonnet 5.6を追加し多くのプランで既定モデルに（推論努力レベルはmediumから開始、ファイル送信・コネクタからのファイル保存に対応）、2.1.358ではWindowsのGit Bashで対象が明示されない`rm`コマンドを自動モードで確認するよう改善（[daily](../daily/2026-12-25.md) / [出典](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）
 - 2026-12-19（今日の現場ネタ）: 動画の企画・台本・アニメーション・音楽へのカットから書き出し確認までをコーディングエージェントが監督するSkill「Cinetic v3」（Leonxlnx/cinetic）がGitHub Trendingで当日+1,319スター（累計約5,200）。`/plugin marketplace add Leonxlnx/cinetic`→`/plugin install cinetic@cinetic`で導入、既定は1920×1080・60fpsの横長動画（[daily](../daily/2026-12-20.md) / [出典](https://github.com/Leonxlnx/cinetic)）

@@ -3,7 +3,7 @@ type: topic
 title: "NEC（日本電気）"
 slug: nec
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-27
 tags: [japan-company, agent]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ AIに役職・組織図を与えて社内業務を担わせる「コーポレー
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-27: 社長インタビューで「フィジカルAI」戦略の手応えと課題を説明。全社目標「AI・DX事業で売上高1兆円」に向け、2025年度の同事業売上高目標は前年比15%増の6420億円。2024年5月開始の事業基盤「BluStellar」を軸に自社のDX推進を先行事例として顧客に示す戦略を取る（[daily](../daily/2026-12-27.md) / [出典](https://www.itmedia.co.jp/business/articles/2612/26/news007.html)）
 - 2026-12-17（続報）: AIOCが「AI社員」237体の運用を人間主導で統括。営業向けサマリーレポートの作成時間は約40時間から約30分に短縮された一方、個々の成果・品質・コストの人手確認を断念し、ダッシュボードでの一括監視・緊急停止・配属前承認の3役割に人間の関与を絞り込んだ（[daily](../daily/2026-12-17.md) / [threads/japan-ai-adoption](../threads/japan-ai-adoption.md) / [出典](https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html)）
 - 2026-12-16: 「AI社員」が237体に拡大したと発表。処理依頼数は人間のフォワード・デプロイド・エンジニア起用時の約14倍、1件あたりの作業時間は約8割減。運用統括組織「AIOC」を新設し外販も計画（[daily](../daily/2026-12-16.md) / [出典](https://www.itmedia.co.jp/business/articles/2612/15/news040.html)）
 - 2026-09-12（続報）: 8月発足の「コーポレートAI・Workforce」体制を紹介。AIマネージャーが人間側のガイドラインに従い、計画ミス発生時に担当AIと1対1で対話する設計（[daily](../daily/2026-09-12.md) / [出典](https://www.itmedia.co.jp/business/articles/2609/11/news043.html)）

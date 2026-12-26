@@ -1182,3 +1182,9 @@ https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html
 https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/
 https://github.com/pydantic/monty
 https://github.com/Thysrael/Horizon
+https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html
+https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html
+https://simonwillison.net/2026/Dec/26/sholto-douglas/
+https://www.itmedia.co.jp/business/articles/2612/26/news007.html
+https://github.com/kalil0321/reverse-api-engineer
