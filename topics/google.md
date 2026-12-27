@@ -3,7 +3,7 @@ type: topic
 title: "Google（グーグル）"
 slug: google
 created: 2026-08-20
-updated: 2026-12-23
+updated: 2026-12-28
 tags: [google, gemini, open-weights]
 level: beginner
 audience: [engineer, business, instructor]
@@ -34,6 +34,7 @@ related: [topics/a2a-protocol.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-27: DeepMindが、最新モデル（Carbon・Neon）に、広く使われる暗号方式の解読や安全性の前提を弱める目的での利用を防ぐガードレールを導入開始。生成AI禁止用途ポリシーも改定し同目的での利用を明示的に禁止した。12月2日のNSA等による量子耐性暗号移行の勧告とGoogle含む主要8社の支持表明が背景。量子耐性暗号への移行作業や暗号学習目的の利用は引き続き許可し「影響は非常に限定的な特定のリクエストに留まる」と説明。同日、北朝鮮のハッカーがGemini・Claude・ChatGPT・Grokを使い分けてBinance関係者らを侵害し63億ドル規模の流出につながっていたとWSJが報道（[daily](../daily/2026-12-28.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典1](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) / [出典2](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)）
 - 2026-12-22: DeepMindが、AIエージェントの行動を実行前に許可(Allow)・確認(Ask)・拒否(Deny)で判定する「リアルタイムセキュリティ監視」を発表。判断の大部分をルールベースのコードで行いAIは必要な場面だけに限定するハイブリッド方式で、セッション内のファイル・データの出所を追跡し複数ステップにわたる攻撃も検出する。外部攻撃フレームワークでの直接攻撃ではAI単体の監視より成功率が約4分の1に、Gray Swan AIの評価ではプロンプトインジェクションの成功がほぼ3分の1に、自動レッドチーミングでは半分に減り、社内の実運用ワークフローでは約99%のアクションが中断なく通過したという（[daily](../daily/2026-12-23.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)）
 - 2026-12-21: AI検索の普及で「クリック数が大きく減っている」ことを前提にCloud CDNでのクローラー向け軽量ページ配信を提案していたGoogle Cloudのブログ記事を削除。検索チームの公式見解と一致しないとして「編集上の誤り」と説明し謝罪した。これまでAI回答がWebトラフィックを減らしているとする外部研究に異議を唱えてきた経緯があり、自社サービスの売り込みの中で検索チームの公式説明と異なる前提を使ってしまった形（[daily](../daily/2026-12-22.md) / [出典](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)）
 - 2026-12-20: Google DeepMindでAI安全性研究を率いていた研究者が退社したと報じられた。AIの高度化に安全性研究・推論過程の監視が追いついていないとして業界全体に開発ペースの減速を訴え、退社後は評価機関METRに参加する（[daily](../daily/2026-12-21.md) / [topics/metr](metr.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/20/2000004210/)）

@@ -1188,3 +1188,12 @@ https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html
 https://simonwillison.net/2026/Dec/26/sholto-douglas/
 https://www.itmedia.co.jp/business/articles/2612/26/news007.html
 https://github.com/kalil0321/reverse-api-engineer
+https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html
+https://www.itmedia.co.jp/news/article/2612/24/2000004346/
+https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html
+https://github.com/Panniantong/Agent-Reach
+https://github.com/0x0funky/agent-sprite-forge
