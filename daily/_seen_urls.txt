@@ -1197,3 +1197,13 @@ https://www.itmedia.co.jp/news/article/2612/24/2000004346/
 https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html
 https://github.com/Panniantong/Agent-Reach
 https://github.com/0x0funky/agent-sprite-forge
+https://claude.com/blog/claude-3d-builds
+https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html
+https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/
+https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/
+https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/
+https://www.itmedia.co.jp/business/articles/2612/28/news026.html
+https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/
+https://fastapi.tiangolo.com/tutorial/mcp/
+https://github.com/sergebulaev/linkedin-skills

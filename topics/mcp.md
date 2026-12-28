@@ -3,7 +3,7 @@ type: topic
 title: "MCP（Model Context Protocol）"
 slug: mcp
 created: 2026-08-23
-updated: 2026-12-25
+updated: 2026-12-29
 tags: [mcp, agent, tool-use, guardrails]
 level: beginner
 audience: [engineer, business, instructor]
@@ -33,6 +33,7 @@ AI アシスタントが外部のデータ源・ツール・業務システム�
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-29: Claude EnterpriseでMCPサーバー経由のSkill配布「Skills over MCP」が2027年1月21日にTeamプランを含めて初期ONになる予定（[daily](../daily/2026-12-29.md) / [topics/anthropic](anthropic.md) / [出典](https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/)）。FastAPIも`@mcp.tool`でAPIをMCPツールとして公開できる正式サポートを追加（HN 165pt）。ふるさと納税サービス「あとふる」運営元の電算もMCP対応し、レシート確認・追加支払額の試算を会話で行えるようにした（[出典](https://fastapi.tiangolo.com/tutorial/mcp/) / [出典](https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/)）
 - 2026-12-24: 人気ToDoアプリ「Things」（Cultured Code）がMCP対応をパブリックベータで開始。ローカル版（Mac上、データへのフルアクセス）とクラウド版（外出先から作成・編集、読み取りは不可）の2種のMCPサーバーを用意し、ClaudeやChatGPTなどから自然な指示でToDo作成・プロジェクト整理・予定管理ができるようになった（[daily](../daily/2026-12-25.md) / [出典](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)）
 - 2026-12-11: Anthropic・OpenAI・Oktaなどが、AIエージェントのアクセスを認可するオープン規格「Workload Authorization Grant（WAG）」を策定。OAuthを基盤にエージェントごとに短命なクライアント認証情報を発行し、共有APIキーの使い回しによる権限過剰付与を防ぐ。IETFドラフトとして提案され、MCPサーバーの対応も進んでいる（[daily](../daily/2026-12-11.md) / [topics/anthropic](anthropic.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html)）
 - 2026-12-09: OpenAI・Microsoft・NVIDIA・Notionの4社が、複数のAIツール間でユーザー自身のコンテキスト（習慣・好み・信頼する情報源等）を共有できる仕組み「Interoperable Context」の構築を公開書簡で発表。MCP・AGENTS.md・Agent Skills・Agent Pluginsを基盤にする想定で、発表時点でAnthropic・Google・Metaの名前はない（[daily](../daily/2026-12-09.md) / [topics/openai](openai.md) / [出典](https://www.itmedia.co.jp/news/article/2612/08/2000003808/)）

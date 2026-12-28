@@ -3,7 +3,7 @@ type: topic
 title: "Meta（メタ）"
 slug: meta
 created: 2026-09-03
-updated: 2026-12-23
+updated: 2026-12-29
 tags: [meta, speech, agent]
 level: beginner
 audience: [engineer, business, instructor]

@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-25
+updated: 2026-12-29
 tags: [adoption, japan-company, case-study]
 status: active
 related: [topics/openai.md]
@@ -34,6 +34,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-29: キリンビールが、専門担当者への依頼待ちだったID-POSデータ分析をBigQuery＋LookerのAI会話分析機能で営業担当者自身が商談中に行える体制へ転換（開発実質約6週間、コスト約4分の1に削減）。ふるさと納税サービス「あとふる」運営元の電算もMCPに対応し会話でのレシート確認・金額試算を実現。元AMD幹部が創業した新興企業「ai&」は国内一貫の「主権AI」インフラ（データセンター10カ所以上、3000億円規模の投資）を志向すると表明した（[daily](../daily/2026-12-29.md) / [出典1](https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/) / [出典2](https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/) / [出典3](https://www.itmedia.co.jp/business/articles/2612/28/news026.html)）
 - 2026-12-25: 九州電力が、ユーザーがCopilotエージェントを作成できる「Copilot Agent Builder」を全社展開（Microsoft 365利用者約1万6000人）。開始から約1カ月半で約2000個のエージェントが作成された一方、共有時にSharePointサイトへのアクセス権限まで拡大するリスクが判明し、AvePoint製ガバナンスツールの導入で管理者の月間作業時間を80時間→20時間、利用開始までの期間を最大11日→即時に短縮。同日、Hitachi Vantara Exchange Japan 2026のパネルでAIST Solutions・みずほFG・Hitachi Vantaraの登壇者が、AIエージェントにどのデータへのアクセスを許すか・出力と監査証跡をどう保持するかを議論し、みずほはFISC基準がデータ再利用の妨げになってきたと説明した（[daily](../daily/2026-12-26.md) / [topics/copilot](../topics/copilot.md) / [出典1](https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/) / [出典2](https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html)）
 - 2026-12-24: 「AIエージェントナビ」運営元が、2026年10月1日時点の日経平均構成225社の公開資料1,493本を調べた調査結果を公表。生成AIを本番運用している企業は149社（66%）だったのに対し、AIが確認・判断・実行を連続して担う「AIエージェント」を本番運用している企業は18社（試験中・計画中を含めても50社）にとどまった。業種別では生成AIの本番運用率は金融95%・商社小売89%が高い一方、AIエージェント本番運用18社の内訳は製造業が9社と最多。18社のうち12社は時価総額上位100社（TOPIX100）に含まれない企業だった（[daily](../daily/2026-12-25.md) / [出典](https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/)）
 - 2026-12-23: Meta日本法人Facebook Japanが、個人向けAIエージェント「Muse」の日本提供開始から約2カ月の状況を説明。freee・HIS・一休.com・NEWT・アソビュー！・STORES・TimeTreeの7社と新たに連携しB2B展開に注力する方針を示した。利用用途の上位3つはクリエイティビティー・ショッピング・個人の生産性向上で、利用者数はMetaが手がけた中で最速ペースで伸びているという（[daily](../daily/2026-12-24.md) / [topics/muse](../topics/muse.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/)）
