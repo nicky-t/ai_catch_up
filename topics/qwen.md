@@ -3,8 +3,8 @@ type: topic
 title: "Qwen（通義千問）"
 slug: qwen
 created: 2026-08-25
-updated: 2026-12-20
-tags: [qwen, open-weights, safety]
+updated: 2026-12-30
+tags: [qwen, open-weights, safety, benchmark, agent]
 level: beginner
 audience: [engineer, business, instructor]
 related: [topics/glm.md]
@@ -30,6 +30,7 @@ related: [topics/glm.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-30: AlibabaのQwenチームと香港科技大学が、実在のタオバオ・天猫データを模した市場（商品6886点・サプライヤー576社、約4分の1は悪質業者）でLLMエージェントに模擬ネット店舗を365日間運営させるベンチマーク「E-Commerce Bench」を発表。18モデルを各5回試行し、GPT-5.6 Solが資産平均約14.3倍で首位も詐欺被害割合は16位、Claude Opus 4.7は詐欺回避で最優秀ながら事業拡大できず総合8位と、「稼ぐ力」と「堅実さ」が別軸であることを示した（[daily](../daily/2026-12-30.md) / [出典（経由: ITmedia NEWS）](https://www.itmedia.co.jp/news/article/2612/29/2000004459/)）
 - 2026-12-19: Hugging Faceが、コーディングエージェントPi向けのLoRAアダプター「Qwen4-35B-A3B-pi-adapted」を公開。GRPOで訓練され推論レベル（low・high・xhigh）が変わっても1つのアダプターで効率よく動く設計。SWE-bench Pro Hardでhighアダプターはlowのベースモデルと同じ解決率69.3%を保ちながら出力トークンを21%削減、最終チェックポイントでは平均精度低下0.4ポイントに抑えつつ出力トークンを平均19%削減（[daily](../daily/2026-12-20.md) / [出典](https://huggingface.co/blog/qwen4-harness-adapters)）
 - 2026-12-05: 11月発表の最上位モデル「Qwen4-Max」に続くQwen4シリーズ第2弾「Qwen4-35B-A3B」をApache 2.0ライセンスで公開。自社の「Qwen3.8-27B」を上回り約3倍サイズの「Qwen3.8-Flash-Next」と同等の性能を主張。第三者評価のArtificial Analysisは1500億パラメータ未満のモデルの中で総合指標が最高（25ポイント）としつつQwen3.8-Flash-Next（28ポイント）には届かなかったと評価。API価格は100万トークンあたり入力0.06ドル・出力0.36ドルで、Qwen3.8-27B比で約6分の1のコスト（[daily](../daily/2026-12-05.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/)）
 - 2026-11-12: Alibaba Cloudが新モデル「Qwen4」を発表し「Qwen4-Max」のプレビュー版を公開。知識・実世界理解・コーディング性能・自律タスク遂行力の向上を主張するが、具体的なベンチマーク値は本稿執筆時点で確認できていない（未検証）。Alibabaのサブスクリプション「Token Plan」のほか「QwenWork」「Qoder」「Qwen APP」「QwenStudio」でも早期アクセス可能（[daily](../daily/2026-11-12.md) / [出典](https://www.itmedia.co.jp/aiplus/article/2611/11/2000003098/)）

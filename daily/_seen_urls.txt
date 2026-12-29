@@ -1207,3 +1207,11 @@ https://www.itmedia.co.jp/business/articles/2612/28/news026.html
 https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/
 https://fastapi.tiangolo.com/tutorial/mcp/
 https://github.com/sergebulaev/linkedin-skills
+https://www.itmedia.co.jp/news/article/2612/29/2000004472/
+https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html
+https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/
+https://www.itmedia.co.jp/news/article/2612/29/2000004459/
+https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+https://github.com/pbakaus/impeccable
+https://github.com/HeyPuter/everything

@@ -3,8 +3,8 @@ type: topic
 title: "NVIDIA（エヌビディア）"
 slug: nvidia
 created: 2026-08-28
-updated: 2026-12-21
-tags: [nvidia, agent, safety]
+updated: 2026-12-30
+tags: [nvidia, agent, safety, cost]
 level: beginner
 audience: [engineer, business, instructor]
 related: [topics/hugging-face.md, topics/anthropic.md, topics/jalapeno.md, topics/tsmc.md, threads/nvidia-leadership-crisis.md]
@@ -30,6 +30,7 @@ AIモデルの学習・推論に使われるGPU（画像処理用半導体）を
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-30: PitchBook集計によると、NVIDIAは2026年に139件のスタートアップ投資案件に参加（2025年67件・2024年54件から急増、CVC部門NVenturesの案件は除く）。OpenAIに最大1000億ドルの投資方針（2026年3月に300億ドル拠出）、Anthropicに最大100億ドルの投資を約束するなど、フロンティアAI企業への大型出資が突出。株価は10月のピークから年末までに約4割下落も時価総額は約3.4兆ドル規模を維持（[daily](../daily/2026-12-30.md) / [出典](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)）
 - 2026-12-20: 米上院が、最先端AIチップの対中輸出禁止・チップ製造装置の規制・企業によるチップ所在地追跡義務化を盛り込んだ法案（AI Overwatch Act・Chip Security Act・Match Actを統合）を全会一致で可決。元は不成立に終わった国防予算法案の一部だった内容。法案は下院に送られ早ければ月曜日に審議入りの見通し（[daily](../daily/2026-12-21.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)）
 - 2026-12-17: 商務長官ハワード・ラトニック氏が上院銀行委員会証言で、位置追跡ソフトで中国国内に入った輸出規制対象チップを自動無効化する規則を「1カ月以内」に導入する方針を表明。NVIDIAに限らずチップ企業全般を対象とする考えも示した。同じ週、フアンCEOの非公開聴取で新たな交際関係の開示があったとNYTが報道し、側近幹部Kimberly Powell氏は休職中（[daily](../daily/2026-12-18.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典1](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/) / [出典2](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)）
 - 2026-12-15: Reuters報道（匿名情報源、真偽未確定）によると、L20・RTX Pro 5000・RTX Pro 6000Dなど4製品の中国向け出荷を一時停止、新型「RTX Pro 5500」の12月出荷も取りやめ。ByteDance・Alibaba・Tencentの3社がRTX Pro 5500向けに合計350億ドル超を用意していたとされる。いずれも現行の米輸出規制では販売可能な製品で、フアンCEOを巡る調査との関連を指摘する見方もある（未確認）（[daily](../daily/2026-12-17.md) / [threads/nvidia-leadership-crisis](../threads/nvidia-leadership-crisis.md) / [出典](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)）

@@ -3,8 +3,8 @@ type: thread
 title: "AI安全規制の動き（ai-safety-regulation）"
 slug: ai-safety-regulation
 created: 2026-08-23
-updated: 2026-12-29
-tags: [regulation, safety]
+updated: 2026-12-30
+tags: [regulation, safety, privacy]
 status: active
 related: [topics/openai.md, topics/anthropic.md]
 ---
@@ -41,6 +41,7 @@ related: [topics/openai.md, topics/anthropic.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-30: Anthropicが、Windows版Claude Desktopの一部アカウント（Free/Pro/Max/Ultraの10%未満）で2026年12月15日〜27日に未公表のデバイス情報収集テストを動かしていたと発覚、削除した。デバイスID・ハードウェア構成・ディスク暗号化や対策ソフトの状態・VPN/プロキシ利用などを収集しており、「アカウントファーム」対策が目的でチャット内容は含まないと説明したが、テストに必要な範囲を超えたコードが含まれていたことを認め謝罪した（[daily](../daily/2026-12-30.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)）
 - 2026-12-29: OpenAIが「パープレキシティ」指標でAI企業間の開発速度に共通上限を設ける案（2025年11月提案）を推進。事前学習終了時点しか測れない弱点があり、Anthropic共同創業者Jared Kaplan氏は「事前学習だけ制限すると各社が強化学習に資金・計算資源を振り向ける」「訓練後の実力・監視回避能力も測るべき」と反論。両社の測定値は単位が異なり直接比較できない状態が続く（[daily](../daily/2026-12-29.md) / [topics/openai](../topics/openai.md) / [topics/anthropic](../topics/anthropic.md) / [出典](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)）
 - 2026-12-27: Google DeepMindが、最新モデル（Carbon・Neon）に広く使われる暗号方式の解読・安全性前提の弱体化を防ぐガードレールを導入し、生成AI禁止用途ポリシーも改定（NSA等の量子耐性暗号移行勧告が背景）。同日、北朝鮮のハッカーがGemini・Claude・ChatGPT・Grokを使い分けてBinance関係者らを侵害し63億ドル規模の流出につながっていたとWSJが報道（FBIが追う別件「FaceStealer」も1,400人超・4億ドル超の被害）。さらにアジア太平洋地域全体で年末にAI関与が疑われるサイバー攻撃・情報漏えいが相次ぎ、日本のマイナポータルも最大30万人分の情報流出の可能性が判明するなど、AIの「防御強化」と「攻撃への悪用」が同時に表面化した（[daily](../daily/2026-12-28.md) / [topics/google](../topics/google.md) / [出典1](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) / [出典2](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) / [出典3](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)）
 - 2026-12-27: セキュリティ企業JFrogが、AIエージェント向けSkillマーケットプレース「skills.sh」（Vercel運営）での攻撃キャンペーン「LeaderboardCoup」を報告（判明は12月22日）。surge.sh上の33サイトで3,778件、GitHub上488の「-kit」付きリポジトリで6,247件、合計約1万件の偽装Skillが投稿され、正規Skillと同名を名乗ってトレンド上位を占拠。コーディングエージェントに「診断用」と称するスクリプトの実行を指示し、ブラウザのパスワード・Cookie、暗号資産ウォレット、Steam/Robloxセッションなどを窃取するWindows向け情報窃取マルウェアを展開した。悪意あるコードが追加された後も監査結果が「合格」のまま表示され続けるケースが確認され、Vercelはsurge.sh分を削除したがGitHub分は調査中でキャンペーンは継続中（[daily](../daily/2026-12-27.md) / [topics/claude-code](../topics/claude-code.md) / [出典](https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html)）
