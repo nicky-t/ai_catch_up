@@ -3,7 +3,7 @@ type: topic
 title: "CrowdStrike（クラウドストライク）"
 slug: crowdstrike
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-31
 tags: [crowdstrike, agent, safety]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ related: [threads/ai-safety-regulation.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-31: 2027年サイバーセキュリティ予測（12月7日公表）で、決済承認・設定変更・顧客データアクセスまでAIエージェントに委ねる企業が増える中、取締役会が「AIエージェントが何をしたか・なぜか」を説明させる場面が増えると予測。プロンプトを正式な記録として保存し出力を監査証拠として扱うべきとする一方、プロンプトの点検は従業員の機密情報露出とのトレードオフになるとも指摘。SOCの自律度は現在のレベル2から2027年にはレベル4へ上昇しうるとも述べた（[daily](../daily/2026-12-31.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/)）
 - 2026-11-25: 同業Zscalerを全額株式交換・企業価値約439億ドル（約7兆円）で買収すると発表（2026年11月23日発表、24日ITmedia報道）。取締役会は全会一致で承認。AIエージェントの安全確保を目的に掲げ、端末・クラウドはCrowdStrikeの「Falcon Guardian」、ネットワーク上はZscalerが担う計画（[daily](../daily/2026-11-25.md) / [出典](https://www.itmedia.co.jp/news/article/2611/24/2000003398/)）
 
 ## 関連

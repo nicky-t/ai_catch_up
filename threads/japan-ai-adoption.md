@@ -3,7 +3,7 @@ type: thread
 title: "国内 AI 導入動向（japan-ai-adoption）"
 slug: japan-ai-adoption
 created: 2026-08-19
-updated: 2026-12-30
+updated: 2026-12-31
 tags: [adoption, japan-company, case-study, survey, productivity]
 status: active
 related: [topics/openai.md]
@@ -16,7 +16,8 @@ related: [topics/openai.md]
 
 ## 現在地（最新の要約）
 <!-- 週次で更新される 3〜5 行 -->
-- 【最新】九州電力がCopilot Agent Builderを全社展開（約2000個のエージェントが作成）。共有時にSharePointへのアクセス権限まで拡大するリスクが判明し、ガバナンスツール導入で管理者の月間作業時間を80時間→20時間に短縮（12/26）。同日のHitachi Vantaraパネルでも、みずほFGがFISC基準をデータ再利用の妨げとして挙げるなど、「エージェントに何を・どこまで任せるか」のガバナンス設計が各所で論点化した
+- 【最新】DMM.comが、115モデルを一括APIで使える「DMM AI Router」に予算上限・機密情報検知などのガードレール機能を追加。「禁止」ではなく「使い放題の中でコスト・情報漏えいを管理する」設計を示した（12/30）
+- 九州電力がCopilot Agent Builderを全社展開（約2000個のエージェントが作成）。共有時にSharePointへのアクセス権限まで拡大するリスクが判明し、ガバナンスツール導入で管理者の月間作業時間を80時間→20時間に短縮（12/26）。同日のHitachi Vantaraパネルでも、みずほFGがFISC基準をデータ再利用の妨げとして挙げるなど、「エージェントに何を・どこまで任せるか」のガバナンス設計が各所で論点化した
 - Andotが全国12自治体の業務でClaudeを検証（議事録収集・オフライン会議ツール・ハザードマップ作成等9業務）。安定性・運用コスト・入力してよいデータの範囲が共通の課題として挙がった（12/23）
 - 「AIエージェントナビ」運営元の調査で、日経225社のうち生成AIの本番運用は149社（66%）に対し、AIエージェントの本番運用はわずか18社と判明。本番運用18社の3分の2はTOPIX100以外の企業で、規模と導入の先進性が必ずしも一致しないことを示した（12/24）
 - NECの「AI社員」が8月の発足時17体から237体へ拡大（12/14）。Sakana AIはOSSコーディングエージェント「Sakana Code」を公開し、国産モデル展開がエージェントツールにも広がった（12/15）
@@ -34,6 +35,7 @@ related: [topics/openai.md]
 
 ## 経緯
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-31: DMM.comがAlgomatic Dynamicsと組み、115モデルを単一APIで使える社内向けゲートウェイ「DMM AI Router」にガードレール機能を追加。部署・プロジェクトごとにAPIキーを発行し日次・週次・月次の予算上限を設定、マイナンバー・カード番号など機密情報の送信をブロックし学習利用の可否・データ保存期間もワークスペース単位で設定できる。請求は115モデル分をDMMが一本化する（[daily](../daily/2026-12-31.md) / [出典](https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/)）
 - 2026-12-30: IT市場調査会社LightResearchの国内約1300社調査（導入済み318社・導入予定121社、7〜8月実施）で、導入済み企業の27.0%が「一部社員に利用が偏り全社に広がらない」ことを課題に挙げる一方、「人的ミスの削減」42.6%など効果自体は実感されていると判明（企業規模が小さいほど導入率も低い）。ダイキン工業のケミカル部門も、海外からの年間約4000件の問い合わせの翻訳・要約・企業調査をOracle Cloud Infrastructure Enterprise AIで自動化し、月間約75時間の作業削減を実現した（[daily](../daily/2026-12-30.md) / [出典1](https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html) / [出典2](https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/)）
 - 2026-12-29: キリンビールが、専門担当者への依頼待ちだったID-POSデータ分析をBigQuery＋LookerのAI会話分析機能で営業担当者自身が商談中に行える体制へ転換（開発実質約6週間、コスト約4分の1に削減）。ふるさと納税サービス「あとふる」運営元の電算もMCPに対応し会話でのレシート確認・金額試算を実現。元AMD幹部が創業した新興企業「ai&」は国内一貫の「主権AI」インフラ（データセンター10カ所以上、3000億円規模の投資）を志向すると表明した（[daily](../daily/2026-12-29.md) / [出典1](https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/) / [出典2](https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/) / [出典3](https://www.itmedia.co.jp/business/articles/2612/28/news026.html)）
 - 2026-12-25: 九州電力が、ユーザーがCopilotエージェントを作成できる「Copilot Agent Builder」を全社展開（Microsoft 365利用者約1万6000人）。開始から約1カ月半で約2000個のエージェントが作成された一方、共有時にSharePointサイトへのアクセス権限まで拡大するリスクが判明し、AvePoint製ガバナンスツールの導入で管理者の月間作業時間を80時間→20時間、利用開始までの期間を最大11日→即時に短縮。同日、Hitachi Vantara Exchange Japan 2026のパネルでAIST Solutions・みずほFG・Hitachi Vantaraの登壇者が、AIエージェントにどのデータへのアクセスを許すか・出力と監査証跡をどう保持するかを議論し、みずほはFISC基準がデータ再利用の妨げになってきたと説明した（[daily](../daily/2026-12-26.md) / [topics/copilot](../topics/copilot.md) / [出典1](https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/) / [出典2](https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html)）
