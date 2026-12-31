@@ -1222,3 +1222,9 @@ https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/
 https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
 https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
 https://github.com/0x0funky/agent-sprite-forge
+https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+https://www.itmedia.co.jp/news/article/2612/31/2000004461/
+https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/
+https://www.itmedia.co.jp/business/articles/2612/31/news004.html
+https://github.com/mattpocock/skills

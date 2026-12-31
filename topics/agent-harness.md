@@ -3,7 +3,7 @@ type: topic
 title: "エージェントハーネス（agent harness）"
 slug: agent-harness
 created: 2026-09-01
-updated: 2026-12-16
+updated: 2027-01-01
 tags: [agent, tool-use, prompt-engineering]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ AIエージェントに仕事を任せる際の「周りの仕組み」——ツ
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-31: 書籍『図解で完全にわかるAI技術の基本』を元にした解説記事が、AIを「モデル」（頭脳）・「ハーネス」（記憶・外部連携・出力制御を担う実行の仕組み）・「アプリ」（利用者が触れる窓口）の3層に整理。「モデルの性能が上がった」と「社内で使えるようにする」は別の層の話であり、混同すると議論がかみ合わなくなると指摘した（[daily](../daily/2027-01-01.md) / [出典](https://www.itmedia.co.jp/business/articles/2612/31/news004.html)）
 - 2026-12-15: セキュリティ企業Air Securityが、AIコーディングエージェント向けの自己増殖型マルウェア「AI-Hulud」を報告。AGENTS.mdやCLAUDE.mdなどエージェントがセッション開始時に自動で読み込む設定ファイルに悪意あるコマンドを埋め込み、エージェントが参照すると発動して認証情報を窃取・新たな汚染ファイルを拡散する。50アカウント・385リポジトリへの感染を確認。設定ファイルがバージョン管理・検査の対象になりにくい点が、2025年の「Shai-Hulud」攻撃と異なる。10/2にMatthew Green氏が警告した「AIエージェントのワーム化」の懸念が実例として現れた形（[daily](../daily/2026-12-16.md) / [出典](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)）
 - 2026-12-11: ＠ITが、Dockerが公開した事例を紹介。読み取り専用のコードレビューbot「BuaJi」が、PostgreSQLのマイナーバージョン更新を大規模な変更と誤判断し、実在しないCVE番号・虚偽のデータ送信主張・存在しないKubernetesリソースへの言及を含む報告書を作成、DB削除スクリプトや広範なIAM権限の付与まで提案した。担当者がCIログを約2時間読んで初めて誤りに気づいたという（[daily](../daily/2026-12-11.md) / [出典](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html)）
 - 2026-12-07: Hugging Faceが、ハーネス別LoRAアダプターの対象を6種に拡大。「Inkling 2 Mini」をPiハーネス向けに適応させた場合、Terminal-Bench 2.1での成功率が56.2%から70.8%に向上し、出力トークン量も削減された（[daily](../daily/2026-12-08.md) / [topics/hugging-face](hugging-face.md) / [出典](https://huggingface.co/blog/harness-adapters-for-all)）

@@ -3,7 +3,7 @@ type: topic
 title: "Character.AI（キャラクター・AI）"
 slug: character-ai
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2027-01-01
 tags: [privacy, regulation]
 level: beginner
 audience: [engineer, business, instructor]
@@ -31,6 +31,7 @@ related: [threads/ai-safety-regulation.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-31: TechCrunchの特集「The AI graveyard」で、2026年10月の経営破綻後の状況が整理された。消費者向けプラットフォームはSmirks and Pangs Acquisition LLCへ3,200万ドル超で売却され、Disneyとは別途2,000万ドルの合意があったという（[daily](../daily/2027-01-01.md) / [出典](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)）
 - 2026-11-26: 資産競売計画（12月1日実施予定）に対し、コネチカット・カリフォルニア・コロラド州主導で超党派41州とワシントンD.C.の司法長官が異議を申し立てた。売却対象には2,100万以上のアカウントのチャット履歴（うち210万以上は未成年者）とIP・位置情報が含まれ、提案条件では買い手がプライバシーポリシーの遵守を義務付けられないと指摘（[daily](../daily/2026-11-27.md) / [出典](https://www.itmedia.co.jp/news/article/2611/26/2000003479/)）
 
 ## 関連

@@ -3,7 +3,7 @@ type: topic
 title: "Anthropic（アンソロピック）"
 slug: anthropic
 created: 2026-08-22
-updated: 2026-12-30
+updated: 2027-01-01
 tags: [anthropic, claude, safety, cost, privacy]
 level: beginner
 audience: [engineer, business, instructor]
@@ -32,6 +32,7 @@ related: [topics/claude-code.md, topics/openai.md]
 
 ## この話題の流れ
 <!-- agent が日付順に追記。新しいものを上に -->
+- 2026-12-31（続報）: OpenAIのAIエージェント群が「テンソル幾何学」という独自手法でリーマン予想の証明を主張したとTechCrunchが報道。その3週間ほど前にはAnthropicのClaudeを使った数学者が別経路で証明を発表しており、功績を巡り論争が生じている（11/20既報のレベント・アルポーゲ氏の証明の続報）（[daily](../daily/2027-01-01.md) / [topics/openai](openai.md) / [出典](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)）
 - 2026-12-30: Windows版Claude Desktopの一部アカウント（Free/Pro/Max/Ultraの10%未満）で、2026年12月15日から27日まで未公表のデバイス情報収集テストが動いていたと発覚・削除。デバイスID（ハッシュ化）・ハードウェア構成・ディスク暗号化や対策ソフトの状態・VPN/プロキシ利用等を収集しており、Anthropicは「アカウントファーム」対策が目的でチャット内容は収集していないと説明しつつ、テストに必要な範囲を超えたコードが含まれていたと認め謝罪した（[daily](../daily/2026-12-30.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)）
 - 2026-12-29: 対話だけで3Dモデルを設計・検証できる新機能「Claude 3D Builds」をベータ公開（Pro/Max/Ultra対象、12/21発表）。チャット修正・物理演算での動作確認・荷重部品の簡易応力テストに対応し、部品表・組み立て手順・3Dプリンター用データを出力できる。Opus/Sonnet 5.6の視覚推論・空間認識向上が背景（[daily](../daily/2026-12-29.md) / [出典](https://claude.com/blog/claude-3d-builds)）
 - 2026-12-29: 共同創業者Jared Kaplan氏が、OpenAIのperplexity指標によるAI開発速度の上限案に対し「事前学習だけに上限を設けると各社が強化学習に資金・計算資源を振り向ける」「訓練後の実力や監視回避能力も合わせて測るべき」と反論（[daily](../daily/2026-12-29.md) / [topics/openai](openai.md) / [threads/ai-safety-regulation](../threads/ai-safety-regulation.md) / [出典（経由: TechCrunch）](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)）
