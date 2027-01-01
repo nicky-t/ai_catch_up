@@ -1228,3 +1228,9 @@ https://www.itmedia.co.jp/news/article/2612/31/2000004461/
 https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/
 https://www.itmedia.co.jp/business/articles/2612/31/news004.html
 https://github.com/mattpocock/skills
+https://raw.githubusercontent.com/openai/math/main/history.md
+https://xtech.nikkei.com/atcl/nxt/column/18/00139/123000112/
+https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html
+https://www.itmedia.co.jp/business/articles/2701/01/news005.html
+https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+https://github.com/KeygraphHQ/shannon
